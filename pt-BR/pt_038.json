@@ -1,0 +1,1204 @@
+{
+	"texts": [
+		{
+			"ns": "",
+			"key": "FFDB52524903BA9FE4C635ACD4DBA64D",
+			"source": "How much of a player's body has to be visible to a bot for them to be able to see them.",
+			"text": "Quanto do corpo de um jogador precisa estar visível para que um bot consiga vê-lo."
+		},
+		{
+			"ns": "",
+			"key": "FFDF30F641C0DE49356918A506AFD584",
+			"source": "Document with potential confidential information about the UICS.",
+			"text": "Documento com possíveis informações confidenciais sobre a UICS."
+		},
+		{
+			"ns": "",
+			"key": "FFE111E7466DFEDB3CCCCDA087572801",
+			"source": "A spool of precious metal, often stolen from construction sites.",
+			"text": "Um carretel de metal precioso, muito roubado de canteiros de obras."
+		},
+		{
+			"ns": "",
+			"key": "FFE3BFA0495468FAB63BE18656D81A5D",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "FFEA85F14983965E588F7AACC1BC6592",
+			"source": "Hand In Items",
+			"text": "Entregue os itens"
+		},
+		{
+			"ns": "",
+			"key": "FFF0BC5D45D2CAC53A312C94DFC25012",
+			"source": "<strong>Replaces</> the basic lighting with more advanced <strong>fluorescent</> lighting.",
+			"text": "<strong>Substitui</> a iluminação básica por uma iluminação <strong>fluorescente</> mais avançada."
+		},
+		{
+			"ns": "",
+			"key": "FFF3C336425BFAC3D36F75AA69F4435E",
+			"source": "YOU HAVE JOINED THE LOBBY",
+			"text": "VOCÊ ENTROU NO LOBBY"
+		},
+		{
+			"ns": "",
+			"key": "FFFB119E457E3B69E66706BA6BDD6168",
+			"source": "The M2 18.5 Inch field barrel.",
+			"text": "Cano Field de 18.5 polegadas da M2."
+		},
+		{
+			"ns": "",
+			"key": "FFFC97534AF0A1C891834D862F916959",
+			"source": "Adrenaline Injector",
+			"text": "Injetor de adrenalina"
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "ApplyFailed",
+			"source": "The difficulty could not be applied.",
+			"text": "Não foi possível aplicar a dificuldade."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "EliteDescription",
+			"source": "The best they have. They spot you almost instantly, pass contacts across a wide area and aim for the <Strong>head</>. Every mistake counts.",
+			"text": "O melhor que eles têm. Avistam você quase na hora, repassam contatos por uma área ampla e miram na <Strong>cabeça</>. Cada erro conta."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "MissingVariant",
+			"source": "This difficulty is not available in this build.",
+			"text": "Esta dificuldade não está disponível nesta versão."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "ModNotice",
+			"source": "Enemy behaviour runs on <Strong>REDFOR AI</>, developed by <Strong>Solarint</>, creator of the <Strong>SAIN AI</> mod.",
+			"text": "O comportamento dos inimigos usa a <Strong>REDFOR AI</>, desenvolvida por <Strong>Solarint</>, criador do mod <Strong>SAIN AI</>."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "NoSubsystem",
+			"source": "AI settings are unavailable.",
+			"text": "As configurações de IA não estão disponíveis."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "RecruitDescription",
+			"source": "Poorly trained troops. They are slow to spot you, lose you at range and miss often while they find their aim. Flashlights and lasers won't give you away.",
+			"text": "Tropas mal treinadas. Demoram a avistar você, perdem você de vista à distância e erram muito até acertar a mira. Lanternas e lasers não denunciam sua posição."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "RegularDescription",
+			"source": "The intended experience. Enemies react quickly, share contacts and punish mistakes, but give you a moment to respond.",
+			"text": "A experiência ideal. Os inimigos reagem rápido, compartilham contatos e punem erros, mas dão um instante para você responder."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "SelectDifficulty",
+			"source": "Select a difficulty.",
+			"text": "Selecione uma dificuldade."
+		},
+		{
+			"ns": "IRRAIDifficultySetup",
+			"key": "VeteranDescription",
+			"source": "Seasoned fighters. They see further, react faster and shoot straighter. Crossing open ground under their watch gets you killed.",
+			"text": "Combatentes experientes. Enxergam mais longe, reagem mais rápido e atiram melhor. Cruzar terreno aberto à vista deles é morte certa."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "EnterName",
+			"source": "Enter a name.",
+			"text": "Digite um nome."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "Exists",
+			"source": "A preset with this name already exists.",
+			"text": "Já existe uma predefinição com este nome."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "LoadFailed",
+			"source": "The preset could not be loaded.",
+			"text": "Não foi possível carregar a predefinição."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "NoSubsystem",
+			"source": "AI settings are unavailable.",
+			"text": "As configurações de IA não estão disponíveis."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "ReadOnly",
+			"source": "A built-in preset already uses this name.",
+			"text": "Uma predefinição do jogo já usa este nome."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "Reserved",
+			"source": "This name is reserved.",
+			"text": "Este nome é reservado."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "ReservedDifficulty",
+			"source": "This name belongs to a difficulty.",
+			"text": "Este nome pertence a uma dificuldade."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "SaveFailed",
+			"source": "The preset could not be saved.",
+			"text": "Não foi possível salvar a predefinição."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "SelectPreset",
+			"source": "Select a preset.",
+			"text": "Selecione uma predefinição."
+		},
+		{
+			"ns": "IRRAIPresetWidgets",
+			"key": "TooLong",
+			"source": "Names can be at most {0} characters.",
+			"text": "Os nomes podem ter no máximo {0} caracteres."
+		},
+		{
+			"ns": "IRRAISettingRow",
+			"key": "Custom",
+			"source": "Custom",
+			"text": "Personalizado"
+		},
+		{
+			"ns": "IRRAISettingRow",
+			"key": "Gated",
+			"source": "Not available.",
+			"text": "Não disponível."
+		},
+		{
+			"ns": "IRRAISettingRow",
+			"key": "MissingField",
+			"source": "This setting no longer exists.",
+			"text": "Esta configuração não existe mais."
+		},
+		{
+			"ns": "IRRAISettingRow",
+			"key": "Off",
+			"source": "Off",
+			"text": "Desativado"
+		},
+		{
+			"ns": "IRRAISettingRow",
+			"key": "On",
+			"source": "On",
+			"text": "Ativado"
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.AIMemoryLength",
+			"source": "How long after a bot searches your last known location before it returns to a peaceful state and de-aggros. Bots that are not allowed to search for you de-aggro this long after they last sensed you.",
+			"text": "Quanto tempo depois de vasculhar sua última posição conhecida um bot volta ao estado pacífico e desiste de você. Bots que não têm permissão para procurar você desistem após esse mesmo tempo, contado desde a última vez que perceberam sua presença."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.AIMultiplier",
+			"source": "Scales the map's enemy count, including solo. Each extra coop player adds a further share on top.",
+			"text": "Ajusta a quantidade de inimigos do mapa, inclusive no solo. Cada jogador extra no cooperativo acrescenta mais uma parcela."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.Aggressiveness",
+			"source": "Controls multiple behaviors, such as how long bots wait before searching for enemies, how likely they are to return fire on first contact, and how likely they take aggressive positions when given the opportunity.",
+			"text": "Controla vários comportamentos, como quanto tempo os bots esperam antes de procurar inimigos, a chance de revidarem no primeiro contato e a chance de assumirem posições agressivas quando há oportunidade."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.AimInitialDelayMultiplier",
+			"source": "Increase or decrease how long bots wait before they can fire their first shots when aiming. Linear multiplier, so a value of 2.0 doubles the wait.",
+			"text": "Aumenta ou diminui o tempo que os bots esperam antes de dar os primeiros tiros ao mirar. Multiplicador linear: o valor 2.0 dobra a espera."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.AimRecoveryDelayMultiplier",
+			"source": "Increase or decrease how long bots wait between firing single shots or bursts. Linear multiplier, so a value of 2.0 doubles the wait.",
+			"text": "Aumenta ou diminui o tempo que os bots esperam entre tiros únicos ou rajadas. Multiplicador linear: o valor 2.0 dobra a espera."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.Coordination_PerceptionShareRadius",
+			"source": "How far bots automatically share what they perceive with friendly bots. A bot that spots an enemy tells every friendly within this radius.",
+			"text": "Até que distância os bots compartilham automaticamente o que percebem com bots aliados. Um bot que avista um inimigo avisa todos os aliados dentro deste raio."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.DeliberateMissChance",
+			"source": "After the guaranteed misses, each shot still has this chance (0 to 1) to miss on purpose for the next few seconds, so bots walk their fire onto a target instead of landing the first hits.",
+			"text": "Depois dos erros garantidos, cada tiro ainda tem esta chance (0 a 1) de errar de propósito nos segundos seguintes, para que os bots aproximem os tiros do alvo aos poucos em vez de acertar logo os primeiros."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.DeliberateMissTime",
+			"source": "When a bot starts shooting at a target, its shots are guaranteed to miss until it has aimed at that target for this many seconds. Starts over when the bot switches targets.",
+			"text": "Quando um bot começa a atirar em um alvo, erra todos os tiros até ter mirado nesse alvo por esta quantidade de segundos. A contagem recomeça quando o bot troca de alvo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.FiredUponSearchTime",
+			"source": "For how many seconds after a bot is hit or a bullet passes close by its squad will search for the shooter, ignoring the search distance and searcher limits. 0 turns this off.",
+			"text": "Por quantos segundos, depois que um bot é atingido ou uma bala passa perto dele, seu esquadrão procura o atirador, ignorando a distância de busca e os limites de bots em busca. 0 desativa."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.FullAutoBurstLengthMultiplier",
+			"source": "Increase or decrease how long bots hold the trigger on full auto before they need to recover and re-aim.",
+			"text": "Aumenta ou diminui o tempo que os bots seguram o gatilho no automático antes de precisarem se recompor e mirar de novo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.FullAutoDistanceThreshold",
+			"source": "If a bot is shooting at someone further than this distance, in meters, it switches to semi-auto. Closer than that it uses full auto when the weapon has it.",
+			"text": "Se um bot atira em alguém além desta distância, em metros, ele muda para o semiautomático. Mais perto que isso, usa o automático quando a arma tiver."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.GrenadeInaccuracy",
+			"source": "How far a bot's grenade can land from where it aimed, in centimeters per 10 meters of throw distance. 0 lands every throw on target.",
+			"text": "A que distância do ponto mirado a granada de um bot pode cair, em centímetros a cada 10 metros de arremesso. Com 0, todo arremesso cai no alvo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.MaxSearchAreaSize",
+			"source": "How far, in meters of walking distance, a search can spread out from where bots last sensed you. 0 means no limit.",
+			"text": "Até que distância, em metros de caminhada, uma busca pode se espalhar a partir do ponto onde os bots perceberam você pela última vez. 0 significa sem limite."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.MaxSearchDistance",
+			"source": "The farthest walking distance, in meters, from a squad to your last known location for that squad to come searching for you. Squads farther away hold their area.",
+			"text": "A maior distância de caminhada, em metros, entre um esquadrão e sua última posição conhecida para que ele venha procurar você. Esquadrões mais distantes mantêm sua área."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.MaxSearchersAtOnce",
+			"source": "How many bots can search at once across the whole map, for all enemies combined.",
+			"text": "Quantos bots podem fazer buscas ao mesmo tempo no mapa inteiro, somando todos os inimigos."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.MaxSearchersPerTarget",
+			"source": "How many bots of one faction can search for the same enemy at once. Squads are sent whole, so a squad can go slightly over this limit.",
+			"text": "Quantos bots de uma mesma facção podem procurar o mesmo inimigo ao mesmo tempo. Os esquadrões são enviados inteiros, então um deles pode passar um pouco deste limite."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.OnTargetAimThreshold",
+			"source": "Controls the randomized spread bots have when shooting.",
+			"text": "Controla a dispersão aleatória dos tiros dos bots."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionAngle",
+			"source": "Angle in degrees from where a bot is looking within which it can see a target.",
+			"text": "Ângulo em graus, a partir da direção em que o bot olha, dentro do qual ele consegue ver um alvo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionBaseDelay",
+			"source": "Every sense on a bot has an enforced delay before it actually registers what it sensed. This is the base time for that delay, in seconds.",
+			"text": "Todo sentido de um bot tem um atraso obrigatório antes de registrar de fato o que percebeu. Este é o tempo base desse atraso, em segundos."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionBaseTimeToSee",
+			"source": "How long, in seconds, a target has to stay in view before a bot reacts to it. Distance, light and weather make this longer or shorter.",
+			"text": "Quanto tempo, em segundos, um alvo precisa ficar à vista antes que um bot reaja. Distância, luz e clima aumentam ou diminuem esse tempo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionDistanceFalloff",
+			"source": "How much harder a target is to spot as it gets further away, inside the perception range. 1 follows the base distance curve. Higher values make a distant target take longer to notice, values below 1 make it quicker. How far a bot can see does not change.",
+			"text": "Quanto mais difícil fica avistar um alvo conforme ele se afasta, dentro do alcance de percepção. 1 segue a curva de distância base. Valores maiores fazem um alvo distante demorar mais para ser notado; valores abaixo de 1 aceleram isso. A distância máxima que um bot enxerga não muda."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionInitialContactAdditionalDelay",
+			"source": "When a bot goes from being at peace or on patrol to combat, this is added on top of the base sense delay, so the first contact takes longer to react to.",
+			"text": "Quando um bot passa da calma ou da patrulha para o combate, este valor é somado ao atraso base dos sentidos, e a reação ao primeiro contato demora mais."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionMinScore",
+			"source": "How much of a target has to be visible before a bot can see it at all. Lower values let bots spot targets that are barely peeking out.",
+			"text": "Quanto de um alvo precisa estar visível para que um bot consiga vê-lo. Valores menores permitem que os bots avistem alvos que mal aparecem na cobertura."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.PerceptionRange",
+			"source": "The maximum distance, in centimeters (100 = 1 m), at which a bot can perceive an enemy.",
+			"text": "A distância máxima, em centímetros (100 = 1 m), em que um bot consegue perceber um inimigo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.RepeatSenseMaxCoef",
+			"source": "When you are in or near the spot a bot thinks you are, whether it heard or saw you there, it gains sight of you faster. This is how much faster, at most; the effect fades the further you are from that spot.",
+			"text": "Quando você está no ponto em que um bot acha que você está, ou perto dele, por ter ouvido ou visto você ali, ele avista você mais rápido. Este é o ganho máximo de velocidade; o efeito diminui quanto mais longe você estiver desse ponto."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.SearchCasualtyHoldTime",
+			"source": "For how many seconds a bot killed while searching for you still counts toward the searcher limits on you. Stops the next squad in line from walking into the same spot right away. 0 turns this off.",
+			"text": "Por quantos segundos um bot morto enquanto procurava você ainda conta para os limites de bots em busca de você. Evita que o próximo esquadrão da fila entre logo no mesmo lugar. 0 desativa."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.bAISuppressTargets",
+			"source": "Enable or disable bots suppressing the last known location of their enemy. If disabled, bots only shoot when they can see their enemy.",
+			"text": "Ativa ou desativa o fogo de supressão dos bots na última posição conhecida do inimigo. Se desativado, os bots só atiram quando conseguem ver o inimigo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.bCanAimForHead",
+			"source": "Allows bots to pick the head as the point they aim at.",
+			"text": "Permite que os bots escolham a cabeça como ponto de mira."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.bCanThrowGrenades",
+			"source": "Lets bots throw the grenades they carry at you.",
+			"text": "Permite que os bots arremessem em você as granadas que carregam."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.bFlashlightDetectionToggle",
+			"source": "Lets bots notice an enemy's flashlight.",
+			"text": "Permite que os bots notem a lanterna de um inimigo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "AISettings.bLaserDetectionToggle",
+			"source": "Lets bots notice an enemy's weapon laser.",
+			"text": "Permite que os bots notem o laser da arma de um inimigo."
+		},
+		{
+			"ns": "IRRAISettingRow.Description",
+			"key": "Simulation.BotMovementTicksPerSec",
+			"source": "The lowest rate, in updates per second, at which distant bots still move. Higher values make bots look smoother at range at the cost of performance.",
+			"text": "A menor taxa, em atualizações por segundo, em que bots distantes ainda se movem. Valores maiores deixam o movimento deles mais suave à distância, ao custo de desempenho."
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.AIMemoryLength",
+			"source": "AI Memory Length",
+			"text": "Duração da memória da IA"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.AIMultiplier",
+			"source": "AI Multiplier",
+			"text": "Multiplicador de IA"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.Aggressiveness",
+			"source": "Aggression",
+			"text": "Agressividade"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.AimRecoveryDelayMultiplier",
+			"source": "Aim Recovery Delay Multiplier",
+			"text": "Multiplicador de atraso de recuperação da mira"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.FiredUponSearchTime",
+			"source": "Fired Upon Search Time",
+			"text": "Tempo de busca sob fogo"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.FullAutoBurstLengthMultiplier",
+			"source": "Full Auto Burst Length Multiplier",
+			"text": "Multiplicador de duração da rajada no automático"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.GrenadeInaccuracy",
+			"source": "Grenade Inaccuracy",
+			"text": "Imprecisão das granadas"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.MaxSearchAreaSize",
+			"source": "Max Search Area Size",
+			"text": "Tamanho máx. da área de busca"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.MaxSearchDistance",
+			"source": "Max Search Distance",
+			"text": "Distância máx. de busca"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.MaxSearchersAtOnce",
+			"source": "Max Searchers At Once",
+			"text": "Máx. de bots em busca"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.MaxSearchersPerTarget",
+			"source": "Max Searchers Per Enemy",
+			"text": "Máx. de bots em busca por inimigo"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.OnTargetAimThreshold",
+			"source": "Target Aim Threshold",
+			"text": "Limiar de mira no alvo"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.PerceptionDistanceFalloff",
+			"source": "Distance Sight Falloff",
+			"text": "Perda de visão por distância"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.PerceptionRange",
+			"source": "Perception Range",
+			"text": "Alcance da percepção"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.SearchCasualtyHoldTime",
+			"source": "Casualty Hold Time",
+			"text": "Tempo de retenção de baixas"
+		},
+		{
+			"ns": "IRRAISettingRow.Label",
+			"key": "AISettings.bCanThrowGrenades",
+			"source": "Throw Grenades",
+			"text": "Arremessar granadas"
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.AIMultiplier",
+			"source": "Be careful — more enemies can hurt performance. Values over 2.0 are not recommended for normal gameplay.",
+			"text": "Cuidado: mais inimigos podem prejudicar o desempenho. Valores acima de 2.0 não são recomendados para o jogo normal."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.Aggressiveness",
+			"source": "Low values can cause overly passive bots who sit and wait. High values can cause swarming in some situations.",
+			"text": "Valores baixos podem gerar bots passivos demais, que ficam parados esperando. Valores altos podem fazer os bots avançarem em massa em algumas situações."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.AimRecoveryDelayMultiplier",
+			"source": "Higher = slower fire rate.",
+			"text": "Maior = cadência de tiro mais lenta."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.FullAutoBurstLengthMultiplier",
+			"source": "Higher = longer full-auto bursts.",
+			"text": "Maior = rajadas mais longas no automático."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.GrenadeInaccuracy",
+			"source": "Higher = grenades land further off.",
+			"text": "Maior = granadas caem mais longe do alvo."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.MaxSearchDistance",
+			"source": "High values make bots from across the map converge on every fight.",
+			"text": "Valores altos fazem bots do mapa inteiro convergirem para cada combate."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.MaxSearchersAtOnce",
+			"source": "High values can cause swarming and cost performance.",
+			"text": "Valores altos podem fazer os bots avançarem em massa e custar desempenho."
+		},
+		{
+			"ns": "IRRAISettingRow.Warning",
+			"key": "AISettings.OnTargetAimThreshold",
+			"source": "Higher values = more spread and randomization.",
+			"text": "Valores maiores = mais dispersão e aleatoriedade."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "BaselineCode",
+			"source": "Code Defaults",
+			"text": "Padrões do código"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategoryAISettings",
+			"source": "General",
+			"text": "Geral"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategoryBarks",
+			"source": "Barks",
+			"text": "Falas"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategoryGlobal",
+			"source": "Global Tuning",
+			"text": "Ajuste global"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategoryMenuStyle",
+			"source": "Menu Style",
+			"text": "Estilo do menu"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategorySimulation",
+			"source": "Simulation",
+			"text": "Simulação"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "CategoryWeapons",
+			"source": "Weapons",
+			"text": "Armas"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "DifficultyElite",
+			"source": "Elite",
+			"text": "Elite"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "DifficultyRecruit",
+			"source": "Recruit",
+			"text": "Recruta"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "DifficultyRegular",
+			"source": "Regular",
+			"text": "Regular"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "DifficultyVeteran",
+			"source": "Veteran",
+			"text": "Veterano"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportOk",
+			"source": "Imported \"{0}\" into {1}.",
+			"text": "\"{0}\" importado para {1}."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportOkRenamed",
+			"source": "Imported into {0} as \"{1}\", because you already have a \"{2}\".",
+			"text": "Importado para {0} como \"{1}\", porque você já tem \"{2}\"."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetApplied",
+			"source": "Added and applied the preset \"{0}\".",
+			"text": "Predefinição \"{0}\" adicionada e aplicada."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetDetail",
+			"source": "{0} variant(s) came with it.",
+			"text": "Variantes incluídas: {0}."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetDetailSkipped",
+			"source": "{0} variant(s) came with it; {1} could not be read by this build.",
+			"text": "Variantes incluídas: {0}; ilegíveis nesta versão: {1}."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetNotApplied",
+			"source": "Added the preset \"{0}\", but none of its settings could be applied.",
+			"text": "Predefinição \"{0}\" adicionada, mas não foi possível aplicar nenhuma de suas configurações."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetOk",
+			"source": "Added the preset \"{0}\". {1} Select it to apply — nothing changed yet.",
+			"text": "Predefinição \"{0}\" adicionada. {1} Selecione-a para aplicar. Nada mudou ainda."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetReserved",
+			"source": "This preset is called \"{0}\", a name the game reserves.",
+			"text": "Esta predefinição se chama \"{0}\", um nome reservado pelo jogo."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportPresetWriteFailed",
+			"source": "Could not write the preset.",
+			"text": "Não foi possível gravar a predefinição."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportReservedName",
+			"source": "This code defines \"{0}\", a name the game reserves.",
+			"text": "Este código define \"{0}\", um nome reservado pelo jogo."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportUnknownCategory",
+			"source": "This code is for \"{0}\", which this build does not have.",
+			"text": "Este código é para \"{0}\", que não existe nesta versão."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportUnknownKind",
+			"source": "This code is neither a variant nor a preset.",
+			"text": "Este código não é uma variante nem uma predefinição."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportVersionMismatch",
+			"source": "This {0} code was written for a different version of the game and cannot be read.",
+			"text": "Este código de {0} foi feito para outra versão do jogo e não pode ser lido."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "ImportWriteFailed",
+			"source": "Could not write the variant file.",
+			"text": "Não foi possível gravar o arquivo da variante."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "MenuWindowTitle",
+			"source": "AI Settings",
+			"text": "Configurações de IA"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "PromoteNameTaken",
+			"source": "{0} already ships a variant called \"{1}\". Rename yours first.",
+			"text": "{0} já inclui uma variante chamada \"{1}\". Renomeie a sua primeiro."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "PromoteNotAuthoring",
+			"source": "Turn on authoring first — this writes the game's own files.",
+			"text": "Ative o modo de autoria primeiro: isto grava nos arquivos do próprio jogo."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "PromoteNotYours",
+			"source": "Only one of your own variants can be promoted.",
+			"text": "Só é possível promover uma variante sua."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "PromoteOk",
+			"source": "\"{0}\" now ships with {1}.",
+			"text": "\"{0}\" agora vem incluída em {1}."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "PromoteWriteFailed",
+			"source": "Could not write the shipped variant file.",
+			"text": "Não foi possível gravar o arquivo da variante incluída no jogo."
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "SimulationHigh",
+			"source": "High",
+			"text": "Alto"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "SimulationLow",
+			"source": "Low",
+			"text": "Baixo"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "SimulationNormal",
+			"source": "Normal",
+			"text": "Normal"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "SimulationPotato",
+			"source": "Potato",
+			"text": "Batata"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "TabBehaviour",
+			"source": "Behaviour",
+			"text": "Comportamento"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "TabDifficulty",
+			"source": "Difficulty",
+			"text": "Dificuldade"
+		},
+		{
+			"ns": "IRRAISettings",
+			"key": "TabPerformance",
+			"source": "Performance",
+			"text": "Desempenho"
+		},
+		{
+			"ns": "IRRCategorySelector",
+			"key": "Any",
+			"source": "Any",
+			"text": "Qualquer"
+		},
+		{
+			"ns": "IRRCategorySelector",
+			"key": "None",
+			"source": "None",
+			"text": "Nenhum"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "AddKey",
+			"source": "Add Key",
+			"text": "Adicionar quadro-chave"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "ClearKeys",
+			"source": "Clear",
+			"text": "Limpar"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Close",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Exit",
+			"source": "Exit Camera",
+			"text": "Sair da câmera"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Faster",
+			"source": "Faster",
+			"text": "Mais rápido"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "FirstKey",
+			"source": "Go To First Key",
+			"text": "Ir para o primeiro quadro-chave"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Grid",
+			"source": "Grid",
+			"text": "Grade"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "HideOverlay",
+			"source": "Hide Overlay",
+			"text": "Ocultar interface"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "NormalTime",
+			"source": "Normal Speed",
+			"text": "Velocidade normal"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "PathFmt",
+			"source": "Camera path: {0} keys",
+			"text": "Trajeto da câmera: {0} quadros-chave"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "PathPlayingFmt",
+			"source": "Camera path: {0} keys, playing {1}%",
+			"text": "Trajeto da câmera: {0} quadros-chave, reproduzindo {1}%"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Pause",
+			"source": "Pause",
+			"text": "Pausar"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "PausedSuffix",
+			"source": "  (paused)",
+			"text": "  (em pausa)"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "PlayPath",
+			"source": "Play",
+			"text": "Reproduzir"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "RemoveKey",
+			"source": "Remove Last",
+			"text": "Remover último"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "ResetDone",
+			"source": "Settings reset to defaults.",
+			"text": "Configurações padrão restauradas."
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "ResetSettings",
+			"source": "Reset Settings",
+			"text": "Redefinir configurações"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Resume",
+			"source": "Resume",
+			"text": "Continuar"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Saved",
+			"source": "Saved to your user config.",
+			"text": "Salvo na sua configuração de usuário."
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "SessionFmt",
+			"source": "Time x{0}{1}",
+			"text": "Tempo x{0}{1}"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "ShowOverlay",
+			"source": "Show Overlay",
+			"text": "Mostrar interface"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Slower",
+			"source": "Slower",
+			"text": "Mais lento"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "StopPath",
+			"source": "Stop",
+			"text": "Parar"
+		},
+		{
+			"ns": "IRRCinematicCameraMenu",
+			"key": "Title",
+			"source": "Cinematic Camera",
+			"text": "Câmera cinematográfica"
+		},
+		{
+			"ns": "IRRCinematicCameraOverlay",
+			"key": "KeyHelp",
+			"source": "WASD move   E/Space up   Q/Ctrl down   Wheel speed   Shift boost   Alt precision\nX/Z zoom   C/V roll   B level horizon   [ / ] focus pull   F focus at crosshair\nT track subject   Y follow subject   K add key   Backspace remove key   Enter play path\nP pause   , / . slower / faster   / normal speed   G grid   H hide overlay   Tab menu",
+			"text": "WASD mover   E/Space subir   Q/Ctrl descer   Roda velocidade   Shift acelerar   Alt precisão\nX/Z zoom   C/V inclinar   B nivelar horizonte   [ / ] ajustar foco   F focar na mira\nT rastrear alvo   Y seguir alvo   K adicionar quadro-chave   Backspace remover quadro-chave   Enter reproduzir trajeto\nP pausar   , / . mais lento / mais rápido   / velocidade normal   G grade   H ocultar sobreposição   Tab menu"
+		},
+		{
+			"ns": "IRRClothing",
+			"key": "GroomFitNoBinding",
+			"source": "{0}: mesh {1} has a groom fit without a binding (or a binding without a groom).",
+			"text": "{0}: a malha {1} tem um ajuste de groom sem vínculo (ou um vínculo sem groom)."
+		},
+		{
+			"ns": "IRRClothing",
+			"key": "GroomFitWrongTarget",
+			"source": "{0}: groom fit binding {1} targets {2}, not {3}.",
+			"text": "{0}: o vínculo de ajuste de groom {1} aponta para {2}, não para {3}."
+		},
+		{
+			"ns": "IRRClothing",
+			"key": "UnknownMaterialSlot",
+			"source": "{0}: mesh {1} has no material slot '{2}'.",
+			"text": "{0}: a malha {1} não tem o slot de material '{2}'."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "Added",
+			"source": "Added the preset \"{0}\". Select it to apply — nothing changed yet.",
+			"text": "Predefinição \"{0}\" adicionada. Selecione-a para aplicar. Nada mudou ainda."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "AddedRenamed",
+			"source": "Added the preset as \"{0}\", because you already have a \"{1}\". Select it to apply — nothing changed yet.",
+			"text": "Predefinição adicionada como \"{0}\", porque você já tem \"{1}\". Selecione-a para aplicar. Nada mudou ainda."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "Applied",
+			"source": "Added and applied the preset \"{0}\".",
+			"text": "Predefinição \"{0}\" adicionada e aplicada."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "AppliedRenamed",
+			"source": "Added and applied the preset as \"{0}\", because you already have a \"{1}\".",
+			"text": "Predefinição adicionada e aplicada como \"{0}\", porque você já tem \"{1}\"."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "EnterName",
+			"source": "Enter a name.",
+			"text": "Digite um nome."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "Exists",
+			"source": "A preset with this name already exists.",
+			"text": "Já existe uma predefinição com este nome."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "MissingPart",
+			"source": "This preset uses \"{0}\", which this build does not have.",
+			"text": "Esta predefinição usa \"{0}\", que não existe nesta versão."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NameLong",
+			"source": "This preset's name is longer than {0} characters.",
+			"text": "O nome desta predefinição tem mais de {0} caracteres."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NoBench",
+			"source": "Nothing is on the bench.",
+			"text": "Não há nada na bancada."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NoFreeName",
+			"source": "Could not find a free name for this preset.",
+			"text": "Não foi possível encontrar um nome livre para esta predefinição."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NoName",
+			"source": "This preset has no name.",
+			"text": "Esta predefinição não tem nome."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NoSave",
+			"source": "Weapon presets are unavailable.",
+			"text": "As predefinições de armas não estão disponíveis."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NoWeapon",
+			"source": "This preset is for an item this build does not have.",
+			"text": "Esta predefinição é para um item que não existe nesta versão."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NotPlaced",
+			"source": "Added the preset \"{0}\", but it could not be placed on the bench.",
+			"text": "Predefinição \"{0}\" adicionada, mas não foi possível colocá-la na bancada."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "NotWeapon",
+			"source": "This code is not a weapon preset.",
+			"text": "Este código não é uma predefinição de arma."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "OtherWeapon",
+			"source": "Saved the preset \"{0}\" for {1}. It shows up in your presets when that weapon is on the bench.",
+			"text": "Predefinição \"{0}\" salva para {1}. Ela aparece nas suas predefinições quando essa arma está na bancada."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "Saved",
+			"source": "Saved the preset \"{0}\".",
+			"text": "Predefinição \"{0}\" salva."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "TooLong",
+			"source": "Names can be at most {0} characters.",
+			"text": "Os nomes podem ter no máximo {0} caracteres."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "Version",
+			"source": "This weapon preset was written for a different version of the game and cannot be read.",
+			"text": "Esta predefinição de arma foi feita para outra versão do jogo e não pode ser lida."
+		},
+		{
+			"ns": "IRRGunsmithPreset",
+			"key": "WriteFailed",
+			"source": "Could not write the preset.",
+			"text": "Não foi possível gravar a predefinição."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "Copied",
+			"source": "Copied. Send the code to anyone — they paste it into the preset import box.",
+			"text": "Copiado. Envie o código a quem quiser: basta colar na caixa de importação de predefinições."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "CopyFailed",
+			"source": "Could not read the weapon on the bench.",
+			"text": "Não foi possível ler a arma na bancada."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "EnterName",
+			"source": "Enter a name.",
+			"text": "Digite um nome."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "NoBench",
+			"source": "Nothing is on the bench.",
+			"text": "Não há nada na bancada."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "NoGunsmith",
+			"source": "The weapon bench is unavailable.",
+			"text": "A bancada de armas não está disponível."
+		},
+		{
+			"ns": "IRRGunsmithPresetWidgets",
+			"key": "TooLong",
+			"source": "Names can be at most {0} characters.",
+			"text": "Os nomes podem ter no máximo {0} caracteres."
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "DetailLevel",
+			"source": "Level {0}",
+			"text": "Nível {0}"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "EmptyAll",
+			"source": "No upgrades available here.",
+			"text": "Nenhuma melhoria disponível aqui."
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "EmptyTracked",
+			"source": "No tracked upgrades.",
+			"text": "Nenhuma melhoria rastreada."
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "ListLevel",
+			"source": "Level {0}",
+			"text": "Nível {0}"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "MaxLevelDescription",
+			"source": "This upgrade is fully built.",
+			"text": "Esta melhoria está totalmente construída."
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "RequirementCount",
+			"source": "{0} / {1}",
+			"text": "{0} / {1}"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "StatusLocked",
+			"source": "Locked",
+			"text": "Bloqueada"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "StatusMax",
+			"source": "Max level",
+			"text": "Nível máximo"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "StatusMissing",
+			"source": "Incomplete",
+			"text": "Incompleta"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "StatusReady",
+			"source": "Ready",
+			"text": "Pronta"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "Track",
+			"source": "Track",
+			"text": "Rastrear"
+		},
+		{
+			"ns": "IRRHideoutUpgrades",
+			"key": "Untrack",
+			"source": "Untrack",
+			"text": "Parar de rastrear"
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "Complete_1",
+			"source": "Operation complete, operator. Clean execution in the field - your handler is more than pleased with the result. Your compensation has been cleared; collect it whenever you're ready.",
+			"text": "Operação concluída, Operador. Execução limpa em campo - seu contato está mais do que satisfeito com o resultado. Sua remuneração foi liberada; retire quando quiser."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "Complete_2",
+			"source": "Nice work out there. Objective secured without leaving a mess, and that buys you real goodwill with us. Your reward is waiting - don't leave it sitting.",
+			"text": "Bom trabalho lá fora. Objetivo garantido sem deixar bagunça, e isso conta muitos pontos com a gente. Sua recompensa está esperando - não a deixe parada."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "Complete_3",
+			"source": "Mission successful. You got the job done and the higher-ups are impressed with how you handled it. Head over and claim what you've earned.",
+			"text": "Missão bem-sucedida. Você fez o serviço, e o alto escalão gostou de como você lidou com tudo. Vá até lá e resgate o que é seu por mérito."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "Complete_4",
+			"source": "That's a wrap. The faction is happy with your execution on this one - exactly the kind of work we like to see. Your payment has been released for pickup.",
+			"text": "Encerrado. A facção gostou do seu desempenho nesta missão - exatamente o tipo de trabalho que gostamos de ver. Seu pagamento foi liberado para retirada."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "Complete_5",
+			"source": "Debrief received: flawless. You came through in the raid and the faction won't forget it. Your reward is ready to be collected at your convenience.",
+			"text": "Debriefing recebido: impecável. Você deu conta do recado na incursão, e a facção não vai esquecer. Sua recompensa está pronta para ser retirada quando quiser."
+		}
+	]
+}

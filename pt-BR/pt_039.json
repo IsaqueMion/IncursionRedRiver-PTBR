@@ -1,0 +1,1204 @@
+{
+	"texts": [
+		{
+			"ns": "IRRInbox",
+			"key": "OpComplete_1",
+			"source": "Operation complete on {Level}, operator. Item and cash rewards are in your inbox - collect them when you are ready.",
+			"text": "Operação concluída em {Level}, Operador. As recompensas em itens e dinheiro estão na sua caixa de entrada - resgate quando quiser."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "OpComplete_2",
+			"source": "The field work on {Level} is done. Your compensation is waiting in your messages.",
+			"text": "O trabalho em {Level} está feito. Sua remuneração espera nas suas mensagens."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "OpComplete_3",
+			"source": "Objective secured on {Level}. Payment has been cleared to your inbox.",
+			"text": "Objetivo garantido em {Level}. O pagamento foi liberado na sua caixa de entrada."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "OpCompletedOn",
+			"source": "Completed on {Level}.",
+			"text": "Concluída em {Level}."
+		},
+		{
+			"ns": "IRRInbox",
+			"key": "UnknownLevel",
+			"source": "this raid",
+			"text": "campo"
+		},
+		{
+			"ns": "IRRInventory",
+			"key": "SplitMaxAmount",
+			"source": "/ {0}",
+			"text": "/ {0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "AllOwned",
+			"source": "All owned",
+			"text": "Você tem tudo"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "BuyAndEquip",
+			"source": "Buy and equip",
+			"text": "Comprar e equipar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "BuyConfirm",
+			"source": "Buy the missing items for {0} and equip \"{1}\"? Gear you are wearing goes to the stash.",
+			"text": "Comprar os itens que faltam por {0} e equipar \"{1}\"? O equipamento em uso vai para o depósito."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "BuyHeadline",
+			"source": "Buy Loadout?",
+			"text": "Comprar conjunto?"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Cancel",
+			"source": "Cancel",
+			"text": "Cancelar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "CannotEquip",
+			"source": "This loadout can't be equipped right now.",
+			"text": "Não é possível equipar este conjunto agora."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "CashFormat",
+			"source": "${0}",
+			"text": "${0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Close",
+			"source": "Close",
+			"text": "Fechar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "CodeLength",
+			"source": "{0} characters",
+			"text": "{0} caracteres"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Copied",
+			"source": "Loadout code copied.",
+			"text": "Código do conjunto copiado."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "CopyCode",
+			"source": "Copy code",
+			"text": "Copiar código"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "DefaultExportName",
+			"source": "Loadout",
+			"text": "Conjunto"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Delete",
+			"source": "Delete",
+			"text": "Excluir"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "DeleteConfirm",
+			"source": "Delete loadout \"{0}\"? Your gear and stash are not affected.",
+			"text": "Excluir o conjunto \"{0}\"? Seu equipamento e seu depósito não serão afetados."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "DeleteHeadline",
+			"source": "Delete Loadout?",
+			"text": "Excluir conjunto?"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "EnterName",
+			"source": "Enter a name.",
+			"text": "Digite um nome."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Equip",
+			"source": "Equip",
+			"text": "Equipar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "EquipFailed",
+			"source": "The loadout could not be equipped.",
+			"text": "Não foi possível equipar o conjunto."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "EquipHeadline",
+			"source": "Equip {0}",
+			"text": "Equipar {0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "EquipSaveFailed",
+			"source": "The loadout could not be saved. Your gear and stash were restored.",
+			"text": "Não foi possível salvar o conjunto. Seu equipamento e seu depósito foram restaurados."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Equipped",
+			"source": "Loadout equipped.",
+			"text": "Conjunto equipado."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "EquippedMissing",
+			"source": "Loadout equipped. {0} items couldn't be bought.",
+			"text": "Conjunto equipado. Não foi possível comprar {0} itens."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ExportHeadline",
+			"source": "Export Loadout",
+			"text": "Exportar conjunto"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ExportSummary",
+			"source": "{0} items · {1} KG",
+			"text": "{0} itens · {1} KG"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Import",
+			"source": "Import",
+			"text": "Importar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ImportHeadline",
+			"source": "Import Loadout",
+			"text": "Importar conjunto"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ItemsOwned",
+			"source": "{0} items · {1} owned",
+			"text": "{0} itens · você tem {1}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "MarkedCoinsFormat",
+			"source": "{0} marked coins",
+			"text": "{0} moedas marcadas"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "NothingToExport",
+			"source": "You aren't wearing any gear to export.",
+			"text": "Você não está usando nenhum equipamento para exportar."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "NothingToSave",
+			"source": "You aren't wearing any gear to save.",
+			"text": "Você não está usando nenhum equipamento para salvar."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "OverviewCash",
+			"source": "$ {0}",
+			"text": "$ {0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "OverviewSkipped",
+			"source": "{0} unavailable {0}|plural(one=item is,other=items are) skipped.",
+			"text": "{0} {0}|plural(one=item indisponível será ignorado,other=itens indisponíveis serão ignorados)."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "OverwriteWarning",
+			"source": "Overwrites slot {0} \"{1}\".",
+			"text": "Substitui o espaço {0} \"{1}\"."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "PasteFirst",
+			"source": "Paste a loadout code first.",
+			"text": "Cole um código de conjunto primeiro."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "PriceChanged",
+			"source": "The loadout price changed. Select Equip again to review it.",
+			"text": "O preço do conjunto mudou. Selecione Equipar de novo para revisar."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "PriceSeparator",
+			"source": " · ",
+			"text": " · "
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "PurchaseChanged",
+			"source": "The loadout purchase could not be completed. Review it and try again.",
+			"text": "Não foi possível concluir a compra do conjunto. Revise e tente de novo."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ReasonLoyalty",
+			"source": "Needs a higher trader loyalty",
+			"text": "Exige mais lealdade com o comerciante"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ReasonNotSold",
+			"source": "Not sold by any trader",
+			"text": "Nenhum comerciante vende"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ReasonParent",
+			"source": "The item it belongs to is unavailable",
+			"text": "O item ao qual pertence está indisponível"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ReasonStock",
+			"source": "Out of stock",
+			"text": "Sem estoque"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ReasonVitalPart",
+			"source": "Skipped: a part it needs is unavailable",
+			"text": "Ignorado: uma peça necessária está indisponível"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Rename",
+			"source": "Rename",
+			"text": "Renomear"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "RenameHeadline",
+			"source": "Rename Loadout",
+			"text": "Renomear conjunto"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "RowCount",
+			"source": "x{0}",
+			"text": "x{0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Save",
+			"source": "Save",
+			"text": "Salvar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "SlotButton",
+			"source": "Slot {0} · {1}",
+			"text": "Espaço {0} · {1}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "SlotEmpty",
+			"source": "Empty",
+			"text": "Vazio"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "SlotTitle",
+			"source": "Slot {0}",
+			"text": "Espaço {0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "StripMore",
+			"source": "+{0}\n{0}|plural(one=item,other=items)",
+			"text": "+{0}\n{0}|plural(one=item,other=itens)"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ToBuy",
+			"source": "{0} to buy",
+			"text": "{0} a comprar"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Unavailable",
+			"source": "{0} unavailable",
+			"text": "Indisponíveis: {0}"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "UnresolvedParts",
+			"source": "The loadout could not be assembled with the available parts.",
+			"text": "Não foi possível montar o conjunto com as peças disponíveis."
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "ValidCode",
+			"source": "Valid code · {0} · {1} items",
+			"text": "Código válido · {0} · {1} itens"
+		},
+		{
+			"ns": "IRRLoadouts",
+			"key": "Weight",
+			"source": "{0} kg",
+			"text": "{0} kg"
+		},
+		{
+			"ns": "IRRMissionBriefingControl",
+			"key": "DurationFormat",
+			"source": " / {0}",
+			"text": " / {0}"
+		},
+		{
+			"ns": "IRRModWarning",
+			"key": "Body",
+			"source": "Mods are installed:\n\n{0}\n\nMods made for an older version of the game often crash it at startup after an update. If the game crashes with \"Corrupt data found\", remove or update the mods in Content\\Paks (~mods, LogicMods). Steam \"Verify integrity\" does not remove them.\n\nThis message shows again when the game updates or your mods change.",
+			"text": "Há mods instalados:\n\n{0}\n\nMods feitos para uma versão mais antiga costumam travar o jogo na inicialização depois de uma atualização. Se o jogo fechar com o erro \"Corrupt data found\", remova ou atualize os mods em Content\\Paks (~mods, LogicMods). A verificação de integridade do Steam não os remove.\n\nEsta mensagem reaparece quando o jogo é atualizado ou seus mods mudam."
+		},
+		{
+			"ns": "IRRModWarning",
+			"key": "Title",
+			"source": "Mods detected",
+			"text": "Mods detectados"
+		},
+		{
+			"ns": "IRROptic",
+			"key": "RangefinderHolding",
+			"source": "HOLD",
+			"text": "TRAVADO"
+		},
+		{
+			"ns": "IRROptic",
+			"key": "RangefinderScanning",
+			"source": "SCAN",
+			"text": "ESCANEAR"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetAll",
+			"source": "All save data",
+			"text": "Todos os dados salvos"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetInventory",
+			"source": "Inventory",
+			"text": "Inventário"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetMission",
+			"source": "Mission progress",
+			"text": "Progresso das missões"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetSafehouse",
+			"source": "Safehouse",
+			"text": "Esconderijo"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetSeparator",
+			"source": ", ",
+			"text": ", "
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetSettings",
+			"source": "Game settings",
+			"text": "Configurações do jogo"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetStash",
+			"source": "Stash",
+			"text": "Depósito"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetVendor",
+			"source": "Vendor",
+			"text": "Comerciante"
+		},
+		{
+			"ns": "IRRPatch",
+			"key": "ResetWorld",
+			"source": "World state",
+			"text": "Estado do mundo"
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "Imported",
+			"source": "Imported \"{0}\" into loadout {1}.",
+			"text": "\"{0}\" importado para o conjunto {1}."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "MissingItem",
+			"source": "This loadout uses \"{0}\", which this build does not have.",
+			"text": "Este conjunto usa \"{0}\", que não existe nesta versão."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "NotLoadout",
+			"source": "This code is not a loadout.",
+			"text": "Este código não é um conjunto."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "PickSlot",
+			"source": "Choose a loadout slot.",
+			"text": "Escolha um espaço de conjunto."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "SaveBlocked",
+			"source": "Loadouts can't be saved right now.",
+			"text": "Não é possível salvar conjuntos agora."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "SaveFailed",
+			"source": "The loadout could not be saved.",
+			"text": "Não foi possível salvar o conjunto."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "Version",
+			"source": "This loadout was written for a different version of the game and cannot be read.",
+			"text": "Este conjunto foi feito para outra versão do jogo e não pode ser lido."
+		},
+		{
+			"ns": "IRRPlayerLoadoutShare",
+			"key": "WeaponCode",
+			"source": "This is a weapon preset code. Import it at the gunsmith.",
+			"text": "Este é um código de predefinição de arma. Importe-o no armeiro."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "AlreadyOffered",
+			"source": "Already on the table.",
+			"text": "Já está na mesa."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "CountFormat",
+			"source": "x{0}",
+			"text": "x{0}"
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "EmptyTable",
+			"source": "Nothing on the table.",
+			"text": "Nada na mesa."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "ForeignItem",
+			"source": "Only your own items or the trader's stock can be traded.",
+			"text": "Só é possível negociar seus próprios itens ou o estoque do comerciante."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "HandInExceedsValueNoChange",
+			"source": "This trader won't pay out your overpay of $ {0}. You won't get any money back, so trade wisely.",
+			"text": "Este comerciante não devolve o excedente de $ {0}. Você não receberá troco, então negocie com cuidado."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "InvalidItem",
+			"source": "Invalid item.",
+			"text": "Item inválido."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "ItemGone",
+			"source": "An offered item is no longer available.",
+			"text": "Um item oferecido não está mais disponível."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoCashAccepted",
+			"source": "This trader doesn't take money. Hand in $ {0} more in goods.",
+			"text": "Este comerciante não aceita dinheiro. Entregue mais $ {0} em mercadorias."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoInventory",
+			"source": "No inventory.",
+			"text": "Sem inventário."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoSession",
+			"source": "No trader session.",
+			"text": "Sem sessão com o comerciante."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoSpace",
+			"source": "Not enough space in your inventory.",
+			"text": "Não há espaço suficiente no seu inventário."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoStockSpace",
+			"source": "The trader has no room for that.",
+			"text": "O comerciante não tem espaço para isso."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NoTable",
+			"source": "No trade table.",
+			"text": "Sem mesa de troca."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NotEnoughCash",
+			"source": "Not enough cash. Missing $ {0}",
+			"text": "Dinheiro insuficiente. Faltam $ {0}"
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "NotWanted",
+			"source": "The trader isn't interested in this.",
+			"text": "O comerciante não tem interesse nisto."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "PartOfStockItem",
+			"source": "Only sold together with the item it is attached to.",
+			"text": "Vendido somente junto com o item em que está acoplado."
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "TradeBalance",
+			"source": "Balance $ {0}",
+			"text": "Saldo $ {0}"
+		},
+		{
+			"ns": "IRRRaidTrader",
+			"key": "ValueFormat",
+			"source": "{0} $",
+			"text": "{0} $"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "CashLineFormat",
+			"source": "${0} {1}",
+			"text": "${0} {1}"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "CashValueFormat",
+			"source": "${0}",
+			"text": "${0}"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "ExperienceLineFormat",
+			"source": "+{0} EXP",
+			"text": "+{0} EXP"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "ExperienceTitle",
+			"source": "Experience",
+			"text": "Experiência"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "FactionReputationTitle",
+			"source": "Faction Reputation",
+			"text": "Reputação com a facção"
+		},
+		{
+			"ns": "IRRReward",
+			"key": "ItemLineFormat",
+			"source": "{0}x {1}",
+			"text": "{0}x {1}"
+		},
+		{
+			"ns": "IRRSecureContainer",
+			"key": "DefaultBody",
+			"source": "Items recovered from your secure container.",
+			"text": "Itens recuperados do seu recipiente seguro."
+		},
+		{
+			"ns": "IRRSecureContainer",
+			"key": "DefaultTitle",
+			"source": "Secure Container",
+			"text": "Recipiente seguro"
+		},
+		{
+			"ns": "IRRSettingCondition",
+			"key": "Unsupported",
+			"source": "Not supported on this system.",
+			"text": "Incompatível com este sistema."
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_DLSS",
+			"source": "NVIDIA DLSS Frame Generation",
+			"text": "Geração de quadros NVIDIA DLSS"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_DLSS3X",
+			"source": "NVIDIA DLSS Multi Frame Generation 3x",
+			"text": "Geração de múltiplos quadros NVIDIA DLSS 3x"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_DLSS4X",
+			"source": "NVIDIA DLSS Multi Frame Generation 4x",
+			"text": "Geração de múltiplos quadros NVIDIA DLSS 4x"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_FSR",
+			"source": "AMD FSR Frame Generation",
+			"text": "Geração de quadros AMD FSR"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_Off",
+			"source": "Off",
+			"text": "Desativado"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_Unsupported",
+			"source": "Not available on this system (requires DirectX 12).",
+			"text": "Não disponível neste sistema (requer DirectX 12)."
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_XeSS",
+			"source": "Intel XeSS Frame Generation",
+			"text": "Geração de quadros Intel XeSS"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_XeSS3X",
+			"source": "Intel XeSS Frame Generation 3x",
+			"text": "Geração de quadros Intel XeSS 3x"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "FrameGeneration_XeSS4X",
+			"source": "Intel XeSS Frame Generation 4x",
+			"text": "Geração de quadros Intel XeSS 4x"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "LowLatency_Boost",
+			"source": "On + Boost",
+			"text": "Ativado + Boost"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "LowLatency_Off",
+			"source": "Off",
+			"text": "Desativado"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "LowLatency_On",
+			"source": "On",
+			"text": "Ativado"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "LowLatency_Unsupported",
+			"source": "Not available on this GPU.",
+			"text": "Não disponível nesta GPU."
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Quality_Balanced",
+			"source": "Balanced",
+			"text": "Equilibrado"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Quality_NativeAA",
+			"source": "Native AA",
+			"text": "AA nativo"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Quality_Performance",
+			"source": "Performance",
+			"text": "Desempenho"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Quality_Quality",
+			"source": "Quality",
+			"text": "Qualidade"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Quality_UltraPerformance",
+			"source": "Ultra Performance",
+			"text": "Ultradesempenho"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "RayReconstruction_Unsupported",
+			"source": "Requires an NVIDIA RTX GPU.",
+			"text": "Requer uma GPU NVIDIA RTX."
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_DLSS",
+			"source": "NVIDIA DLSS",
+			"text": "NVIDIA DLSS"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_FSR",
+			"source": "AMD FSR",
+			"text": "AMD FSR"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_FXAA",
+			"source": "FXAA",
+			"text": "FXAA"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_None",
+			"source": "Off",
+			"text": "Desativado"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_TAA",
+			"source": "TAA",
+			"text": "TAA"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_TSR",
+			"source": "TSR",
+			"text": "TSR"
+		},
+		{
+			"ns": "IRRSettingHandler_Upscaling",
+			"key": "Upscaler_XeSS",
+			"source": "Intel XeSS",
+			"text": "Intel XeSS"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIDamage",
+			"source": "Standard AI Damage Multiplier",
+			"text": "Multiplicador de dano padrão da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIDamageDesc",
+			"source": "Multiplies all damage dealt by regular bots, to players and to other bots alike. 1.0 is unchanged, 2.0 doubles it.",
+			"text": "Multiplica todo o dano causado por bots comuns, tanto a jogadores quanto a outros bots. 1.0 não altera nada, 2.0 dobra o dano."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIDifficulty",
+			"source": "AI Difficulty",
+			"text": "Dificuldade da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIDifficultyDesc",
+			"source": "Sets how hard the bots are: how fast they react, how well they see and aim, and how much damage is dealt. Pick Custom to change the settings below yourself.",
+			"text": "Define a dificuldade dos bots: a rapidez com que reagem, o quanto enxergam e miram bem e quanto dano é causado. Escolha Personalizado para mudar você mesmo as configurações abaixo."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIMemoryLength",
+			"source": "AI Memory Length",
+			"text": "Duração da memória da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AIMultiplier",
+			"source": "AI Count Multiplier",
+			"text": "Multiplicador de quantidade de IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AISimulation",
+			"source": "AI Simulation",
+			"text": "Simulação da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AISimulationDesc",
+			"source": "Controls how much the AI costs your CPU in raid. Trades the visual quality and smoothness of distant bots for CPU overhead. Pick Custom to set the optimization ranges yourself.",
+			"text": "Controla quanto a IA exige da sua CPU na incursão. Reduz a qualidade visual e a suavidade dos bots distantes para aliviar a CPU. Escolha Personalizado para definir você mesmo as distâncias de otimização."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AimAndShoot",
+			"source": "Aim and Shoot",
+			"text": "Mira e disparo"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AimInitialDelay",
+			"source": "Aim Initial Delay Multiplier",
+			"text": "Multiplicador de atraso inicial da mira"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "AimRecoveryDelay",
+			"source": "Aim Recovery Delay Multiplier",
+			"text": "Multiplicador de atraso de recuperação da mira"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "BaseSenseDelay",
+			"source": "Base Sense Delay",
+			"text": "Atraso base dos sentidos"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Behavior",
+			"source": "Behavior",
+			"text": "Comportamento"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "BossDamage",
+			"source": "Boss Damage Multiplier",
+			"text": "Multiplicador de dano de chefes"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "BossDamageDesc",
+			"source": "Multiplies all damage dealt by bosses. 1.0 is unchanged, 2.0 doubles it.",
+			"text": "Multiplica todo o dano causado por chefes. 1.0 não altera nada, 2.0 dobra o dano."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "CanAimForHead",
+			"source": "Can Aim For Head",
+			"text": "Pode mirar na cabeça"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Damage",
+			"source": "Damage",
+			"text": "Dano"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "DeliberateMissChance",
+			"source": "Deliberate Miss Chance",
+			"text": "Chance de erro proposital"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "DeliberateMissTime",
+			"source": "Deliberate Miss Time",
+			"text": "Tempo de erro proposital"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Difficulty",
+			"source": "Difficulty",
+			"text": "Dificuldade"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "FiredUponSearchTime",
+			"source": "Fired Upon Search Time",
+			"text": "Tempo de busca sob fogo"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "FirstContactDelay",
+			"source": "First Contact Additional Delay",
+			"text": "Atraso adicional no primeiro contato"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "FullAutoBurstLength",
+			"source": "Full Auto Burst Length Multiplier",
+			"text": "Multiplicador de duração da rajada no automático"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "FullAutoMaxDistance",
+			"source": "Full Auto Max Distance",
+			"text": "Distância máx. do automático"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "General",
+			"source": "General",
+			"text": "Geral"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "GrenadeInaccuracy",
+			"source": "Grenade Inaccuracy",
+			"text": "Imprecisão das granadas"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "LaserDetection",
+			"source": "Laser Detection",
+			"text": "Detecção de laser"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level1Range",
+			"source": "Level 1 Range",
+			"text": "Distância do nível 1"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level1RangeDesc",
+			"source": "When bots are further than this from every human player, their update rate and movement are slightly reduced to lower their CPU cost.",
+			"text": "Quando os bots estão além desta distância de todos os jogadores humanos, sua taxa de atualização e seu movimento são levemente reduzidos para diminuir o custo de CPU."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level2Range",
+			"source": "Level 2 Range",
+			"text": "Distância do nível 2"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level2RangeDesc",
+			"source": "When bots are further than this from every human player, their update rate is moderately reduced and their movement physics are simplified.",
+			"text": "Quando os bots estão além desta distância de todos os jogadores humanos, sua taxa de atualização é moderadamente reduzida e sua física de movimento é simplificada."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level3Range",
+			"source": "Level 3 Range",
+			"text": "Distância do nível 3"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level3RangeDesc",
+			"source": "When bots are further than this from every human player, their update rate is heavily reduced and their movement physics are at their simplest.",
+			"text": "Quando os bots estão além desta distância de todos os jogadores humanos, sua taxa de atualização é fortemente reduzida e sua física de movimento fica no modo mais simples."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level4Range",
+			"source": "Level 4 Range",
+			"text": "Distância do nível 4"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Level4RangeDesc",
+			"source": "When bots are further than this from every human player, their movement is switched off entirely to lower their CPU cost.",
+			"text": "Quando os bots estão além desta distância de todos os jogadores humanos, seu movimento é totalmente desligado para diminuir o custo de CPU."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "LightDetection",
+			"source": "Light Detection",
+			"text": "Detecção de luz"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MaxMovementTickRate",
+			"source": "Max Movement Tick Rate",
+			"text": "Taxa máx. de atualização de movimento"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MaxSearchAreaSize",
+			"source": "Max Search Area Size",
+			"text": "Tamanho máx. da área de busca"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MaxSearchDistance",
+			"source": "Max Search Distance",
+			"text": "Distância máx. de busca"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MaxSearchersAtOnce",
+			"source": "Max Searchers At Once",
+			"text": "Máx. de bots em busca"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MaxSearchersPerTarget",
+			"source": "Max Searchers Per Enemy",
+			"text": "Máx. de bots em busca por inimigo"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MuzzleFlashScale",
+			"source": "AI Muzzle Flash Size",
+			"text": "Tamanho do clarão de disparo da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "MuzzleFlashScaleDesc",
+			"source": "Scales the muzzle flash of bot weapons so their fire is easier to spot. 1.0 is the normal size.",
+			"text": "Ajusta o clarão de disparo das armas dos bots para que seus tiros sejam mais fáceis de avistar. 1.0 é o tamanho normal."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "OnTargetAimThreshold",
+			"source": "On Target Aim Threshold",
+			"text": "Limiar de mira no alvo"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "OptimizationRanges",
+			"source": "AI Optimization Ranges",
+			"text": "Distâncias de otimização da IA"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Perception",
+			"source": "Perception and Senses",
+			"text": "Percepção e sentidos"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PerceptionAngle",
+			"source": "Perception Angle",
+			"text": "Ângulo de percepção"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PerceptionDistanceFalloff",
+			"source": "Distance Sight Falloff",
+			"text": "Perda de visão por distância"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PerceptionMinScore",
+			"source": "Perception Min Score",
+			"text": "Pontuação mín. de percepção"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PerceptionRange",
+			"source": "Perception Range",
+			"text": "Alcance da percepção"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PerceptionShareRadius",
+			"source": "Perception Share Radius",
+			"text": "Raio de percepção compartilhada"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PickCustom",
+			"source": "Select Custom to change these settings.",
+			"text": "Selecione Personalizado para mudar estas configurações."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PlayerDamage",
+			"source": "Player Damage Multiplier",
+			"text": "Multiplicador de dano do jogador"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "PlayerDamageDesc",
+			"source": "Multiplies all damage dealt by players. 1.0 is unchanged, 2.0 doubles it.",
+			"text": "Multiplica todo o dano causado por jogadores. 1.0 não altera nada, 2.0 dobra o dano."
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "RepeatSenseCoef",
+			"source": "Repeat Sense Coef",
+			"text": "Coef. de nova percepção"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Search",
+			"source": "Search",
+			"text": "Busca"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "SearchCasualtyHoldTime",
+			"source": "Casualty Hold Time",
+			"text": "Tempo de retenção de baixas"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Simulation",
+			"source": "Simulation",
+			"text": "Simulação"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "SuppressTargets",
+			"source": "Suppress Targets",
+			"text": "Suprimir alvos"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "ThrowGrenades",
+			"source": "Throw Grenades",
+			"text": "Arremessar granadas"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "TimeToSee",
+			"source": "Time To See",
+			"text": "Tempo para avistar"
+		},
+		{
+			"ns": "IRRSettingImporter_AISettings",
+			"key": "Vision",
+			"source": "Vision",
+			"text": "Visão"
+		},
+		{
+			"ns": "IRRSettingKeyBindingLibrary",
+			"key": "NameSeparator",
+			"source": ", ",
+			"text": ", "
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "ImportForeign",
+			"source": "That preset belongs to other settings.",
+			"text": "Essa predefinição pertence a outras configurações."
+		}
+	]
+}

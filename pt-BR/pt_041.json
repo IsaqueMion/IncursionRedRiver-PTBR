@@ -1,0 +1,298 @@
+{
+	"texts": [
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.A.Subtitle.00",
+			"source": "Each death is on <strong>SỪNG TRÂU</>, remember that. But, whatever his reasons, you’re done, head back to the safehouse.",
+			"text": "Cada morte é culpa de <strong>SỪNG TRÂU</>, lembre-se disso. Mas, sejam quais forem os motivos dele, você terminou. Volte ao esconderijo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.Briefing.Text.00",
+			"source": "<strong>VLF</> has assigned you a mission. My other tasks have been resolved for the moment, and I can be fully present, though I have been watching. A quick recap to ensure we are on the same page: You were sent to get a copy of the footage from the trail cameras, and through it both the <strong>UICS</> and <strong>FANG</> found evidence that the <strong>VLF</> was involved at the market. You dropped off a USB with the footage, hoping the <strong>VLF</> would deal with their own internal issues. Now, <strong>SỪNG TRÂU</> has assigned you a mission, though it’s not the response I am sure either of us expected. Here is what he said:",
+			"text": "A <strong>VLF</> designou uma missão para você. Minhas outras tarefas estão resolvidas por ora e posso dar atenção total a você, embora eu tenha acompanhado tudo. Uma recapitulação rápida para garantir que estamos na mesma página: você foi atrás de uma cópia das filmagens das câmeras da trilha e, por meio delas, tanto a <strong>UICS</> quanto a <strong>FANG</> encontraram provas de que a <strong>VLF</> estava envolvida no que acontecia no mercado. Você deixou um pen drive com as filmagens, na esperança de que a <strong>VLF</> resolvesse os próprios problemas internos. Agora, <strong>SỪNG TRÂU</> designou uma missão para você, mas com certeza não é a resposta que você ou eu esperávamos. Isto foi o que ele disse:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.Briefing.Text.01",
+			"source": "<italic>I am impressed that you have not told others what you do for me. You do good by keeping up appearances by work with Leader</> <strongitalic>LÂM</> <italic>also. Lực lượng An ninh Liên lục địa [the</> <strongitalic>UICS</><italic>] have crossed the line. They attack the Mặt Trận Giải Phóng Việt Nam [</><strongitalic>VLF</><italic>]. They say they here to help our people but spy bọn tây left traces. They kill anh em giải phóng [Liberation Brothers] and</> <redacted>adskjflkasdjf dskfjkldsj fk dkjfkdf kdjfkdjfkdjfkd fjj</><italic>. Fight back!</>",
+			"text": "<italic>Estou impressionado que você não contou a outros o que faz para mim. Você faz bem em manter as aparências trabalhando também com Líder</> <strongitalic>LÂM</><italic>. Lực lượng An ninh Liên lục địa [a</> <strongitalic>UICS</><italic>] passaram do limite. Eles atacam Mặt Trận Giải Phóng Việt Nam [</><strongitalic>VLF</><italic>]. Dizem que estão aqui para ajudar nosso povo, mas espião bọn tây deixou rastros. Eles matam anh em giải phóng [Irmãos da Libertação] e</> <redacted>adskjflkasdjf dskfjkldsj fk dkjfkdf kdjfkdjfkdjfkd fjj</><italic>. Revide!</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.Briefing.Text.02",
+			"source": "He did not address the footage at all, and <strong>FANG</> has not noted large amounts of <strong>UICS</> slaughter in the way he implies. Those “traces” are probably the USB drive you left, though he’s still playing his cards close to his chest. Given their infighting, it may be that <strong>LÂM ALEXANDRE</> has not seen the footage if <strong>SỪNG TRÂU</> got to it first. It could be that <strong>SỪNG TRÂU</> is waiting before dealing with their internal problems… I’m sure you will be contacted to deal with those problems when the time comes. You’ve certainly become invaluable to him. Congrats. Anyway, your mission: take out a significant number of <strong>UICS</>. If you have ethical concerns, feel free to purge the especially violent ideologues among them. Good luck and get out.",
+			"text": "Ele nem tocou no assunto das filmagens, e a <strong>FANG</> não registrou nenhum grande massacre cometido pela <strong>UICS</> como ele dá a entender. Esses “rastros” são provavelmente o pen drive que você deixou, embora ele ainda esteja escondendo o jogo. Com a briga interna deles, pode ser que <strong>LÂM ALEXANDRE</> não tenha visto as filmagens, se <strong>SỪNG TRÂU</> chegou a elas primeiro. Pode ser que <strong>SỪNG TRÂU</> esteja esperando antes de lidar com os problemas internos… Tenho certeza de que vão chamar você para cuidar desses problemas quando chegar a hora. Sem dúvida, você se tornou indispensável para ele. Parabéns. Enfim, sua missão: elimine um número considerável de soldados da <strong>UICS</>. Se tiver dilemas éticos, sinta-se à vontade para expurgar os ideólogos mais violentos entre eles. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.Debriefing.Text.00",
+			"source": "Let’s see if killing <strong>UICS</> soldiers triggers anything. So far we haven’t picked up any hint that they’re reacting to the footage by dealing with their potential internal corruption. We might need to force their hand, but I’m not sure. Let’s see what <strong>FANG</> decides to do.",
+			"text": "Vamos ver se matar soldados da <strong>UICS</> provoca alguma coisa. Até agora não captamos nenhum indício de que eles estejam reagindo às filmagens e combatendo uma possível corrupção interna. Talvez a gente precise obrigá-los a agir, mas não sei ao certo. Vamos ver o que a <strong>FANG</> decide fazer."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0018.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.B.Subtitle.00",
+			"source": "Those are indeed the papers, must be something notable if <strong>IGC</> movements only now triggered a <strong>VLF</> red flag.",
+			"text": "São esses os documentos mesmo. Deve ser algo importante, se só agora os movimentos da <strong>IGC</> acenderam um sinal de alerta na <strong>VLF</>."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Briefing.Text.00",
+			"source": "<strong>VLF</> Leader <strong>LÂM ALEXANDRE</> has sent a mission where he seems worried about <strong>IGC</> movements. His eyes are turned towards <strong>DELTA</> and the <strong>IGC</> in a way that your previous <strong>VLF</> missions have not been. It could be a more genuine addressing of the military threat that the <strong>IGC</> poses to the <strong>VLF</>. This is what he sent:",
+			"text": "O líder da <strong>VLF</>, <strong>LÂM ALEXANDRE</>, enviou uma missão em que parece preocupado com os movimentos da <strong>IGC</>. Os olhos dele estão voltados para <strong>DELTA</> e para a <strong>IGC</> de um jeito que não se via nas suas missões anteriores da <strong>VLF</>. Pode ser uma resposta mais genuína à ameaça militar que a <strong>IGC</> representa para a <strong>VLF</>. Isto foi o que ele enviou:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Briefing.Text.01",
+			"source": "<italic>I know</> <strongitalic>SỪNG TRÂU</> <italic>uses you for many missions. You will do this for me. Get the papers on troop movement from the command housing on</> <strongitalic>DELTA</><italic>. While</> <strongitalic>SỪNG TRÂU</> <italic>does not care about or enemy, I do.</>",
+			"text": "<italic>Sei que</> <strongitalic>SỪNG TRÂU</> <italic>usa você para muitas missões. Você vai fazer esta para mim. Pegue os documentos sobre movimentação de tropas no alojamento do comando em</> <strongitalic>DELTA</><italic>.</> <strongitalic>SỪNG TRÂU</> <italic>não se importa com nosso inimigo, mas eu me importo.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Briefing.Text.02",
+			"source": "It’s short. Seems a bit <italic>operational</>. A bit too normal a response if he had seen the footage or heard about what it contained from the other <strong>VLF</> leadership. It's certainly something to note. Also, <strong>FANG</> wants you to use this opportunity to download the last of the faction weather data. I’ve been authorized to share the following:",
+			"text": "É curta. Parece meio <italic>operacional</>. Uma resposta normal demais para quem teria visto as filmagens ou ouvido do restante da liderança da <strong>VLF</> o que elas continham. Com certeza é algo a se notar. Além disso, a <strong>FANG</> quer que você aproveite a oportunidade para baixar os últimos dados meteorológicos das facções. Tenho autorização para compartilhar o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Briefing.Text.03",
+			"source": "The last piece of the satellite antenna is inbound through the same <strong>IGC</> trucks. It will not arrive for several days. Given the imminent completion of the antenna, it is now important that you know about its operation. The satellite that will periodically orbit over Vietnam reads, among other things, temperature data. This is the same reason you are acquiring each faction’s regional weather data. Due to the positioning of the satellite, its readings cannot cover the full region needed. The data you have been collecting fills in those gaps. These specific temperature readings include the W-Band, 75 to 110 GHz, our primary region of interest. Upon completing the satellite connection, <strong>FANG</> will be able to spot anomalies in the region.",
+			"text": "A última peça da antena do satélite está a caminho nos mesmos caminhões da <strong>IGC</>. Ela ainda vai levar vários dias para chegar. Como a antena está prestes a ser concluída, agora é importante que você saiba como ela funciona. O satélite que vai orbitar periodicamente sobre o Vietnã lê, entre outras coisas, dados de temperatura. É por esse mesmo motivo que você está obtendo os dados meteorológicos regionais de cada facção. Devido à posição do satélite, as leituras dele não conseguem cobrir toda a região necessária. Os dados que você vem coletando preenchem essas lacunas. Essas leituras específicas de temperatura incluem a Banda W, de 75 a 110 GHz, nossa principal faixa de interesse. Com a conexão ao satélite concluída, a <strong>FANG</> poderá detectar anomalias na região."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Briefing.Text.04",
+			"source": "<strong>FANG</> are still being cagey, aren't they? But what you need to complete is clear. Quick recap: <strong>DELTA</>, command housing papers, communication building, download GCPS temperature data, good luck, get out.",
+			"text": "A <strong>FANG</> continua cheia de segredos, não é? Mas o que você precisa fazer está claro. Recapitulando: <strong>DELTA</>, documentos no alojamento do comando, prédio de comunicações, baixar os dados de temperatura para o GCPS, boa sorte, saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Debriefing.Text.00",
+			"source": "Nicely done. I wonder what the <strong>VLF</> will do with that troop movement information. <strong>FANG</> will also analyze what you sent over in case it’s helpful to their cause. If any of the findings are relevant to you or your mission, it will show up on your terminal.",
+			"text": "Bom trabalho. O que será que a <strong>VLF</> vai fazer com essas informações sobre a movimentação de tropas? A <strong>FANG</> também vai analisar o que você enviou, caso seja útil para a causa dela. Se alguma descoberta for relevante para você ou para a sua missão, ela vai aparecer no seu terminal."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0019.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.A.Subtitle.00",
+			"source": "Fuck, did you say the trucks are filled with marble?.... <strong>UICS</>…. They must have intercepted the shipments. Those must be from <strong>QUARRY</> West of here … Double check to make sure the package is not in the rest of the trucks, then get out, it might have gotten lost or something worse. The paper-only <strong>IGC</> system means it's too damn easy to have their trucks go missing or be where they are not supposed to be...",
+			"text": "Merda, você disse que os caminhões estão cheios de mármore?.... <strong>UICS</>…. Devem ter interceptado as remessas. Esses caminhões devem ser de <strong>QUARRY</>, a oeste daqui … Confira de novo se o pacote não está no resto dos caminhões e saia daí, ele pode ter se perdido ou coisa pior. Com o sistema da <strong>IGC</> todo em papel, é fácil demais um maldito caminhão deles sumir ou ir parar onde não devia..."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.Briefing.Text.00",
+			"source": "It is finally time. The third and final piece to get the satellite connection online is en route and should be in the same trucks in box 0610001. <strong>FANG</> reported that each earlier stage of getting it to you was a success. All that's left is for you to locate the truck and bring back the part. It's smaller than the others, but still don't go in with a full pack. <strong>FANG</> also finally sees fit to tell you the following:",
+			"text": "Finalmente chegou a hora. A terceira e última peça para ativar a conexão com o satélite está a caminho e deve vir nos mesmos caminhões, na caixa 0610001. A <strong>FANG</> informou que cada etapa anterior do envio até você foi um sucesso. Só falta você localizar o caminhão e trazer a peça. É menor que as outras, mas mesmo assim não vá com a mochila cheia. A <strong>FANG</> também enfim achou por bem contar o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.Briefing.Text.01",
+			"source": "<strong>FANG</> has many partners. Your assignment in Vietnam was ordered by the international company, TELOCK. You may have already seen their presence. While primarily they operate in logistics, the reason you are here is to find a piece of equipment from their medical branch. This equipment is used in hospitals for important procedures, but, due to its high-powered nature, it can be used for harm in the wrong hands. Its use creates small spikes in frequency bands that both the faction weather data and the satellite pick up. Tracking down that medical equipment will be your next focus once the antenna is operational.",
+			"text": "A <strong>FANG</> tem muitos parceiros. Sua designação no Vietnã foi encomendada pela empresa internacional TELOCK. Talvez você já tenha notado a presença dela. Embora atue principalmente em logística, você está aqui para encontrar um equipamento da divisão médica da empresa. Ele é usado em hospitais para procedimentos importantes, mas, por ser de alta potência, pode causar danos nas mãos erradas. Seu uso gera pequenos picos em faixas de frequência captadas tanto pelos dados meteorológicos das facções quanto pelo satélite. Rastrear esse equipamento médico será seu próximo foco assim que a antena estiver em operação."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.Briefing.Text.02",
+			"source": "Sometimes their level of “professionalism” really gets in the way. I think this is the kind of information you should have known earlier. At least now you know what you’re doing here. But you are not quite there yet. Get this last piece. Good luck, get out.",
+			"text": "Às vezes, o nível de “profissionalismo” deles atrapalha muito. Acho que esse é o tipo de informação que você deveria ter recebido antes. Pelo menos agora você sabe o que está fazendo aqui. Mas ainda não chegamos lá. Pegue essa última peça. Boa sorte, saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.Debriefing.Text.00",
+			"source": "<strong>FANG</> has just identified that the shipment intended for <strong>DELTA</> was intercepted just before arrival. New mission: locate the missing shipping container somewhere on <strong>QUARRY</>.",
+			"text": "A <strong>FANG</> acaba de identificar que a remessa destinada a <strong>DELTA</> foi interceptada pouco antes da chegada. Nova missão: localize o contêiner de carga desaparecido em algum lugar de <strong>QUARRY</>."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0020.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0021.Briefing.Text.00",
+			"source": "The person responsible for the oversight in transportation of the antenna pieces has been dealt with. <strong>FANG</> is now <italic>certain</> that the shipment was intercepted by <strong>UICS</> <italic>before</> it ever reached <strong>DELTA</>. It is most likely in a shipping container near the <strong>QUARRY</> military base. At least, that is <strong>FANG</>’s best guess. Once again, you are still looking for box 0610001. It will look similar to the last two. Watch your six extremely carefully. You are close. Good luck, get out.",
+			"text": "Já deram um jeito no responsável pela falha no transporte das peças da antena. A <strong>FANG</> agora tem <italic>certeza</> de que a remessa foi interceptada pela <strong>UICS</> <italic>antes</> mesmo de chegar a <strong>DELTA</>. O mais provável é que esteja em um contêiner de carga perto da base militar de <strong>QUARRY</>. Pelo menos, esse é o melhor palpite da <strong>FANG</>. Mais uma vez, você continua procurando a caixa 0610001. Ela deve ser parecida com as duas últimas. Tome extremo cuidado com a retaguarda. Falta pouco. Boa sorte, saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0021.Debriefing.Text.00",
+			"source": "Congratulations! You found it! We can now really get underway here. The installation itself requires a couple different steps but you are close.",
+			"text": "Parabéns! Você encontrou! Agora podemos começar de verdade. A instalação em si exige algumas etapas diferentes, mas falta pouco."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0021.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.A.Subtitle.00",
+			"source": "Well, certainly looks like he’s been here. This is a good step in convincing the <strong>UICS</> that he was involved.",
+			"text": "É, com certeza parece que ele esteve aqui. É um bom passo para convencer a <strong>UICS</> de que ele estava envolvido."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.B.Subtitle.00",
+			"source": "Glad to hear he didn’t cover his tracks that well, makes proving his presence easier.",
+			"text": "Que bom que ele não cobriu tão bem os rastros, fica mais fácil provar a presença dele."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.00",
+			"source": "<strong>FANG</> wants you to get the satellite antenna installed as soon as possible, but something else has come up first. Until this is resolved, <strong>FANG</> is pausing work on the satellite antenna installation. <strong>FANG</> sent the following:",
+			"text": "A <strong>FANG</> quer que você instale a antena do satélite o mais rápido possível, mas antes surgiu outra coisa. Até que isso se resolva, a <strong>FANG</> vai suspender o trabalho de instalação da antena. A <strong>FANG</> enviou o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.01",
+			"source": "Footage captured from the cameras you placed on <strong>DELTA</> have revealed the identity of one of the individuals — <strong>SỪNG TRÂU</>. If he is involved to the degree we think, the least of his crimes include human trafficking while employing the use of the <strong>IGC</> truck shipping routes. At this time, <strong>FANG</> needs any further actions against him to come from the <strong>UICS</>, but they seem hesitant, so you will need to convince them with more evidence. A defining characteristic of <strong>SỪNG TRÂU</> is his obsession with HỔ ĐÒ cigarettes, possibly going so far as to use them for his secret message system. Even more peculiar, his favorite snack, a condensed creamer. He seems particularly fond of a label-misprint edition. This quirk is also known by the <strong>UICS</>. <strong>FANG</> believes both the cigarettes and creamer could be present in two important locations and may be helpful in convincing the <strong>UICS</> of his involvement.",
+			"text": "As filmagens captadas pelas câmeras que você instalou em <strong>DELTA</> revelaram a identidade de um dos indivíduos: <strong>SỪNG TRÂU</>. Se ele estiver envolvido no grau que imaginamos, o menor de seus crimes é o tráfico de pessoas, usando as rotas de caminhões de carga da <strong>IGC</>. Neste momento, a <strong>FANG</> precisa que qualquer nova ação contra ele parta da <strong>UICS</>, mas ela parece hesitante, então você terá que convencê-la com mais provas. Uma característica marcante de <strong>SỪNG TRÂU</> é a obsessão por cigarros HỔ ĐÒ, que ele talvez use até em seu sistema secreto de mensagens. Ainda mais peculiar é seu lanche favorito, leite condensado. Ele parece gostar especialmente de uma edição com erro de impressão no rótulo. A <strong>UICS</> também conhece essa mania. A <strong>FANG</> acredita que tanto os cigarros quanto o leite condensado possam estar em dois locais importantes e ajudar a convencer a <strong>UICS</> do envolvimento dele."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.02",
+			"source": "I've been instructed to relay the rest myself. Almost like they acknowledge it requires a more personal touch sometimes. Anyway…",
+			"text": "Recebi instruções para transmitir o resto pessoalmente. Quase como se reconhecessem que, às vezes, é preciso um toque mais pessoal. Enfim…"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.03",
+			"source": "The first location is the Market. Investigate thoroughly and bring back any items that match the above descriptions.",
+			"text": "O primeiro local é o Mercado. Investigue a fundo e traga qualquer item que corresponda às descrições acima."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.04",
+			"source": "The second location is a spacious alley elsewhere on <strong>DELTA</>. Video forensics has linked several trafficked locals to their previous routines around that area. <strong>FANG</> believes that the space may be used as a part of a trafficking operation that involves sending locals to the Market.",
+			"text": "O segundo local é um beco espaçoso em outro ponto de <strong>DELTA</>. A perícia de vídeo ligou vários moradores traficados às antigas rotinas deles naquela área. A <strong>FANG</> acredita que o espaço possa fazer parte de uma operação de tráfico que envia moradores ao Mercado."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.05",
+			"source": "Well… that concludes what I’ve been required to communicate. No wonder <strong>SỪNG TRÂU</> didn’t act on the information you delivered. If he is indeed responsible for human trafficking, he must have kept the footage from getting out. Just…. This job can get to you if you are not careful, working for people like him. Also, how weird is this guy’s taste! Condensed cream? His taste is definitely odd, but <strong>UICS</> knows that about him too.",
+			"text": "Bem… é só isso que me mandaram comunicar. Não é à toa que <strong>SỪNG TRÂU</> não agiu com base nas informações que você entregou. Se ele é mesmo responsável por tráfico de pessoas, deve ter impedido que as filmagens vazassem. É que…. Este trabalho pode mexer com você se não tomar cuidado, trabalhar para gente como ele. E que gosto esquisito tem esse cara! Leite condensado? O gosto dele é mesmo estranho, mas a <strong>UICS</> também sabe disso."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Briefing.Text.06",
+			"source": "But, to summarize, confirm if it really is him by searching the alley and Market, finding <strong>SỪNG TRÂU</>’s personal clues, and turning the items over to <strong>FANG</> and <strong>UICS</> in the safehouse. Good luck and get out.",
+			"text": "Mas, resumindo: confirme se é mesmo ele vasculhando o beco e o Mercado, encontrando as pistas pessoais de <strong>SỪNG TRÂU</> e entregando os itens à <strong>FANG</> e à <strong>UICS</> no esconderijo. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Debriefing.Text.00",
+			"source": "That seals it, <strong>SỪNG TRÂU</> really was the one involved. Undone by cigarettes and cream. Get back to the safehouse and prepare, we both know what your next mission will be.",
+			"text": "Isso encerra a questão, <strong>SỪNG TRÂU</> era mesmo o envolvido. Derrubado por cigarros e leite condensado. Volte ao esconderijo e se prepare, você e eu sabemos qual será sua próxima missão."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0022.X.Subtitle.00",
+			"source": "You’re calling me in to say you found, what, more cream cans? I guess finding them on the trail itself is good evidence, bring it back too.",
+			"text": "Você está me ligando para dizer que encontrou, o quê, mais latas de leite condensado? Bom, encontrá-las na própria trilha é uma boa prova, traga essas também."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.A.Subtitle.00",
+			"source": "Congratulations Operator, you’ve taken out a corrupt leader of the <strong>VLF</> and moved the end of this conflict one step closer. You’ve put an end to an evil that has been starving and then kidnapping his own people. The people of Vietnam are in your debt. Get out now.",
+			"text": "Parabéns, Operador, você eliminou um líder corrupto da <strong>VLF</> e deixou o fim deste conflito um passo mais perto. Você deu fim a um mal que vinha matando de fome e depois sequestrando o próprio povo. O povo do Vietnã está em dívida com você. Agora saia daí."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.Briefing.Text.00",
+			"source": "Your effort collecting cans wasn’t for nothing, Operator. The <strong>UICS</> has agreed that there needs to be action, and the evidence you’ve sent has corroborated their own findings. They have given the following mission:",
+			"text": "Seu esforço catando latas não foi em vão, Operador. A <strong>UICS</> concordou que é preciso agir, e as provas que você enviou corroboraram o que ela mesma já tinha descoberto. Ela passou a seguinte missão:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.Briefing.Text.01",
+			"source": "<italic>[From]</> <strongitalic>DALIA SLOAN</> <italic>// [to]</> <strongitalic>FANG</> <italic>Operator // Operation Out of The Basement:</> <strongitalic>SỪNG TRÂU</> <italic>of the</> <strongitalic>VLF</> <italic>has been engaged in the human trafficking of Vietnamese locals. While they approach the Market and walk out willingly, evidence shows they are coerced with starvation and a promise of food, all under the name of a scientific “study.”</> <strongitalic>VLF</> <italic>food stores have been running low, and our Humanitarian Aid Sites have been met with hostility, preventing local people from coming to us for food. Once they have been guided out of the market, they board a truck that delivers the people to the locked warehouses elsewhere on</> <strongitalic>DELTA</><italic>. The bugs you placed there were essential in making this connection. The purpose of this system is unclear, but working with the</> <strongitalic>IGC</> <italic>and the starvation of his own people is enough to condemn</> <strongitalic>SỪNG TRÂU</><italic>. Kill him.</>",
+			"text": "<italic>[De]</> <strongitalic>DALIA SLOAN</> <italic>// [para] Operador da</> <strongitalic>FANG</> <italic>// Operação Fora do Porão:</> <strongitalic>SỪNG TRÂU</><italic>, da</> <strongitalic>VLF</><italic>, está envolvido no tráfico de moradores vietnamitas. Embora eles cheguem ao Mercado e saiam de lá por vontade própria, as provas mostram que são coagidos pela fome e por uma promessa de comida, tudo em nome de um “estudo” científico. Os estoques de comida da</> <strongitalic>VLF</> <italic>estão acabando, e nossos Postos de Ajuda Humanitária têm sido recebidos com hostilidade, o que impede a população local de nos procurar em busca de comida. Depois de conduzidas para fora do mercado, as pessoas embarcam em um caminhão que as leva aos armazéns trancados em outro ponto de</> <strongitalic>DELTA</><italic>. As escutas que você plantou lá foram essenciais para estabelecer essa ligação. O propósito desse sistema não está claro, mas a colaboração com a</> <strongitalic>IGC</> <italic>e a fome imposta ao próprio povo bastam para condenar</> <strongitalic>SỪNG TRÂU</><italic>. Mate-o.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.Briefing.Text.02",
+			"source": "Removing <strong>SỪNG TRÂU</> will no doubt be a great gift to Red River. How many of those missing person posters have you seen that could all be linked to this? When he's not committing war crimes, <strong>SỪNG TRÂU</> usually operates in the center of <strong>BUNKER</>. Time is of the essence, so terminate him now at <strong>BUNKER</>. Good luck, kill him, and get out.",
+			"text": "Eliminar <strong>SỪNG TRÂU</> será, sem dúvida, um grande presente para a região do Rio Vermelho. Quantos daqueles cartazes de pessoas desaparecidas que você viu podem estar ligados a isso? Quando não está cometendo crimes de guerra, <strong>SỪNG TRÂU</> costuma atuar no centro de <strong>BUNKER</>. Não há tempo a perder, então elimine-o agora em <strong>BUNKER</>. Boa sorte, mate-o e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.Debriefing.Text.00",
+			"source": "Good work. <strong>FANG</>’s not sure what the key you found on his body opens, but they will analyze it and find out. Also, the letter you found on his body is heavily redacted, but <strong>FANG</> will look it over, too. Well done so far, and be ready for your next mission. I’m not supposed to say this, but taking him out feels like a breath of fresh air. Time will tell how the <strong>VLF</> respond to the death of their leader and the power vacuum it leaves, but I can only hope this brings about the betterment of Vietnam.",
+			"text": "Bom trabalho. A <strong>FANG</> não sabe ao certo o que a chave que você encontrou no corpo dele abre, mas vai analisá-la e descobrir. A carta que estava com ele tem muitos trechos censurados, mas a <strong>FANG</> também vai examiná-la. Você foi muito bem até aqui, prepare-se para a próxima missão. Eu não deveria dizer isso, mas a eliminação dele é como uma lufada de ar fresco. O tempo dirá como a <strong>VLF</> vai reagir à morte de seu líder e ao vácuo de poder que ele deixa, mas só me resta torcer para que isso traga dias melhores ao Vietnã."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0023.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "UObjectToolTips",
+			"key": "CharacterMontageSet:TP_Animation",
+			"source": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFGameplayTag StringPayload;",
+			"text": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFGameplayTag StringPayload;"
+		},
+		{
+			"ns": "UObjectToolTips",
+			"key": "ContainerItem:CanStack",
+			"source": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFItemDimensions CurrentDimensions;",
+			"text": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFItemDimensions CurrentDimensions;"
+		},
+		{
+			"ns": "UObjectToolTips",
+			"key": "ContainerItem:CurrentState",
+			"source": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFGameplayTagContainer CurrentEquipToRequirements;\nTODO Rename to state and stats and remove everything below",
+			"text": "UPROPERTY(EditAnywhere, BlueprintReadWrite)\nFGameplayTagContainer CurrentEquipToRequirements;\nTODO Renomear para state e stats e remover tudo abaixo"
+		},
+		{
+			"ns": "UObjectToolTips",
+			"key": "ContainerItem:ItemDimensions",
+			"source": "UPROPERTY(EditAnywhere, BlueprintReadWrite, Transient)\n       TArray<FGuid> RequiredFromItemUIDs;",
+			"text": "UPROPERTY(EditAnywhere, BlueprintReadWrite, Transient)\n       TArray<FGuid> RequiredFromItemUIDs;"
+		},
+		{
+			"ns": "UObjectToolTips",
+			"key": "MagMontageSet:OpenChamberMagCheckMontageSet",
+			"source": "Only necessary for specific weapons like SKS, can be left empty otherwise",
+			"text": "Necessário apenas para armas específicas, como a SKS; nos demais casos, pode ficar vazio"
+		},
+		{
+			"ns": "WB_MainMenu",
+			"key": "Credits",
+			"source": "Credits",
+			"text": "Créditos"
+		},
+		{
+			"ns": "W_GCPS_UI",
+			"key": "CustomSatDataUnloaded",
+			"source": "CUSTOM SAT DATA : UNLOADED",
+			"text": "DADOS DE SAT PERSONALIZADOS : NÃO CARREGADOS"
+		},
+		{
+			"ns": "W_GCPS_UI",
+			"key": "SpeedPlaceholderMph",
+			"source": "--- MPH",
+			"text": "--- MPH"
+		}
+	]
+}

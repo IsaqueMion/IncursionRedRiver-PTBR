@@ -1,0 +1,29 @@
+INCURSION RED RIVER - TRADUÇÃO PT-BR
+Versão da tradução: 1.0.2   |   Feita para o jogo na versão 1.4.1.1 (8049 textos)
+Por IsaqueMion: https://github.com/IsaqueMion/IncursionRedRiver-PTBR
+Tradução não oficial. Usa só o sistema de traduções do próprio jogo.
+
+INSTALAR
+1. Feche o jogo.
+2. Aperte Windows + R, cole a linha abaixo e tecle Enter:
+   %LOCALAPPDATA%\Test_C\Saved\Translations
+   (Se a pasta não existir, abra o jogo uma vez até o menu e feche.)
+3. Copie a pasta "pt-BR" deste ZIP para lá. Ela deve ficar ao lado de "_English":
+   Translations\_English
+   Translations\pt-BR\pt_001.json ... pt_041.json e pt_900_extras.json
+4. Abra o jogo, vá em Settings -> Language e escolha português do Brasil.
+
+ATUALIZAR A TRADUÇÃO
+Apague a pasta "pt-BR" antiga e copie a nova. Com o jogo aberto, troque para outro
+idioma e volte para recarregar.
+
+DESINSTALAR
+1. No jogo, escolha outro idioma em Settings -> Language.
+2. Feche o jogo e apague a pasta %LOCALAPPDATA%\Test_C\Saved\Translations\pt-BR
+Nenhum outro arquivo do jogo é alterado.
+
+SE ALGO APARECER EM INGLÊS
+Depois de uma atualização do jogo, textos novos aparecem em inglês até a tradução
+ser atualizada. Na pasta pt-BR, o jogo grava _Report.txt (o que foi usado ou
+recusado) e _Todo_*.json (o que falta). Envie esses arquivos ao relatar um problema em
+https://github.com/IsaqueMion/IncursionRedRiver-PTBR/issues

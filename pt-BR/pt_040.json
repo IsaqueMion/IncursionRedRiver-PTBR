@@ -1,0 +1,1204 @@
+{
+	"texts": [
+		{
+			"ns": "IRRSettingPreset",
+			"key": "ImportInvalid",
+			"source": "That is not a settings preset.",
+			"text": "Isso não é uma predefinição de configurações."
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "ImportWriteFailed",
+			"source": "The preset could not be saved.",
+			"text": "Não foi possível salvar a predefinição."
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "Imported",
+			"source": "Added preset \"{0}\".",
+			"text": "Predefinição \"{0}\" adicionada."
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "ImportedName",
+			"source": "Imported Preset",
+			"text": "Predefinição importada"
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "ImportedPartly",
+			"source": "Added preset \"{0}\" ({1} unknown settings skipped).",
+			"text": "Predefinição \"{0}\" adicionada ({1} configurações desconhecidas ignoradas)."
+		},
+		{
+			"ns": "IRRSettingPreset",
+			"key": "NoImport",
+			"source": "This preset list cannot import presets.",
+			"text": "Esta lista não permite importar predefinições."
+		},
+		{
+			"ns": "IRRSettingPresetProvider_AISettings",
+			"key": "Defaults",
+			"source": "Default",
+			"text": "Padrão"
+		},
+		{
+			"ns": "IRRSettingPresetProvider_AISettings",
+			"key": "NoSubsystem",
+			"source": "AI settings are unavailable.",
+			"text": "As configurações de IA não estão disponíveis."
+		},
+		{
+			"ns": "IRRSettingPresetProvider_AISettings",
+			"key": "UnsavedCustomSeparator",
+			"source": ", ",
+			"text": ", "
+		},
+		{
+			"ns": "IRRSettingPresetProvider_AISettings",
+			"key": "UnsavedCustomWarning",
+			"source": "Warning! Your Custom settings for {0} are not saved in any preset. Resetting deletes them.",
+			"text": "Atenção! Suas configurações personalizadas de {0} não estão salvas em nenhuma predefinição. Redefinir vai excluí-las."
+		},
+		{
+			"ns": "IRRShareCode",
+			"key": "ShareDamaged",
+			"source": "This code is damaged. It was most likely cut short when it was copied — ask for it again.",
+			"text": "Este código está danificado. Provavelmente foi cortado ao ser copiado. Peça-o de novo."
+		},
+		{
+			"ns": "IRRShareCode",
+			"key": "ShareEmpty",
+			"source": "Paste a code first.",
+			"text": "Cole um código primeiro."
+		},
+		{
+			"ns": "IRRShareCode",
+			"key": "ShareNewer",
+			"source": "This code was made by a newer build of the game.",
+			"text": "Este código foi criado em uma versão mais recente do jogo."
+		},
+		{
+			"ns": "IRRShareCode",
+			"key": "ShareNotACode",
+			"source": "That is not a share code — they start with IRR1- or IRR2-.",
+			"text": "Isso não é um código de compartilhamento. Eles começam com IRR1- ou IRR2-."
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Close",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Engaged",
+			"source": "Engaged",
+			"text": "Em combate"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "ModeChase",
+			"source": "Chase",
+			"text": "Perseguição"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "ModeHelmet",
+			"source": "Helmet",
+			"text": "Capacete"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "ModeSensor",
+			"source": "Sensor",
+			"text": "Sensor"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Next",
+			"source": "Next >",
+			"text": "Próximo >"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "NoTargets",
+			"source": "No spectate targets.",
+			"text": "Ninguém para observar."
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "NoViewer",
+			"source": "No local player.",
+			"text": "Nenhum jogador local."
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "NotSpectating",
+			"source": "Not spectating",
+			"text": "Não está observando"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Prev",
+			"source": "< Prev",
+			"text": "< Anterior"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "StartHelmet",
+			"source": "Helmet Cam",
+			"text": "Câmera do capacete"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Started",
+			"source": "Helmet cam started.",
+			"text": "Câmera do capacete iniciada."
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "StartedFmt",
+			"source": "Helmet cam: {0}",
+			"text": "Câmera do capacete: {0}"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Stop",
+			"source": "Stop",
+			"text": "Parar"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "Title",
+			"source": "Spectator (Debug)",
+			"text": "Espectador (depuração)"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "WatchingFmt",
+			"source": "Watching {0}  ({1})",
+			"text": "Observando {0}  ({1})"
+		},
+		{
+			"ns": "IRRSpectatorMenu",
+			"key": "WatchingGone",
+			"source": "Watching (target gone)",
+			"text": "Observando (alvo ausente)"
+		},
+		{
+			"ns": "IRRTerminalHackStatus",
+			"key": "Depleted",
+			"source": "Intrusion device {Device}: battery depleted ({Battery}%).",
+			"text": "Dispositivo de intrusão {Device}: bateria esgotada ({Battery}%)."
+		},
+		{
+			"ns": "IRRTerminalHackStatus",
+			"key": "NoDevice",
+			"source": "No intrusion device connected.",
+			"text": "Nenhum dispositivo de intrusão conectado."
+		},
+		{
+			"ns": "IRRTerminalHackStatus",
+			"key": "Ready",
+			"source": "Intrusion device {Device} connected. Battery {Battery}%. Estimated cost {Cost}%. Type \"hack\" to start.",
+			"text": "Dispositivo de intrusão {Device} conectado. Bateria {Battery}%. Custo estimado {Cost}%. Digite \"hack\" para iniciar."
+		},
+		{
+			"ns": "IRRTerminalTextSource",
+			"key": "DoorCodeLine",
+			"source": "{Name}: {Code} {State}",
+			"text": "{Name}: {Code} {State}"
+		},
+		{
+			"ns": "IRRTerminalTextSource",
+			"key": "DoorCodesEmpty",
+			"source": "No access codes on record.",
+			"text": "Nenhum código de acesso registrado."
+		},
+		{
+			"ns": "IRRTerminalTextSource",
+			"key": "DoorLocked",
+			"source": "[LOCKED]",
+			"text": "[TRANCADA]"
+		},
+		{
+			"ns": "IRRTerminalTextSource",
+			"key": "DoorUnlocked",
+			"source": "[OPEN]",
+			"text": "[ABERTA]"
+		},
+		{
+			"ns": "IRRTwitchDrops",
+			"key": "CodeExpired",
+			"source": "The link code expired. Start linking again.",
+			"text": "O código de vinculação expirou. Inicie a vinculação de novo."
+		},
+		{
+			"ns": "IRRTwitchDrops",
+			"key": "Denied",
+			"source": "Twitch did not approve the link. Start linking again.",
+			"text": "A Twitch não aprovou a vinculação. Inicie a vinculação de novo."
+		},
+		{
+			"ns": "IRRTwitchDrops",
+			"key": "NoDeviceCode",
+			"source": "Could not reach Twitch. Check your connection and try again.",
+			"text": "Não foi possível conectar à Twitch. Verifique sua conexão e tente de novo."
+		},
+		{
+			"ns": "IRRTwitchDrops",
+			"key": "NoIdentity",
+			"source": "Could not read your Twitch account. Start linking again.",
+			"text": "Não foi possível ler sua conta da Twitch. Inicie a vinculação de novo."
+		},
+		{
+			"ns": "IRRVoiceChat",
+			"key": "DefaultDevice",
+			"source": "System Default",
+			"text": "Padrão do sistema"
+		},
+		{
+			"ns": "IRRVoiceChat",
+			"key": "PanelTitle",
+			"source": "Voice Chat",
+			"text": "Chat de voz"
+		},
+		{
+			"ns": "InventoryHideoutTooltip",
+			"key": "CurrentLine",
+			"source": "<Detail>{Unit} Lv{Level}: {Delivered}/{Required}</>",
+			"text": "<Detail>{Unit} Nv{Level}: {Delivered}/{Required}</>"
+		},
+		{
+			"ns": "InventoryHideoutTooltip",
+			"key": "FutureLine",
+			"source": "<Extra>{Unit} Lv{Level}: x{Required}</>",
+			"text": "<Extra>{Unit} Nv{Level}: x{Required}</>"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Challenges_Description",
+			"source": "These are secondary missions or objectives. Completion increases reputation. Challenges cannot be failed, and do not have to be completed in a single raid.",
+			"text": "São missões ou objetivos secundários. Concluí-los aumenta a reputação. Não é possível falhar em desafios, e eles não precisam ser concluídos em uma única incursão."
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Challenges_Headline",
+			"source": "Challenges",
+			"text": "Desafios"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Contracts_Description",
+			"source": "These are primary missions or objectives. Their completion makes the story evolve, and they affect the reputation you have with factions.",
+			"text": "São as missões ou objetivos principais. Concluí-los faz a história avançar e afeta sua reputação com as facções."
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Contracts_Headline",
+			"source": "Contracts",
+			"text": "Contratos"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "CustomizeInput_Description",
+			"source": "Some prefer toggles, some hold down. If you want to switch your input for the likes of aiming/running and more, go to the settings and enable/disable the toggle function. Also many other things can be customize to your needs so its worth it to check out the settings menu!",
+			"text": "Há quem prefira alternar, há quem prefira segurar. Para mudar o tipo de comando de ações como mirar e correr, vá às configurações e ative ou desative a função de alternar. Muitas outras coisas também podem ser ajustadas ao seu gosto, então vale a pena conferir o menu de configurações!"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "CustomizeInput_Headline",
+			"source": "Customize Input",
+			"text": "Personalizar comandos"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Difficulty_Headline",
+			"source": "Difficulty",
+			"text": "Dificuldade"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "FactionReputation_Description",
+			"source": "As more Operations are completed, reputation increases with each faction.Increased reputation allows for better items to be purchased from the vendor. It also unlocks greater rewards, including money and rare items.",
+			"text": "Quanto mais operações você conclui, maior fica sua reputação com cada facção. Mais reputação permite comprar itens melhores do comerciante. Também libera recompensas maiores, incluindo dinheiro e itens raros."
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "FactionReputation_Headline",
+			"source": "Faction Reputation",
+			"text": "Reputação com a facção"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "GCPS_Description",
+			"source": "This in-raid device shows the map, tracked quest objectives, and a live position of your friends (if you queued with any).",
+			"text": "Este dispositivo, usado durante a incursão, mostra o mapa, os objetivos de missão rastreados e a posição dos seus amigos em tempo real (se você entrou com algum)."
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "GCPS_Headline",
+			"source": "GCPS",
+			"text": "GCPS"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "PrepareForExtractionGearUpStrategizeAndC_Description",
+			"source": "Before embarking on your high-stakes raid, take a moment to ensure you're fully prepared for the mission ahead. Coordinate with your squad, fine-tune your loadout, and get ready to face relentless challenges. Once everyone's ready, the countdown begins – success awaits those who work together and stay vigilant!",
+			"text": "Antes de embarcar em uma incursão de alto risco, reserve um momento para garantir que está tudo pronto para a missão. Coordene-se com seu esquadrão, ajuste seu conjunto e prepare-se para desafios implacáveis. Quando todos estiverem a postos, a contagem regressiva começa: o sucesso espera quem trabalha em equipe e se mantém vigilante!"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "PrepareForExtractionGearUpStrategizeAndC_Headline",
+			"source": "Prepare for Extraction: Gear Up, Strategize, and Conquer",
+			"text": "Prepare-se para a extração: equipe-se, planeje e conquiste"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "ShootingRange_Description",
+			"source": "Within your hideout, you'll find a shooting range designed for you to test all your firearms. This provides a perfect opportunity to become acquainted with their recoil patterns and handling characteristics. The best part? Ammunition is not depleted here, so feel free to practice your shooting to your heart's content!",
+			"text": "No seu esconderijo há um estande de tiro para você testar todas as suas armas de fogo. É a oportunidade perfeita para conhecer o padrão de recuo e o manuseio de cada uma. A melhor parte? Aqui a munição não é gasta, então pratique o quanto quiser!"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "ShootingRange_Headline",
+			"source": "Shooting Range",
+			"text": "Estande de tiro"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Stash_Description",
+			"source": "Within your hideout, there's also the capability to manage your stash. This feature allows you to organize all your loot, ensuring you're well-equipped for your next raid. Moreover, the stash can be upgraded to accommodate even more loot, enhancing your capacity to store valuable equipment and items!",
+			"text": "No esconderijo, você também pode gerenciar seu depósito. Nele, você organiza todo o seu saque para chegar com um bom equipamento à próxima incursão. Além disso, o depósito pode ser melhorado para comportar ainda mais saque, ampliando sua capacidade de guardar equipamentos e itens valiosos!"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Stash_Headline",
+			"source": "Stash",
+			"text": "Depósito"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Terminal_Description",
+			"source": "The laptop located within your hideout functions as the primary terminal for tracking contracts and challenges, purchasing new items, and embarking on missions. It also serves as the venue for forming groups and inviting your friends to join!",
+			"text": "O laptop do seu esconderijo é o terminal principal para acompanhar contratos e desafios, comprar itens novos e partir em missões. É nele também que você forma grupos e convida seus amigos!"
+		},
+		{
+			"ns": "LoadingScreenHints",
+			"key": "Terminal_Headline",
+			"source": "Terminal",
+			"text": "Terminal"
+		},
+		{
+			"ns": "MagLoadWidget",
+			"key": "Load",
+			"source": "Loading",
+			"text": "Carregando"
+		},
+		{
+			"ns": "MagLoadWidget",
+			"key": "RoundsFormat",
+			"source": "{Done}/{Total}",
+			"text": "{Done}/{Total}"
+		},
+		{
+			"ns": "MagLoadWidget",
+			"key": "StopHint",
+			"source": "Press {Key} to stop",
+			"text": "Pressione {Key} para parar"
+		},
+		{
+			"ns": "MagLoadWidget",
+			"key": "Unload",
+			"source": "Unloading",
+			"text": "Descarregando"
+		},
+		{
+			"ns": "MissionBriefing",
+			"key": "ObjectiveComplete_General_01",
+			"source": "You've done it, now keep your eyes forward.",
+			"text": "Você conseguiu, agora olhos à frente."
+		},
+		{
+			"ns": "MissionBriefing",
+			"key": "ObjectiveComplete_General_02",
+			"source": "..yup, got it.",
+			"text": "..é, pegou."
+		},
+		{
+			"ns": "MissionBriefing",
+			"key": "ObjectiveComplete_General_03",
+			"source": "Well done, continue moving.",
+			"text": "Muito bem, continue avançando."
+		},
+		{
+			"ns": "MissionBriefing",
+			"key": "ObjectiveComplete_General_04",
+			"source": "Nice job, keep going.",
+			"text": "Bom trabalho, siga em frente."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x5.A.Subtitle.00",
+			"source": "Thanks for calling in. Good job eliminating those, ah, auditors. You see how rough it is here? The civil war was brutal and it didn’t take long after the start of the conflict for the old government, the <strong>VCUP</>, Vietnamese Communist Union Party, to fall apart and the <strong>UICS</> to step in with humanitarian aid for the locals. Unfortunately, the troops they brought in have struggled staying to peaceful activities",
+			"text": "Que bom que você ligou. Bom trabalho eliminando aqueles, ah, auditores. Viu como a coisa é feia por aqui? A guerra civil foi brutal e, pouco depois do início do conflito, o antigo governo, o <strong>VCUP</>, Partido da União Comunista Vietnamita, desmoronou, e a <strong>UICS</> entrou com ajuda humanitária para os moradores. Infelizmente, as tropas que ela trouxe têm tido dificuldade para se limitar a atividades pacíficas"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x5.Briefing.Text.01",
+			"source": "<strong>CHARLES BARRELL</> // <strong>FANG</> and <strong>FANG</> Operator // Operation Audition: <italic>Greetings</> <strongitalic>FANG</><italic>. Some of our member nations have thought it necessary to have their own representatives on the ground in Vietnam for oversight. While we appreciate their enthusiasm, it can be quite dangerous to send outsiders into this violent faction war. Please have your Operator greet the five men in suits with as much subtlety as they can muster. We hope to have a long working relationship with one another.</>",
+			"text": "<strong>CHARLES BARRELL</> // <strong>FANG</> e Operador da <strong>FANG</> // Operação Audição: <italic>Saudações,</> <strongitalic>FANG</><italic>. Alguns de nossos países-membros julgaram necessário ter representantes próprios em campo no Vietnã para fins de supervisão. Embora apreciemos o entusiasmo, pode ser bastante perigoso enviar gente de fora para esta violenta guerra de facções. Por gentileza, peça ao seu Operador que cumprimente os cinco homens de terno com toda a sutileza que conseguir reunir. Esperamos manter uma longa relação de trabalho.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x5.Debriefing.Text.00",
+			"source": "I’m glad your abnormal arrival didn’t dull your skill in the field. <strong>FANG</> is getting some backend details planned. In the meantime give your full attention to the faction missions.",
+			"text": "Que bom que sua chegada fora do comum não prejudicou sua habilidade em campo. A <strong>FANG</> está planejando alguns detalhes de bastidores. Enquanto isso, dedique toda a atenção às missões das facções."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x75.A.Subtitle.00",
+			"source": "Operator? Well done taking out those rogue <strong>UICS</> soldiers. Good job and head out.",
+			"text": "Operador? Bom trabalho eliminando aqueles soldados renegados da <strong>UICS</>. Mandou bem, agora saia daí."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x75.Briefing.Text.00",
+			"source": "<strong>UICS</> has a follow-up mission for you. <strong>FANG</> has a task for you directly, but responding to faction requests in a timely manner is the priority.",
+			"text": "A <strong>UICS</> tem outra missão para você, continuação da anterior. A <strong>FANG</> tem uma tarefa direta para você, mas atender aos pedidos das facções sem demora é a prioridade."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x75.Briefing.Text.01",
+			"source": "<strong>CHARLES BARRELL</> // <strong>FANG</> Operator // Operation Show: <italic>The work you have done is adequate but unfortunately wasn’t enough. After further investigation, our team has identified several groups of soldiers that had been working with those suits. While our sources say many of the grunts have scattered, a few have stayed, greatly hindering our research. Take them out and continue with your subtlety.</>",
+			"text": "<strong>CHARLES BARRELL</> // Operador da <strong>FANG</> // Operação Espetáculo: <italic>O trabalho que você realizou foi adequado, mas, infelizmente, não foi suficiente. Após uma investigação mais aprofundada, nossa equipe identificou vários grupos de soldados que vinham colaborando com aqueles engravatados. Embora nossas fontes digam que muitos dos soldados rasos se dispersaram, alguns permaneceram, o que atrapalha muito nossa pesquisa. Elimine-os e mantenha a sutileza.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x75.Briefing.Text.02",
+			"source": "The remaining soldiers are near the blue-roofed <strong>UICS</> Humanitarian Aid Sites or H.A.S. These H.A.S. give supplies to the locals affected by the civil war, mostly harm done at the hands of the Iron Guard Corp, the <strong>IGC</>. They are a paramilitary force funded by the Russian and Chinese backers of the fallen government, the Vietnamese Communist Union Party. <strong>VCUP</>. But, you'll encounter no <strong>IGC</> here. Good luck and get out.",
+			"text": "Os soldados restantes estão perto dos Postos de Ajuda Humanitária da <strong>UICS</>, os H.A.S., aqueles de telhado azul. Esses H.A.S. fornecem suprimentos aos moradores afetados pela guerra civil, principalmente pelos danos causados pelo Iron Guard Corps, a <strong>IGC</>. Eles são uma força paramilitar financiada pelos apoiadores russos e chineses do governo caído, o Partido da União Comunista Vietnamita. O <strong>VCUP</>. Mas você não vai encontrar ninguém da <strong>IGC</> aqui. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0000x75.Debriefing.Text.00",
+			"source": "Hopefully you feel acquainted with the <strong>UICS</>. Now though, <strong>FANG</> is ready for your services themselves.",
+			"text": "Espero que você já tenha se familiarizado com a <strong>UICS</>. Mas agora é a própria <strong>FANG</> que quer os seus serviços."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0001.Briefing.Text.00",
+			"source": "<strong>FANG</> has a direct mission for you. And just to say, while <strong>FANG</> might see you as expendable, I really do see your potential. I’ll give a bit, just a bit, of confidential context to give you the best chance here in Vietnam:",
+			"text": "A <strong>FANG</> tem uma missão direta para você. E só para constar: a <strong>FANG</> pode achar você descartável, mas eu realmente vejo o seu potencial. Vou passar um pouco, só um pouquinho, de contexto confidencial para lhe dar a melhor chance aqui no Vietnã:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0001.Briefing.Text.01",
+			"source": "<strong>FANG</> has a satellite monitoring the region. In order to keep this project secret, however, the satellite is dark whenever it is not over Vietnamese airspace. What does this mean for you? Your main task for <strong>FANG</> will be establishing a connection to the satellite locally, via a special antenna.",
+			"text": "A <strong>FANG</> tem um satélite monitorando a região. Para manter o projeto em segredo, porém, o satélite fica apagado sempre que não está sobre o espaço aéreo vietnamita. O que isso significa para você? Sua principal tarefa para a <strong>FANG</> será estabelecer uma conexão local com o satélite, por meio de uma antena especial."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0001.Briefing.Text.02",
+			"source": "<strong>FANG</> would have preferred I withhold the purpose of assembly until necessary, but, like I said, I'm trying to give you a better shot in Vietnam.",
+			"text": "A <strong>FANG</> preferia que eu não revelasse o propósito da montagem até ser necessário, mas, como eu disse, quero lhe dar uma chance melhor no Vietnã."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0001.Briefing.Text.03",
+			"source": "In order to route these antenna pieces to you, <strong>FANG</> will switch the antenna parts into ordinary <strong>IGC</> trucking shipments. The trucking system on <strong>DELTA</> connects the <strong>IGC</> to their arms suppliers, food supply, and more. But the <strong>IGC</> is careful. None of the information about dates, times, or license plates is digitized. Instead, everything is hand-delivered and done on paper. Before <strong>FANG</> sends the parts, they need to know a bit more.",
+			"text": "Para fazer essas peças da antena chegarem até você, a <strong>FANG</> vai infiltrá-las em cargas comuns dos caminhões da <strong>IGC</>. O sistema de transporte em <strong>DELTA</> liga a <strong>IGC</> aos fornecedores de armas, ao abastecimento de comida e muito mais. Mas a <strong>IGC</> é cuidadosa. Nenhuma informação sobre datas, horários ou placas é digitalizada. Tudo é entregue em mãos e registrado em papel. Antes de enviar as peças, a <strong>FANG</> precisa saber um pouco mais."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0001.Briefing.Text.04",
+			"source": "You must find the shipping logistics office, steal the dates and times of delivery, and report back. I’ve taken all the steps I can to set you up. And please, do not fail me.",
+			"text": "Você precisa encontrar o escritório de logística de cargas, roubar as datas e os horários das entregas e me informar. Fiz tudo o que podia para preparar o terreno. E, por favor, não me decepcione."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.A.Subtitle.00",
+			"source": "Thanks for calling in Operator, well done. A meeting that will never take place. I should tell you briefly about the <strong>VLF</>, those they were trying to meet. The Vietnamese Liberation Front, or <strong>VLF</>, are locals, old government workers and young revolutionaries. Their leaders are new and their intentions of liberating Vietnam are inspiring, but <strong>FANG</> is curious to see in what ways they go about it. With that context out of the way, head out before you’re tied to the scene.",
+			"text": "Que bom que você ligou, Operador, bom trabalho. Uma reunião que nunca vai acontecer. É melhor eu falar um pouco sobre a <strong>VLF</>, com quem eles iam se reunir. A Frente de Libertação Vietnamita, ou <strong>VLF</>, é formada por moradores, antigos funcionários do governo e jovens revolucionários. Os líderes são novos e a intenção de libertar o Vietnã é inspiradora, mas a <strong>FANG</> tem curiosidade de ver como eles vão fazer isso. Dado o contexto, saia daí antes que liguem você à cena."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Briefing.Text.00",
+			"source": "<strong>FANG</> is busy implementing the information in the manifest you retrieved on your previous mission. I, and therefore you, will be notified when the puzzle pieces are set. That being said, nothing ever sleeps in Vietnam. Leader <strong>ILYA MAMONTOV</> of the <strong>IGC</> has a task for you:",
+			"text": "A <strong>FANG</> está ocupada colocando em prática as informações do manifesto que você recuperou na missão anterior. Vão me avisar, e eu aviso você, quando as peças do quebra-cabeça estiverem no lugar. Dito isso, nada dorme no Vietnã. O líder <strong>ILYA MAMONTOV</>, da <strong>IGC</>, tem uma tarefa para você:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Briefing.Text.01",
+			"source": "<italic>“Клыки [you], In several hours,</> <strongitalic>UICS</> <italic>is meeting with</> <strongitalic>VLF</> <italic>military боевой отряд [warbands]</> <redacted>akhdfj kfjdkjf jjkj kdjfkjdkfjdjf lj kjdfkjk djfkdjfkj</> <italic>in control of the forests. The</> <strongitalic>UICS</> <italic>group that is waiting to meet cannot be allowed to make contact.”</>",
+			"text": "<italic>“Клыки [você], daqui a algumas horas a</> <strongitalic>UICS</> <italic>vai se reunir com a</> <strongitalic>VLF</><italic>, com os боевой отряд [bandos de guerra] militares</> <redacted>akhdfj kfjdkjf jjkj kdjfkjdkfjdjf lj kjdfkjk djfkdjfkj</> <italic>que controlam as florestas. O grupo da</> <strongitalic>UICS</> <italic>que espera por esse encontro não pode fazer contato.”</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Briefing.Text.02",
+			"source": "His message ended there. Once again, I can't get into all of the background, you know, <strong>FANG</> likes to keep the important stuff close and I must be... judicious in when I break rank. But suffice it to say <strong>FANG</> agrees that a successful meeting of <strong>UICS</> and those particular <strong>VLF</> would push pieces in the wrong direction. Take out the <strong>UICS</> group, they are waiting in the <strong>LUMBER YARD</>.",
+			"text": "A mensagem dele terminava aí. Mais uma vez, não posso entrar em todos os detalhes, você sabe, a <strong>FANG</> gosta de guardar o que importa a sete chaves, e eu preciso ter... critério na hora de quebrar a hierarquia. Mas basta dizer que a <strong>FANG</> concorda que uma reunião bem-sucedida entre a <strong>UICS</> e essa ala específica da <strong>VLF</> moveria as peças na direção errada. Elimine o grupo da <strong>UICS</>. Eles estão esperando na <strong>MADEIREIRA</>."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Briefing.Text.03",
+			"source": "Also, as part of my job, I need to make sure your health is adequate and that you are reacting well to the environment. Which is annoying because you’re supposed to be a highly selected elite military blah, blah, blah. Have you been experiencing any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, nausea? Nope? Good good.",
+			"text": "Ah, e faz parte do meu trabalho garantir que sua saúde esteja adequada e que você esteja reagindo bem ao ambiente. O que é um saco, porque você deveria fazer parte de uma elite militar altamente selecionada, blá, blá, blá. Você tem sentido algum dos seguintes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar, náusea? Não? Ótimo, ótimo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Briefing.Text.04",
+			"source": "Alrighty, good luck, stay safe and, you know, make sure you get out.",
+			"text": "Certo, boa sorte, cuide-se e, você sabe, trate de sair de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Debriefing.Text.00",
+			"source": "Good job on these first missions Operator. <strong>FANG</> is ready to act on the manifest.",
+			"text": "Bom trabalho nessas primeiras missões, Operador. A <strong>FANG</> já pode agir com base no manifesto."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0002.Debriefing.Text.01",
+			"source": "Usual health check. Let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Checagem de saúde de sempre. Me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0003.Briefing.Text.00",
+			"source": "<strong>FANG</> has split the satellite antenna into three separate shipments to minimize exposure. Your task is to pick up the first part. According to the intel you retrieved, the truck <strong>FANG</> managed to smuggle the piece onto is set to arrive shortly. It has cost the organization greatly to ensure its delivery for you, so I apologize I couldn’t give you more of a heads-up. As the manifest says, the truck depot should be full as a large convoy of trucks is due to arrive in the next few minutes. Find the truck with packages from the TELOCK company. Your package should be stacked at the back of the truck but several interchanges have happened since <strong>FANG</> last checked its movement, so look around. Your box will be labeled with the following identification number: 0302202. The antenna piece is large and heavy, so prep light and, well, bring your wits with you and keep your eyes sharp. Get to the trucks, find the crate, bring it back, good luck and get out.",
+			"text": "A <strong>FANG</> dividiu a antena do satélite em três remessas separadas para minimizar a exposição. Sua tarefa é pegar a primeira peça. Segundo as informações que você recuperou, o caminhão em que a <strong>FANG</> conseguiu esconder a peça deve chegar em breve. Garantir essa entrega custou muito caro à organização, então peço desculpas por não ter avisado com mais antecedência. Como diz o manifesto, o pátio de caminhões deve estar cheio, já que um grande comboio chega nos próximos minutos. Encontre o caminhão com pacotes da empresa TELOCK. Seu pacote deve estar empilhado no fundo do caminhão, mas houve várias trocas desde a última vez que a <strong>FANG</> verificou o trajeto, então procure bem. Sua caixa estará marcada com o seguinte número de identificação: 0302202. A peça da antena é grande e pesada, então vá com pouca carga e, bem, use a cabeça e fique de olhos abertos. Chegue aos caminhões, encontre a caixa e traga a peça. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0003.Debriefing.Text.00",
+			"source": "Nice job getting that antenna piece out, it must’ve been difficult with it taking so much space in your pack. One piece down, two to go.",
+			"text": "Bom trabalho tirando a peça da antena de lá, deve ter sido difícil com ela ocupando tanto espaço na mochila. Uma já foi, faltam duas."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0003.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.A.Subtitle.00",
+			"source": "Thanks for continuing to report what you see on the ground. You are right, there is certainly more military here than would be needed for food distribution. Guess <strong>SỪNG TRÂU</> was onto something. Don’t be too bold and get yourself killed here, you’re doing good so just move on.",
+			"text": "É bom ver que você continua relatando o que encontra em campo. Você tem razão, com certeza há mais militares aqui do que o necessário para distribuir comida. Pelo visto, <strong>SỪNG TRÂU</> estava certo em desconfiar. Não se arrisque demais nem acabe morrendo aí. Você está indo bem, então siga em frente."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Briefing.Text.00",
+			"source": "The <strong>VLF</> has their first mission for you. Missions from factions are sent by the leaders to <strong>FANG</>, and then I relay the needed information to you. <strong>FANG</> redacts sections of what the factions send over, but I’ll do my best to fill in the gaps and translate some too. Nguyễn Văn Định, also known as <strong>SỪNG TRÂU</>, The Horn, writes as follows:",
+			"text": "A <strong>VLF</> tem a primeira missão para você. As missões das facções são enviadas pelos líderes à <strong>FANG</>, e eu repasso as informações necessárias a você. A <strong>FANG</> censura trechos do que as facções mandam, mas vou fazer o possível para preencher as lacunas e também traduzir algumas partes. Nguyễn Văn Định, também conhecido como <strong>SỪNG TRÂU</>, O Chifre, escreve o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Briefing.Text.01",
+			"source": "<italic>Nanh Operator [you], prove your discretion.</> <redacted>Last Operatorwe sent never returned.</> <strongitalic>LÂM</> <italic>seems not worried by Quân Liên Lục Địa,</> [That means <strong>UICS</>], <italic>building expansions all over Khu mỏ,</> [That’s <strong>QUARRY</>]<italic>. But I know [</><strongitalic>UICS</><italic>] hunt after me.</>",
+			"text": "<italic>Operador Nanh [você], prove sua discrição.</> <redacted>Último Operador que mandamos nunca voltou.</> <strongitalic>LÂM</> <italic>parece não preocupado com Quân Liên Lục Địa,</> [quer dizer <strong>UICS</>], <italic>construindo expansões por toda Khu mỏ,</> [é <strong>QUARRY</>]<italic>. Mas eu sei que [</><strongitalic>UICS</><italic>] me caça.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Briefing.Text.02",
+			"source": "The message continues:",
+			"text": "A mensagem continua:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Briefing.Text.03",
+			"source": "<italic>We do not want Quân Liên Lục Địa [</><strongitalic>UICS</><italic>] support. All you bọn tây,</> [this is a bit derogatory but it means “them westerners”, <italic>bọn tây] want to take Việt Nam, you need prove you are different from them.</> <redacted>There are antennas all over, same company not make food crates has crates there.</> <italic>Find why [</><strongitalic>UICS</><italic>] here.</> <redacted>Keep it secret</><italic>.</>",
+			"text": "<italic>Não queremos apoio de Quân Liên Lục Địa [</><strongitalic>UICS</><italic>]. Todos vocês bọn tây,</> [é um pouco pejorativo, mas quer dizer “esses ocidentais”, <italic>bọn tây] querem tomar Việt Nam, você precisa provar que é diferente deles.</> <redacted>Tem antenas em todo lugar, mesma empresa que não faz caixas de comida tem caixas lá.</> <italic>Descubra por que [</><strongitalic>UICS</><italic>] aqui.</> <redacted>Mantenha segredo</><italic>.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Briefing.Text.04",
+			"source": "Essentially, mark all the H.A.S. around <strong>QUARRY</> and see if his fears have any substance worth looking into. Good luck, and get out.",
+			"text": "Em resumo, marque todos os H.A.S. em <strong>QUARRY</> e veja se os temores dele têm algum fundamento que valha a pena investigar. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Debriefing.Text.00",
+			"source": "Your first mission with the <strong>VLF</> was a success. Validating <strong>SỪNG TRÂU</>’s concerns will put you in good graces with the <strong>VLF</> and with <strong>SỪNG TRÂU</> himself. I’m sure he will want to learn more.",
+			"text": "Sua primeira missão com a <strong>VLF</> foi um sucesso. Confirmar as suspeitas de <strong>SỪNG TRÂU</> vai render pontos com a <strong>VLF</> e com o próprio <strong>SỪNG TRÂU</>. Tenho certeza de que ele vai querer saber mais."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0004.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0005.Briefing.Text.00",
+			"source": "<strong>IGC</> has their second mission for you. I gotta warn you though, those bastards are gonna make you do some evil stuff to prove yourself. And they speak surprisingly good English in this message, I barely have to translate. <strong>FANG</> redacted some stuff here.",
+			"text": "A <strong>IGC</> tem a segunda missão para você. Mas já aviso: aqueles desgraçados vão obrigar você a fazer umas coisas cruéis para provar seu valor. E o inglês deles nesta mensagem é surpreendentemente bom, quase não preciso traduzir. A <strong>FANG</> censurou uns trechos aqui."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0005.Briefing.Text.01",
+			"source": "<italic>I am</> <strongitalic>KSENIA MYRONOVA</> <italic>of the Iron Guard Corps, Жук [how they refer to the</> <strongitalic>VLF</><italic>, Жук] is eating from our rice fields.</> <redacted>We know you are from west but trust FANG to bring in the ruthless best killers, soulless you must be.</> <italic>vermin. Go at night and avoid too much noise. If we feed them they will spread everywhere. They steal our food and use it to feed murderers. We need to poison the fields to prevent this. If they are allowed to continue they will rot this land…</> <redacted>adkjflkadjflkadsjfkljadslkf sdaj fdskafkdsa kdfjkdsfjkladsjkdj dkjfkdj f kjkkjd.</>",
+			"text": "<italic>Eu sou</> <strongitalic>KSENIA MYRONOVA</><italic>, do Iron Guard Corps. Жук [é como eles chamam a</> <strongitalic>VLF</><italic>, Жук] está comendo dos nossos arrozais.</> <redacted>Sabemos que você é do Ocidente, mas confiamos que a FANG traga os melhores assassinos impiedosos, sem alma você deve ser.</> <italic>praga. Vá à noite e evite fazer muito barulho. Se os alimentarmos, vão se espalhar por toda parte. Eles roubam nossa comida e a usam para alimentar assassinos. Precisamos envenenar os campos para impedir isso. Se deixarmos que continuem, vão apodrecer esta terra…</> <redacted>adkjflkadjflkadsjfkljadslkf sdaj fdskafkdsa kdfjkdsfjkladsjkdj dkjfkdj f kjkkjd.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0005.Briefing.Text.02",
+			"source": "The rest of the message is vile and I won’t breathe those words. <strong>MYRONOVA</> says… to place poison into the rice fields at three specific locations. She said this will ensure no <strong>VLF</> can eat from them, or if they do, they’ll die. I know it can be tough, doing missions that are so targeted at civilians, but this is the job, and you gotta do as they say. Know your actions are for the good of the region and if you follow through to the end here in Vietnam you will save <italic>countless</> lives. Prove yourself to them, steel your thoughts, good luck and get out.",
+			"text": "O resto da mensagem é repugnante, e eu me recuso a dizer aquelas palavras. <strong>MYRONOVA</> manda... colocar veneno em três pontos específicos dos arrozais. Ela disse que isso vai garantir que ninguém da <strong>VLF</> possa comer dali ou, se comer, que morra. Sei que pode ser difícil fazer missões tão voltadas contra civis, mas o trabalho é esse, e você tem que fazer o que eles mandam. Saiba que suas ações são para o bem da região e que, se você for até o fim aqui no Vietnã, vai salvar <italic>incontáveis</> vidas. Prove seu valor a eles, blinde seus pensamentos, boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0005.Debriefing.Text.00",
+			"source": "I’ve reported your findings to <strong>FANG</>, who will look into the significance of those…burial mounds. If you go back for a better look, see if there are any details about the origin of those corpses. Any information might help figure this out.",
+			"text": "Repassei suas descobertas à <strong>FANG</>, que vai investigar o significado daqueles… montes funerários. Se você voltar para ver melhor, procure algum detalhe sobre a origem daqueles corpos. Qualquer informação pode ajudar a entender isso."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0005.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.A.Subtitle.00",
+			"source": "Well, you now know where all the H.A.S. are on <strong>DELTA</>, maybe that will be enough for <strong>SỪNG TRÂU</>.",
+			"text": "Bem, agora você sabe onde ficam todos os H.A.S. em <strong>DELTA</>. Talvez isso baste para <strong>SỪNG TRÂU</>."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.B.Subtitle.00",
+			"source": "All <strong>IGC</> seem to be clear of the Market for now, good job. I know the cost of life can be high, sometimes, sorry, my other business is in my head at the moment. Good job, finish up and get out safely.",
+			"text": "Parece que não há mais ninguém da <strong>IGC</> no Mercado por enquanto, bom trabalho. Sei que o custo em vidas pode ser alto, às vezes, desculpe, estou com aquele outro assunto na cabeça. Bom trabalho, termine aí e saia em segurança."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.Briefing.Text.00",
+			"source": "OBSERVER: Unfortunately, I am away and cannot record the briefing at this time, I'm dealing with other matters. You, ah, nearly ran into him a while back. I won't be gone long and should be back by the time you are in the field, so you can still call with updates and observations. Below is your brief.",
+			"text": "OBSERVER: Infelizmente, estou fora e não posso gravar o briefing no momento, estou cuidando de outros assuntos. Você, ah, quase deu de cara com ele um tempo atrás. Não vou demorar e devo estar de volta quando você estiver em campo, então ainda pode ligar para passar atualizações e observações. Seu briefing está abaixo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.Briefing.Text.01",
+			"source": "From: <strong>SỪNG TRÂU</>. <strongitalic>VLF</> <italic>need you to find more Quân Liên Lục Địa [</><strongitalic>UICS</><italic>] buildings on Châu thổ [</><strongitalic>DELTA</><italic>]. Small thing while you there, check on Market Building for me. Kill all bọn thiết vệ [</><strongitalic>IGC</><italic>] soldiers around the [Market Building], they are not supposed to be near, I have said to them many times. Continue your discretion.</>",
+			"text": "De: <strong>SỪNG TRÂU</>. <strongitalic>VLF</> <italic>precisa que você ache mais prédios de Quân Liên Lục Địa [</><strongitalic>UICS</><italic>] em Châu thổ [</><strongitalic>DELTA</><italic>]. Coisa pequena enquanto está lá, olhe o Prédio do Mercado para mim. Mate todos os soldados bọn thiết vệ [</><strongitalic>IGC</><italic>] em volta do [Prédio do Mercado], eles não deviam estar perto, eu já disse a eles muitas vezes. Continue com sua discrição.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.Briefing.Text.02",
+			"source": "OBSERVER: <strong>SỪNG TRÂU</> seems very worried about the H.A.S.; his worry might signify something deeper. <strong>FANG</> is unsure of the significance of his second request at this time but take out the <strong>IGC</> around the Market Building to stay in <strong>VLF</> favor. Good luck, get out and talk to you on <strong>DELTA</>.",
+			"text": "OBSERVER: <strong>SỪNG TRÂU</> parece muito preocupado com os H.A.S., e essa preocupação pode indicar algo mais profundo. A <strong>FANG</> não sabe ao certo a importância do segundo pedido dele no momento, mas elimine a <strong>IGC</> em volta do Prédio do Mercado para continuar nas graças da <strong>VLF</>. Boa sorte, saia de lá e nos falamos em <strong>DELTA</>."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.Debriefing.Text.00",
+			"source": "<strong>SỪNG TRÂU</> will be pleased to know you have completed his mission. Eliminating any of those soldiers might stir the pot with the <strong>IGC</>, but that’s not our problem, currently.",
+			"text": "<strong>SỪNG TRÂU</> vai gostar de saber que você concluiu a missão dele. Eliminar aqueles soldados pode mexer com os ânimos da <strong>IGC</>, mas isso não é problema nosso, por enquanto."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0006.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.A.Subtitle.00",
+			"source": "Food crates destroyed, I think that will send the message the <strong>IGC</> wanted.",
+			"text": "Caixas de comida destruídas. Acho que isso vai passar o recado que a <strong>IGC</> queria."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.Briefing.Text.00",
+			"source": "OBSERVER: Unfortunately, I am away and cannot record the briefing at this time, I'm dealing with other matters, the same matter. I won't be gone long and should be back by the time you are in the field, so you can still call with updates and observations. Below is your brief.",
+			"text": "OBSERVER: Infelizmente, estou fora e não posso gravar o briefing no momento, estou cuidando de outros assuntos, do mesmo assunto. Não vou demorar e devo estar de volta quando você estiver em campo, então ainda pode ligar para passar atualizações e observações. Seu briefing está abaixo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.Briefing.Text.01",
+			"source": "From: <strong>KSENIA MYRONOVA</>. <italic>Жук</> [she means <strong>VLF</>] <italic>hide in their cave and eat like rats. The food is stolen from the hard-working Vietnamese people. It is food for war and for murder, not surviving. Destroy their food boxes. Leave them nothing.</>",
+			"text": "De: <strong>KSENIA MYRONOVA</>. <italic>Жук</> [ela quer dizer a <strong>VLF</>] <italic>se escondem na caverna deles e comem feito ratos. A comida é roubada do povo trabalhador vietnamita. É comida para guerra e assassinato, não para sobreviver. Destrua as caixas de comida deles. Não deixe nada.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.Briefing.Text.02",
+			"source": "OBSERVER: It seems they are on a kick of starving out their enemies. Already, <strong>FANG</> is seeing signs of famine among the <strong>VLF</> populace; it seems the <strong>IGC</> wish to push them even further. In this line of work, it's on the less heinous side, but I guess you know that. Good luck, get out.",
+			"text": "OBSERVER: Pelo jeito, eles pegaram gosto por matar os inimigos de fome. A <strong>FANG</> já vê sinais de fome generalizada entre a população da <strong>VLF</>, e parece que a <strong>IGC</> quer apertar ainda mais. Neste ramo, isso está entre as coisas menos hediondas, mas acho que você já sabe disso. Boa sorte, saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.Debriefing.Text.00",
+			"source": "Mission completed. Remember, it’s for the greater good. I’ll contact you soon for your next mission.",
+			"text": "Missão concluída. Lembre-se, é por um bem maior. Em breve entro em contato para a próxima missão."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0007.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.A.Subtitle.00",
+			"source": "Well, that’s all the <strong>VLF</> asked for. Seems like, I don’t know, perfunctory, but hopefully the <strong>VLF</> is appeased.",
+			"text": "Bom, isso é tudo o que a <strong>VLF</> pediu. Parece, sei lá, mera formalidade, mas tomara que a <strong>VLF</> fique satisfeita."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Briefing.Text.00",
+			"source": "Sorry, I was away for the past two missions… I had to deal with… other business. But I want you to know that I have been reading your reports and watching closely. It's good work. Getting out of <strong>BUNKER</> is not easy. I’m glad you made it, truly. For future missions near civilian areas look around as <strong>FANG</> has gotten missing persons reports from locals. Just keep your eyes peeled.",
+			"text": "Desculpe, estive fora nas últimas duas missões… Precisei cuidar de… outro assunto. Mas quero que saiba que li seus relatórios e acompanhei tudo de perto. É um bom trabalho. Sair de <strong>BUNKER</> não é fácil. Que bom que você conseguiu, de verdade. Nas próximas missões perto de áreas civis, olhe em volta, porque a <strong>FANG</> recebeu relatos de moradores sobre pessoas desaparecidas. Só fique de olhos abertos."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Briefing.Text.01",
+			"source": "Now to the matter at hand. The <strong>VLF</> sent two missions for you, but they were a bit odd. First, <strong>FANG</> received a mission request from <strong>LÂM ALEXANDRE</>, sharing his anger and assigning you to kill a good dozen <strong>IGC</> soldiers. He noted that he suspected the recent attacks on their food stores to be <strong>IGC</>. <strong>LÂM</> said something about retaliation and keeping the <strong>IGC</> in their place. What's good is that there is no sign they know that you carried it out. That's where it got weird. Just an hour after <strong>FANG</> received that mission request, <strong>VLF</> sent over another, by <strong>SỪNG TRÂU</>. It was clearly hastily written, but said:",
+			"text": "Agora, ao que interessa. A <strong>VLF</> mandou duas missões para você, mas elas foram meio estranhas. Primeiro, a <strong>FANG</> recebeu um pedido de missão de <strong>LÂM ALEXANDRE</>, que expressou sua raiva e designou você para matar uma boa dúzia de soldados da <strong>IGC</>. Ele comentou suspeitar que os ataques recentes aos estoques de comida deles foram obra da <strong>IGC</>. <strong>LÂM</> falou algo sobre retaliação e colocar a <strong>IGC</> no lugar dela. O lado bom é que não há sinal de que eles saibam que foi você. Aí a coisa ficou esquisita. Só uma hora depois de a <strong>FANG</> receber esse pedido, a <strong>VLF</> mandou outro, de <strong>SỪNG TRÂU</>. Foi claramente escrito às pressas, mas dizia:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Briefing.Text.02",
+			"source": "<italic>Killing so many is wrong. We do not think</> <strongitalic>IGC</> <italic>destroyed our food. We can show them force as</> <strongitalic>LÂM</> <italic>says but kill no more than two.</>",
+			"text": "<italic>Matar tantos é errado. Não achamos que</> <strongitalic>IGC</> <italic>destruiu nossa comida. Podemos mostrar força a eles como</> <strongitalic>LÂM</> <italic>diz, mas mate no máximo dois.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Briefing.Text.03",
+			"source": "So, leadership infighting appears to continue. What a mess. Your mission is to kill just two <strong>IGC</> soldiers on <strong>DELTA</>. This feels like too little, but you do as they say. It is the duty of <strong>FANG</> Operators to not ask questions and trust that <strong>FANG</> has their interest at heart. You’ve been doing well thus far and you can be sure <italic>I’m</> looking into this. Good luck and get out.",
+			"text": "Então a briga interna na liderança parece continuar. Que bagunça. Sua missão é matar só dois soldados da <strong>IGC</> em <strong>DELTA</>. Parece pouco demais, mas faça o que eles mandam. É dever dos Operadores da <strong>FANG</> não fazer perguntas e confiar que a <strong>FANG</> tem os interesses deles em mente. Você tem se saído bem até aqui e pode ter certeza de que <italic>eu</> estou investigando isso. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Debriefing.Text.00",
+			"source": "All in all an odd mission but nice job. <strong>FANG</> intel suggests that the infighting between the two different <strong>VLF</> leaders and their conflicting missions has something more to it, but that's all I can tell you at this time.",
+			"text": "No geral, uma missão estranha, mas bom trabalho. As informações da <strong>FANG</> sugerem que há algo mais por trás da briga entre os dois líderes da <strong>VLF</> e de suas missões conflitantes, mas isso é tudo o que posso dizer por enquanto."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.A.Subtitle.00",
+			"source": "The <strong>UICS</> really are trying to put down roots. First the H.A.S buildings, and now larger projects too. But yes, this is the site.",
+			"text": "A <strong>UICS</> está mesmo tentando criar raízes. Primeiro os prédios dos H.A.S., e agora também projetos maiores. Mas sim, o local é esse."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.B.Subtitle.00",
+			"source": "<strong>IGC</> will be pleased. I’m sure the <strong>UICS</> will bounce back but their progress has definitely been slowed. <strong>FANG</> is nearly ready for the next antenna piece, so stay ready for that mission.",
+			"text": "A <strong>IGC</> vai gostar. Tenho certeza de que a <strong>UICS</> vai se recuperar, mas o avanço dela com certeza foi atrasado. A <strong>FANG</> está quase pronta para a próxima peça da antena, então fique a postos para essa missão."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.Briefing.Text.00",
+			"source": "The <strong>IGC</> has a mission for you, Leader <strong>ILYA MAMONTOV</> sent the message:",
+			"text": "A <strong>IGC</> tem uma missão para você. O líder <strong>ILYA MAMONTOV</> enviou a mensagem:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.Briefing.Text.01",
+			"source": "<italic>“Клыки [you], the иностранцы Security [Foreigner Security,</> <strongitalic>UICS</><italic>] construction projects continue and you наёмник [mercenary], go place explosives to slow down their expansions.”</>",
+			"text": "<italic>“Клыки [você], os projetos de construção da Segurança dos иностранцы [Segurança Estrangeira,</> <strongitalic>UICS</><italic>] continuam, e você, наёмник [mercenário], vá colocar explosivos para atrasar as expansões deles.”</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.Briefing.Text.02",
+			"source": "The <strong>IGC</> soldiers spend most of their time guarding their own sector of <strong>OUTSKIRTS</>; they seem reluctant to leave their compound. As such the <strong>IGC</> has asked you to damage the ongoing <strong>UICS</> construction and slow down their progress. They have supplied the explosives; you are just doing the dirty work. <strong>FANG</> interests align in this mission. The messier the explosion, the more conflict, the more they need you. Good luck, and get out.",
+			"text": "Os soldados da <strong>IGC</> passam a maior parte do tempo protegendo o próprio setor de <strong>OUTSKIRTS</> e parecem relutar em sair do complexo. Por isso, a <strong>IGC</> pediu que você danificasse a construção em andamento da <strong>UICS</> e atrasasse o avanço dela. Eles forneceram os explosivos, você só faz o trabalho sujo. Os interesses da <strong>FANG</> se alinham nesta missão. Quanto mais feia a explosão, mais conflito, e mais eles precisam de você. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.Debriefing.Text.00",
+			"source": "While some of these missions might feel like destruction for destruction’s sake, you must trust <strong>FANG</>. In order to truly bring peace, like I’ve known, the faction’s need to trust you.",
+			"text": "Algumas dessas missões podem parecer destruição pela destruição, mas você precisa confiar na <strong>FANG</>. Para trazer a paz de verdade, como a que eu conheci, é preciso que as facções confiem em você."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0008x5.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0009.Briefing.Text.00",
+			"source": "<strong>FANG</> has set up and shipped the next piece of the antenna through the <strong>IGC</> on <strong>DELTA</>. Go now, look around, and find the truck, package 0102003. It will be in the same type of box and contain the second of the three parts for the satellite antenna. It's just as big as the other one so pack light and stay agile. Oh, and <strong>FANG</> wanted me to tell you that things were a bit rougher getting the package slipped into the supply stream due an intense passing storm.",
+			"text": "A <strong>FANG</> preparou e despachou a próxima peça da antena pela <strong>IGC</> em <strong>DELTA</>. Vá agora, procure bem e encontre o caminhão, pacote 0102003. Vai estar no mesmo tipo de caixa e conter a segunda das três peças da antena do satélite. É tão grande quanto a outra, então leve pouca carga e mantenha a agilidade. Ah, e a <strong>FANG</> pediu para avisar que foi um pouco mais difícil infiltrar o pacote na rota de suprimentos por causa de uma tempestade intensa que passou por lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0009.Briefing.Text.01",
+			"source": "Honestly, when I heard it I couldn’t believe <strong>FANG</> had lowered its standards and let a low quality trash employee who would be bothered by a storm, no matter how intense it might be, into their ranks. But I’ve been assured he has been dealt with. As a result of his shortcomings the antenna piece could be in the back of a different delivery truck, so dig a little. Good luck and, as you know, get out.",
+			"text": "Sinceramente, quando ouvi isso, não acreditei que a <strong>FANG</> tivesse baixado o nível a ponto de aceitar um funcionário lixo, de quinta categoria, que se abala com uma tempestade, por mais intensa que seja. Mas me garantiram que já deram um jeito nele. Por causa das falhas dele, a peça da antena pode estar no fundo de outro caminhão de entrega, então vasculhe um pouco. Boa sorte e, como você já sabe, saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0009.Debriefing.Text.00",
+			"source": "Good job getting the second piece of the antenna, we’re one step closer to connecting to the satellite. <strong>FANG</> has indicated there may be some worse complications with the third piece, but I will let you know when I hear more.",
+			"text": "Bom trabalho pegando a segunda peça da antena, estamos um passo mais perto de conectar ao satélite. A <strong>FANG</> indicou que pode haver complicações piores com a terceira peça, mas aviso quando souber mais."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0009.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0010.Briefing.Text.00",
+			"source": "The <strong>VLF</> and <strong>SỪNG TRÂU</> have another mission for you, responding to the many soldiers that were around the H.A.S., the Humanitarian Aid Site. <strong>FANG</> intelligence will only call it a patrol overlap, but <strong>SỪNG TRÂU</> seems intent on squeezing out every last detail from those buildings. He clearly sees some rot in those walls. Regardless, if he cares, you are there. Here is what he sent:",
+			"text": "A <strong>VLF</> e <strong>SỪNG TRÂU</> têm outra missão para você, em resposta aos muitos soldados que estavam em volta do H.A.S., o Posto de Ajuda Humanitária. A inteligência da <strong>FANG</> só fala em sobreposição de patrulhas, mas <strong>SỪNG TRÂU</> parece decidido a arrancar até o último detalhe daqueles prédios. É claro que ele vê alguma podridão naquelas paredes. Seja como for, se importa para ele, você está lá. Isto foi o que ele enviou:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0010.Briefing.Text.01",
+			"source": "<italic>Cảm ơn sự cố gắng của anh. Tôi mong chúng ta sẽ được hợp tác dài lâu cùng nhau [he appreciates what you’ve done and sees a long road of corporation ahead]. I need more information about bọn tây [</><strongitalic>UICS</><italic>] buildings. Go to</> <redacted>location one</><italic>, and</> <redacted>location two</><italic>. [I’ll tell you the places in a second] Get blueprints of building construction.</> <redacted>I am worried by all of the antenna, tracking me, trying to find me.</> <italic>Bring back to me.</>",
+			"text": "<italic>Cảm ơn sự cố gắng của anh. Tôi mong chúng ta sẽ được hợp tác dài lâu cùng nhau [ele agradece o que você fez e vê um longo caminho de cooperação pela frente]. Preciso de mais informação sobre prédios de bọn tây [</><strongitalic>UICS</><italic>]. Vá para</> <redacted>local um</> <italic>e</> <redacted>local dois</><italic>. [Já digo quais são os lugares] Pegue plantas da construção dos prédios.</> <redacted>Estou preocupado com todas as antenas, me rastreando, tentando me achar.</> <italic>Traga para mim.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0010.Briefing.Text.02",
+			"source": "His directions were vague, but <strong>FANG</> has found the two locations he meant. Check each of them out and see what blueprints you can find for the H.A.S. You are being sent a little deeper into <strong>QUARRY</> than you might have previously explored, so plan ahead: close quarters, flashlight, etc. You’re going to be all over <strong>QUARRY</>, so try to minimize exposure. Good luck and get out.",
+			"text": "As instruções dele foram vagas, mas a <strong>FANG</> descobriu a quais dois locais ele se referia. Verifique os dois e veja que plantas dos H.A.S. você consegue encontrar. Desta vez, você vai entrar um pouco mais fundo em <strong>QUARRY</> do que talvez já tenha explorado, então planeje-se: espaços fechados, lanterna etc. Você vai rodar <strong>QUARRY</> inteiro, então tente minimizar a exposição. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0010.Debriefing.Text.00",
+			"source": "Mission completed, good job Operator. Walking around H.A.S. like a building inspector is certainly underutilizing your skills. Also, did you see anything odd about the roofs on the bigger buildings? Something that <strong>FANG</> redacted from the mission that I’ll risk disclosing is that <strong>SỪNG TRÂU</> seems paranoid about the H.A.S., like the buildings are after him personally.",
+			"text": "Missão concluída, bom trabalho, Operador. Andar pelos H.A.S. feito fiscal de obras é, com certeza, um desperdício das suas habilidades. Aliás, notou algo estranho nos telhados dos prédios maiores? Uma coisa que a <strong>FANG</> censurou da missão, e que vou arriscar revelar, é que <strong>SỪNG TRÂU</> parece paranoico com os H.A.S., como se os prédios estivessem atrás dele, pessoalmente."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0010.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.A.Subtitle.00",
+			"source": "Ok now head back to your safehouse to “find” the missing supplies from the <strong>VLF</> in the marketplace. You can turn over the parts to <strong>IGC</> from the terminal upon mission completion. Good job.",
+			"text": "Certo, agora volte ao esconderijo para “encontrar” no mercado, por meio da <strong>VLF</>, os suprimentos desaparecidos. Você pode entregar as peças à <strong>IGC</> pelo terminal ao concluir a missão. Bom trabalho."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.Briefing.Text.00",
+			"source": "<strong>IGC KSENIA MYRONOVA</> has found and identified the empty crates from both of the smuggled antenna pieces and has blamed them, luckily, on the <strong>UICS</>. She sent the following:",
+			"text": "<strong>KSENIA MYRONOVA (IGC)</> encontrou e identificou as caixas vazias das duas peças da antena contrabandeadas e, por sorte, colocou a culpa na <strong>UICS</>. Ela enviou o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.Briefing.Text.01",
+			"source": "<italic>This is</> <strongitalic>KSENIA MYRONOVA</> <italic>of the Iron Guard Corps. There are more rats in Vietnam. This time from</> <strongitalic>UICS</><italic>. They have stolen out of our trucks. These western fuckers did it twice.</> <redacted>Adfasdkjjf lkdas f dsakfjdsk fkdasj fkasd jj kj kfdj k</> <italic>I think they keep some supplies in a small river building. Clear them out. Confirm the stolen supplies and bring them back.</>",
+			"text": "<italic>Aqui é</> <strongitalic>KSENIA MYRONOVA</><italic>, do Iron Guard Corps. Há mais ratos no Vietnã. Desta vez, da</> <strongitalic>UICS</><italic>. Eles roubaram dos nossos caminhões. Esses ocidentais filhos da puta fizeram isso duas vezes.</> <redacted>Adfasdkjjf lkdas f dsakfjdsk fkdasj fkasd jj kj kfdj k</> <italic>Acho que guardam parte dos suprimentos em um pequeno prédio à beira do rio. Acabe com eles. Confirme os suprimentos roubados e traga-os de volta.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.Briefing.Text.02",
+			"source": "Alright, clear out the small Quarry Docks like the <strong>IGC</> asked, but as you know there are no supplies that the <strong>UICS</> stole. <strong>FANG</> did well in setting up the packages to place the blame on the <strong>UICS</>. In anticipation of this moment, <strong>FANG</> has kept the items they replaced when smuggling the antenna pieces. The “missing supplies” have been routed to you via the <strong>VLF</> in the marketplace. While <strong>FANG</> has withheld making a judgment about what the missing supplies are for, they seem to be parts for a substation or other similar facility. Probably something the <strong>IGC</> stole from elsewhere. Just make sure to get the parts from the marketplace; they are called “basic machine parts,” and then turn them into the <strong>IGC</> when you get back from the field. Good luck, and get out.",
+			"text": "Certo, limpe as pequenas docas de Quarry como a <strong>IGC</> pediu, mas, como você sabe, não existe suprimento nenhum roubado pela <strong>UICS</>. A <strong>FANG</> fez um bom trabalho preparando os pacotes para jogar a culpa na <strong>UICS</>. Já prevendo este momento, a <strong>FANG</> guardou os itens que substituiu ao contrabandear as peças da antena. Os “suprimentos desaparecidos” foram encaminhados a você por meio da <strong>VLF</>, no mercado. Embora a <strong>FANG</> não tenha dado um parecer sobre a finalidade deles, parecem ser peças para uma subestação ou instalação parecida. Provavelmente algo que a <strong>IGC</> roubou de outro lugar. Só não deixe de pegar as peças no mercado, elas se chamam “peças mecânicas básicas”, e depois entregue-as à <strong>IGC</> quando voltar do campo. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.Debriefing.Text.00",
+			"source": "Well done, the <strong>IGC</> should have no doubt that the <strong>UICS</> were the ones responsible. <strong>FANG</> has also further looked into the machine parts and they are almost certainly from an electrical substation. Current best guess is they were in fact stolen from a train shipping crate.",
+			"text": "Muito bem, a <strong>IGC</> não deve ter dúvida de que a responsável foi a <strong>UICS</>. A <strong>FANG</> também investigou melhor as peças mecânicas, e é quase certo que sejam de uma subestação elétrica. O melhor palpite até agora é que elas foram mesmo roubadas de um contêiner de carga ferroviária."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0011.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.B.Subtitle.00",
+			"source": "The <strong>IGC</> are really trying to wrestle control of the <strong>DELTA</> region, it seems, very well done, pushing them back.",
+			"text": "Parece que a <strong>IGC</> está mesmo tentando tomar o controle da região de <strong>DELTA</>. Muito bem, você fez com que recuassem."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Briefing.Text.00",
+			"source": "The <strong>UICS</> at last has more missions for you. Finally! I’ll tell you, the Handlers were getting worried that it took them this long to ask for your services. The message comes from <strong>DALIA SLOAN</>; she sent it over in English. The mission:",
+			"text": "A <strong>UICS</> enfim tem mais missões para você. Até que enfim! Vou te contar, os contatos já estavam preocupados com a demora dela em pedir seus serviços. A mensagem é de <strong>DALIA SLOAN</>, que já mandou em inglês. A missão:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Briefing.Text.01",
+			"source": "<italic>[From]</> <strongitalic>DALIA SLOAN</> <italic>// [to]</> <strongitalic>FANG</> <italic>Operator // Operation Lock:</> <strongitalic>IGC</> <italic>has removed our bugs from the two isolated warehouses we had been monitoring. We respect the privacy of the locals, and it is important to us that our intelligence remains limited to areas of concern. In following that creed, find the two locked warehouses with steel doors, and only place a bug across from each.</>",
+			"text": "<italic>[De]</> <strongitalic>DALIA SLOAN</> <italic>// [para] Operador da</> <strongitalic>FANG</> <italic>// Operação Fechadura: A</> <strongitalic>IGC</> <italic>removeu nossas escutas dos dois armazéns isolados que vínhamos monitorando. Respeitamos a privacidade dos moradores, e é importante para nós que nosso trabalho de inteligência permaneça restrito às áreas de interesse. Seguindo esse princípio, encontre os dois armazéns trancados com portas de aço e coloque apenas uma escuta em frente a cada um.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Briefing.Text.02",
+			"source": "<strong>FANG</> had to wait to give this to you, and, in that time, they sent over another mission.",
+			"text": "A <strong>FANG</> teve que esperar para passar isso a você e, nesse meio-tempo, eles mandaram outra missão."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Briefing.Text.03",
+			"source": "<italic>[From]</> <strongitalic>DALIA SLOAN</> <italic>// [to]</> <strongitalic>FANG</> <italic>Operator // Operation Key: Troops in the surrounding area have moved in on our Humanitarian Aid Sites. If they are allowed to remain in control of our Aid Site, it would result in an elevated starvation risk for the civilian population we are trying to serve.</> <strongitalic>IGC</> <italic>has taken one of our bigger buildings in the</> <strongitalic>DELTA</> <italic>region, and we need you to retake it, remove the</> <strongitalic>IGC</> <italic>soldier presence, and return it to the</> <strongitalic>UICS</> <italic>aid activities.</>",
+			"text": "<italic>[De]</> <strongitalic>DALIA SLOAN</> <italic>// [para] Operador da</> <strongitalic>FANG</> <italic>// Operação Chave: tropas da região avançaram sobre nossos Postos de Ajuda Humanitária. Se lhes for permitido manter o controle do nosso Posto, haverá um risco elevado de fome para a população civil que procuramos atender. A</> <strongitalic>IGC</> <italic>tomou um de nossos prédios maiores na região de</> <strongitalic>DELTA</><italic>, e precisamos que você o retome, elimine a presença de soldados da</> <strongitalic>IGC</> <italic>e o devolva às atividades de ajuda da</> <strongitalic>UICS</><italic>.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Briefing.Text.04",
+			"source": "They really cash in all at once don’t they? Find and bug those warehouses of concern. Their location away from the main warehouse district does make them noteworthy, I suppose, but beyond that being in the field will have to tell. Watch open sightlines on the streets and take out the <strong>IGC</> on the H.A.S. they have taken over. Good luck, stay safe, and get out.",
+			"text": "Eles cobram tudo de uma vez, não é? Encontre os armazéns suspeitos e plante as escutas. O fato de ficarem longe da área principal de armazéns chama a atenção, imagino, mas, fora isso, só estando em campo para saber. Cuidado com as linhas de visão abertas nas ruas e elimine a <strong>IGC</> no H.A.S. que ela tomou. Boa sorte, cuide-se e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Debriefing.Text.00",
+			"source": "You handled this well. Planting the bugs, fighting off the <strong>IGC</>, and then getting out with your life is no small task. This type of commotion is good for <strong>FANG</>. The deeper you get, the more they come to rely on your skill set and services. <strong>FANG</> eagerly watches on.",
+			"text": "Você lidou bem com isso. Plantar as escutas, enfrentar a <strong>IGC</> e ainda sair com vida não é pouca coisa. Esse tipo de confusão é bom para a <strong>FANG</>. Quanto mais fundo você vai, mais eles passam a depender das suas habilidades e dos seus serviços. A <strong>FANG</> acompanha com grande interesse."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0012.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.B.Subtitle.00",
+			"source": "If that carnage doesn’t satisfy the <strong>IGC</>, well, it should. Good job staying alive. Keep it up.",
+			"text": "Se essa carnificina não satisfizer a <strong>IGC</>, bem, deveria. Parabéns por continuar com vida. Siga assim."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.00",
+			"source": "<strong>IGC</> has a new mission for you, but first, <strong>FANG</> has issued a warning:",
+			"text": "A <strong>IGC</> tem uma nova missão para você, mas antes a <strong>FANG</> emitiu um aviso:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.01",
+			"source": "<strong>FANG</>’s intelligence operations have had to go underground for the moment to avoid higher scrutiny. Our contacts’ last message was that a rogue figure’s movements in <strong>QUARRY</> were recorded and connected to a similar figure’s past actions in the area. While we do not think they know your name, or have linked it to the Operator they have hired on, they <italic>are</> building a profile, and we fear it won’t be long before they have made the connections.",
+			"text": "As operações de inteligência da <strong>FANG</> tiveram que passar à clandestinidade por ora, para evitar uma vigilância maior. A última mensagem dos nossos contatos dizia que os movimentos de uma figura renegada em <strong>QUARRY</> foram registrados e ligados às ações passadas de uma figura parecida na área. Não achamos que saibam seu nome nem que tenham feito a ligação com o Operador que contrataram, mas eles <italic>estão</> montando um perfil, e tememos que não demore até ligarem os pontos."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.02",
+			"source": "What the fuck. Did. You. Do. Straying from optimal operation lines — killing non-targets — is dangerous. I just want to remind you who you work for. <strong>FANG</> is infamous the world over, spoken of highly in all the darkest corners and most secure rooms. The higher-ups have connects so deep they might as well be bloodlines. You've… you've threatened many lives with your carelessness, and now, your own. Deal with the consequences. These consequences, our informants report, come in the form of a specialized <strong>UICS</> sniper, known as <strong>MONSTERA</>. Monstera’s role is to hunt down anomalies. Spies. You. All I can say is watch your back while in <strong>QUARRY</>. Don’t die. By staying alive, you will prove that this mistake was just a small hiccup. But back to the matter at hand.",
+			"text": "Que porra. Foi. Que. Você. Fez. Sair das linhas de operação ideais, matar quem não é alvo, é perigoso. Só quero lembrar para quem você trabalha. A <strong>FANG</> é infame no mundo todo, muito bem falada em todos os cantos mais sombrios e nas salas mais protegidas. O alto escalão tem conexões tão profundas que poderiam muito bem ser laços de sangue. Você… você ameaçou muitas vidas com seu descuido e, agora, a sua própria. Lide com as consequências. Essas consequências, segundo nossos informantes, vêm na forma de um sniper especializado da <strong>UICS</>, conhecido como <strong>MONSTERA</>. A função de Monstera é caçar anomalias. Espiões. Você. Só posso dizer para tomar cuidado com a retaguarda em <strong>QUARRY</>. Não morra. Continuando com vida, você vai provar que esse erro foi só um pequeno tropeço. Mas, voltando ao que interessa."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.03",
+			"source": "Leader <strong>ILYA MAMONTOV</> of the <strong>IGC</> is angry. Of course he is. When is he not? Just like the rest of the <strong>IGC</> leadership. His message reads as follows, I’ve unredacted just a small taste of the colorful language so you can get an idea of who you are dealing with:",
+			"text": "O líder <strong>ILYA MAMONTOV</>, da <strong>IGC</>, está furioso. Claro que está. Quando é que não está? Igual ao resto da liderança da <strong>IGC</>. A mensagem dele segue abaixo. Tirei a censura de uma pequena amostra do linguajar pitoresco para você ter uma ideia de com quem está lidando:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.04",
+			"source": "<italic>Сволочь,</> <redacted>Сука, Мудак,</> <italic>going where they do not belong, killing our people in the продовольственный банк [H.A.S.] They are hypocrites, lying about “good for the people”. They are invading and do not want us to notice. They think we will take this lying down, like bitches asleep.</> <redacted>Do you know that they are doing evil tests? That they do research and walk around with antennas like bugs.</> They are the ones who are Блядь. [essentially whore<italic>]</> <redacted>BLAH BLAH BLAH BBLBLALAHAIHBHBLAJ BPAHLBH ABLH BLAH BLAH BLAH BBLBLALAHAIHBHBLAJ BPAHLBH ABLH n lines is DANGEROUS. You've, you've threatened all of the lives involved, and now, your own.</>",
+			"text": "<italic>Сволочь,</> <redacted>Сука, Мудак,</> <italic>indo aonde não devem, matando nossa gente no продовольственный банк [H.A.S.] São hipócritas, mentem sobre “o bem do povo”. Estão invadindo e não querem que a gente perceba. Acham que vamos aceitar isso deitados, feito cadelas dormindo.</> <redacted>Sabia que eles estão fazendo testes malignos? Que fazem pesquisas e andam por aí com antenas feito insetos?</> Eles é que são Блядь. [basicamente, puta<italic>]</> <redacted>BLAH BLAH BLAH BBLBLALAHAIHBHBLAJ BPAHLBH ABLH BLAH BLAH BLAH BBLBLALAHAIHBHBLAJ BPAHLBH ABLH n linhas é PERIGOSO. Você, você ameaçou todas as vidas envolvidas e, agora, a sua própria.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.05",
+			"source": "He goes on for a while, but eventually <strong>ILYA MAMONTOV</> says:",
+			"text": "Ele continua por um bom tempo, mas, por fim, <strong>ILYA MAMONTOV</> diz:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.06",
+			"source": "<strongitalic>QUARRY</> <italic>has a factory, it is beating heart of the Western Machine. Shoot anyone you like and stop their operations there. I know you</> <strongitalic>FANG</> <italic>are vicious bastards.</>",
+			"text": "<strongitalic>QUARRY</> <italic>tem uma fábrica, é o coração pulsante da Máquina Ocidental. Atire em quem quiser e acabe com as operações deles lá. Sei que vocês da</> <strongitalic>FANG</> <italic>são uns desgraçados cruéis.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.07",
+			"source": "So, shoot up the factory and draw some blood to satiate their bloodlust, I suppose.",
+			"text": "Então é meter bala na fábrica e derramar um pouco de sangue para saciar a sede deles, imagino."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Briefing.Text.08",
+			"source": "There is something else <strong>FANG</> needs you to do while you are in the factory. In the office, there will be a terminal with important data related to the final operation of the satellite. Download the data there to your GCPS and submit it back to <strong>FANG</>. When prompted, you will need to enter a password. Luckily, <strong>FANG</> intelligence has sourced them for you. You can find them in a text document in the terminal. That’s all for now. Let this be your only failure. And get out.",
+			"text": "Há outra coisa que a <strong>FANG</> precisa que você faça enquanto estiver na fábrica. No escritório, há um terminal com dados importantes ligados à operação final do satélite. Baixe os dados para o seu GCPS e envie-os à <strong>FANG</>. Quando solicitado, você vai precisar digitar uma senha. Por sorte, a inteligência da <strong>FANG</> já conseguiu as senhas para você. Elas estão em um documento de texto no próprio terminal. Por enquanto é só. Que essa seja sua única falha. E saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Debriefing.Text.00",
+			"source": "With all the commotion you caused, I doubt they’ll notice you probing around their intel. Once <strong>FANG</> has gone over the data you sent, I’ll let you know what we find. <strong>FANG</> is withholding more details at the moment, but it is an important element alongside the antenna pieces.",
+			"text": "Com toda a confusão que você causou, duvido que percebam que você andou fuçando as informações deles. Assim que a <strong>FANG</> analisar os dados que você enviou, conto o que descobrirmos. A <strong>FANG</> não está revelando mais detalhes no momento, mas é um elemento importante, junto com as peças da antena."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0013.X.Subtitle.00",
+			"source": "Well done. Monstera was a serious threat to <strong>FANG</> intelligence. <strong>FANG</> is assured that <strong>MONSTERA</> did not have your name and instead simply paired the figure he saw with the actions you did. His death will greatly hamper <strong>UICS</>, looking where they are not supposed to. You should be in the clear.",
+			"text": "Muito bem. Monstera era uma ameaça séria à inteligência da <strong>FANG</>. A <strong>FANG</> tem certeza de que <strong>MONSTERA</> não sabia seu nome e apenas associou a figura que viu às ações que você realizou. A morte dele vai atrapalhar muito a <strong>UICS</>, que anda olhando onde não deve. Você deve estar fora de perigo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0014.Briefing.Text.00",
+			"source": "<strong>UICS CHARLES BARRELL</> has a follow-up mission based on your work placing bugs for them. A quick note, <strong>FANG</> is having external difficulties getting the third piece of the satellite antenna to you. They are working to resolve the issues, but this time have a good team on it. Be patient and just stay on task. Alright, looks like <strong>UICS</> might have found something on <strong>DELTA</>:",
+			"text": "<strong>CHARLES BARRELL (UICS)</> tem uma nova missão, resultado das escutas que você plantou para eles. Um aviso rápido: a <strong>FANG</> está com dificuldades externas para fazer a terceira peça da antena do satélite chegar até você. Estão trabalhando para resolver, mas desta vez há uma boa equipe cuidando disso. Tenha paciência e mantenha o foco. Certo, parece que a <strong>UICS</> pode ter encontrado algo em <strong>DELTA</>:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0014.Briefing.Text.01",
+			"source": "<italic>[From]</> <strong>CHARLES BARRELL</> <italic>// [to]</> <strongitalic>FANG</> <italic>Operator // Operation Tree-House: There is odd activity leading out from the center of</> <strongitalic>DELTA</> <italic>towards an old building in an inactive area of the region. Our records and reconnaissance show that the building is an abandoned Market astir with a new purpose — which purpose, however, is unknown. It seems to be frequented by a concerning combination of</> <strongitalic>IGC</> <italic>and the general Vietnamese populace. Previous passes by intelligence have identified a foot trail leading away from the building as a main location of activity. We have provided you with 5 cameras, connected to our servers, to place at specific locations along the trail for 24-hour monitoring.</>",
+			"text": "<italic>[De]</> <strong>CHARLES BARRELL</> <italic>// [para] Operador da</> <strongitalic>FANG</> <italic>// Operação Casa na Árvore: há uma atividade incomum partindo do centro de</> <strongitalic>DELTA</> <italic>em direção a um prédio antigo, em uma área inativa da região. Nossos registros e nosso reconhecimento mostram que se trata de um Mercado abandonado que voltou a ter movimento, com um novo propósito. Qual seria ele, contudo, não sabemos. O local parece ser frequentado por uma combinação preocupante de</> <strongitalic>IGC</> <italic>e população vietnamita em geral. Passagens anteriores da inteligência identificaram uma trilha que sai do prédio como um dos principais pontos de atividade. Fornecemos a você 5 câmeras, conectadas aos nossos servidores, para instalar em pontos específicos da trilha e permitir o monitoramento 24 horas.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0014.Briefing.Text.02",
+			"source": "Huh…<strong>VLF SỪNG TRÂU</> also had you check up on the Market a while back too... Anyway, place the five cameras the <strong>UICS</> provided at the designated vantage points along the foot trail behind the previously-abandoned Market on <strong>DELTA</>. Good luck and get out.",
+			"text": "Hum… <strong>SỪNG TRÂU (VLF)</> também pediu que você desse uma olhada no Mercado um tempo atrás... Enfim, coloque as cinco câmeras fornecidas pela <strong>UICS</> nos pontos de observação designados ao longo da trilha atrás do Mercado, antes abandonado, em <strong>DELTA</>. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0014.Debriefing.Text.00",
+			"source": "Let’s see what the cameras pick up now that they’re planted. I’m not sure how long they’ll stay active since <strong>IGC</> is already on high alert, but you did what you could.",
+			"text": "Vamos ver o que as câmeras captam agora que estão instaladas. Não sei quanto tempo vão continuar ativas, já que a <strong>IGC</> está em alerta máximo, mas você fez o que podia."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0014.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.B.Subtitle.00",
+			"source": "Got the keys, yeah?",
+			"text": "Pegou as chaves, né?"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.Briefing.Text.00",
+			"source": "<strong>VLF</> finally has their ducks in a row and wants you to actually do something about the H.A.S. It seems their paranoia has been validated. <strong>FANG</> looked over the blueprints that you brought back in your earlier mission. As you should have noticed from your explorations and the schematics, several of the larger H.A.S. have large, windowless back rooms that are locked. The documents hint that they were created to house research operations, of what kind <strong>FANG</> declined to assume. But the various antennas sprouting from the roof hint that perhaps they are attempting something related to the purpose of your assignment with <strong>FANG</>. Anyway, <strong>SỪNG TRÂU</> sent the following:",
+			"text": "A <strong>VLF</> enfim se organizou e quer que você faça algo de concreto a respeito dos H.A.S. Parece que a paranoia deles tinha fundamento. A <strong>FANG</> examinou as plantas que você trouxe naquela missão anterior. Como você deve ter notado nas suas explorações e nos esquemas, vários dos H.A.S. maiores têm grandes salas nos fundos, sem janelas e trancadas. Os documentos dão a entender que elas foram criadas para abrigar operações de pesquisa. De que tipo, a <strong>FANG</> preferiu não supor. Mas as várias antenas brotando do telhado sugerem que talvez estejam tentando algo ligado ao propósito da sua designação com a <strong>FANG</>. Enfim, <strong>SỪNG TRÂU</> enviou o seguinte:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.Briefing.Text.01",
+			"source": "<italic>I am right. Leader</> <strongitalic>LÂM</> <italic>said again and again not worry. But bọn tây and the Quân Liên Lục Địa [</><strongitalic>UICS</><italic>] are after me. All the ăng ten [antennas] are trying to spy on người Việt. [the Vietnamese people] I need know what is inside. I looked at building plans, and there a way to enter the locked room. I need know what is inside. I looked at building plans, and there a way to enter the locked room. [this is all vietnamese here. Ok, it translates to:</> “A mechanical generator powers one of the H.A.S. One that is isolated from the military base on <strong>QUARRY</>. <strong>UICS</> thinks this makes it more resilient. If you shoot and destroy the generator, the door can be unlocked. Inside, I think you should find the keys to get past the doors in the other building.”<italic>] Do not speak of this to Leader</> <strongitalic>LÂM</><italic>, you stay quiet.</>",
+			"text": "<italic>Eu estou certo. Líder</> <strongitalic>LÂM</> <italic>disse de novo e de novo para não preocupar. Mas bọn tây e os Quân Liên Lục Địa [</><strongitalic>UICS</><italic>] estão atrás de mim. Todos os ăng ten [antenas] tentam espionar người Việt. [o povo vietnamita] Preciso saber o que tem dentro. Olhei plantas do prédio, e tem um jeito de entrar na sala trancada. Preciso saber o que tem dentro. Olhei plantas do prédio, e tem um jeito de entrar na sala trancada. [aqui está tudo em vietnamita. Certo, a tradução é:</> “Um gerador mecânico alimenta um dos H.A.S. Um que fica isolado da base militar em <strong>QUARRY</>. A <strong>UICS</> acha que isso o torna mais resistente. Se você atirar no gerador e destruí-lo, a porta poderá ser destrancada. Lá dentro, acho que você vai encontrar as chaves para passar pelas portas do outro prédio.”<italic>] Não fale disso para Líder</> <strongitalic>LÂM</><italic>, fique de boca fechada.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.Briefing.Text.02",
+			"source": "Destroy the generator near the electrically isolated H.A.S., infiltrate the back room, and make sure to get any keys you find there. Good luck and get out safely.",
+			"text": "Destrua o gerador perto do H.A.S. eletricamente isolado, infiltre-se na sala dos fundos e não deixe de pegar todas as chaves que encontrar lá. Boa sorte e saia em segurança."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.Debriefing.Text.00",
+			"source": "Got to give <strong>SỪNG TRÂU</> credit, he knew the <strong>UICS</> were up to something. There is more research being done there than I had thought. <strong>FANG</> wants to look over the material you found, and they will get back to you but see what you can decipher in the meantime.",
+			"text": "Tenho que dar o braço a torcer para <strong>SỪNG TRÂU</>, ele sabia que a <strong>UICS</> estava tramando alguma coisa. Há mais pesquisa sendo feita ali do que eu imaginava. A <strong>FANG</> quer examinar o material que você encontrou e vai dar um retorno, mas veja o que consegue decifrar enquanto isso."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0015.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.A.Subtitle.00",
+			"source": "All necessary footage has been downloaded. Now <strong>FANG</> can look it over and see what the <strong>UICS</> found. I’ve got to get back now. Don’t get killed on your way out.",
+			"text": "Todas as filmagens necessárias foram baixadas. Agora a <strong>FANG</> pode examinar tudo e ver o que a <strong>UICS</> descobriu. Preciso voltar agora. Não vá morrer na saída."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.Briefing.Text.00",
+			"source": "OBSERVER: Unfortunately, I am away and cannot record the briefing at this time, I'm dealing with other matters. I won’t be gone long and should be back by the time you are in the field, so you can still call with updates and observations. Below is your brief.",
+			"text": "OBSERVER: Infelizmente, estou fora e não posso gravar o briefing no momento, estou cuidando de outros assuntos. Não vou demorar e devo estar de volta quando você estiver em campo, então ainda pode ligar para passar atualizações e observações. Seu briefing está abaixo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.Briefing.Text.01",
+			"source": "From: <strong>UICS</>: <strongitalic>CHARLES BARRELL</> <italic>//</> <strongitalic>FANG</> <italic>Operator// Operation Tree-House Down: Your work and placement of the cameras was commendable despite their rapid subsequent destruction. The</> <strongitalic>UICS</> <italic>has learned a lot during their brief operation and will communicate when our plans have further need of your services.</>",
+			"text": "De: <strong>UICS</>: <strongitalic>CHARLES BARRELL</> <italic>// Operador da</> <strongitalic>FANG</> <italic>// Operação Queda da Casa na Árvore: seu trabalho e a instalação das câmeras foram louváveis, apesar da rápida destruição que elas sofreram em seguida. A</> <strongitalic>UICS</> <italic>descobriu muito durante o breve período de operação delas e entrará em contato quando nossos planos voltarem a exigir seus serviços.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.Briefing.Text.02",
+			"source": "OBSERVER: Judging by what they wrote, the footage from the cameras was very insightful. Unfortunately, they did not communicate to you or <strong>FANG</> what they saw. If what was captured is as valuable as they hint it to be, <strong>FANG</> needs to know. Hack into the terminal on <strong>QUARRY</> and download the footage. Good luck and get out.",
+			"text": "OBSERVER: A julgar pelo que escreveram, as filmagens das câmeras foram muito reveladoras. Infelizmente, eles não contaram a você nem à <strong>FANG</> o que viram. Se o que foi captado é tão valioso quanto dão a entender, a <strong>FANG</> precisa saber. Hackeie o terminal em <strong>QUARRY</> e baixe as filmagens. Boa sorte e saia de lá."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.Debriefing.Text.00",
+			"source": "If you did your job right they’ll never know you were there. Either way, nice job. <strong>FANG</> will go over the footage, and I’ll be in touch.",
+			"text": "Se você fez seu trabalho direito, eles nunca vão saber que esteve lá. De qualquer forma, bom trabalho. A <strong>FANG</> vai analisar as filmagens, e eu entro em contato."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0016.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.A.Subtitle.00",
+			"source": "Now we wait to see what the <strong>VLF</> leadership does with their internal issues. Leadership has to take responsibilities for subordinates that are out of line, it's part of their job.",
+			"text": "Agora é esperar para ver o que a liderança da <strong>VLF</> faz com seus problemas internos. Líderes têm que assumir a responsabilidade por subordinados que saem da linha, faz parte do trabalho."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.B.Subtitle.00",
+			"source": "<strong>VLF</> weather data downloaded to GCPS. Well done.",
+			"text": "Dados meteorológicos da <strong>VLF</> baixados para o GCPS. Muito bem."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.00",
+			"source": "OBSERVER: Unfortunately, I am away and cannot record the briefing at this time, I'm dealing with other matters. I won’t be gone long and should be back by the time you are in the field, so you can still call with updates and observations. Below is your brief.",
+			"text": "OBSERVER: Infelizmente, estou fora e não posso gravar o briefing no momento, estou cuidando de outros assuntos. Não vou demorar e devo estar de volta quando você estiver em campo, então ainda pode ligar para passar atualizações e observações. Seu briefing está abaixo."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.01",
+			"source": "From <strong>UICS</>: <strongitalic>CHARLES BARRELL</> <italic>//</> <strongitalic>FANG</> <italic>Operator // Operation Limelight: The footage from the cameras you placed surrounding the Market Building has revealed some involvement by</> <strongitalic>VLF</> <italic>soldiers. Covertly deliver the provided USB drive, with a copy of the footage, to the command room on</> <strongitalic>BUNKER</><italic>. Avoid being seen.</>",
+			"text": "De <strong>UICS</>: <strongitalic>CHARLES BARRELL</> <italic>// Operador da</> <strongitalic>FANG</> <italic>// Operação Holofote: as filmagens das câmeras que você instalou em torno do Prédio do Mercado revelaram algum envolvimento de soldados da</> <strongitalic>VLF</><italic>. Entregue secretamente o pen drive fornecido, com uma cópia das filmagens, na sala de comando em</> <strongitalic>BUNKER</><italic>. Evite que vejam você.</>"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.02",
+			"source": "OBSERVER: <strong>FANG</> looked at the footage themselves, and, indeed, it does show <strong>VLF</> soldiers. In the video, soldiers lead a line of locals out the back of the Market and along the trail where you placed the cameras. The people are then loaded onto a truck and driven off. <strong>FANG</> analysis determined it to be an <strong>IGC</> truck. It seems some treacherous soldiers have been at work. <strong>UICS</> cannot expose any internal <strong>VLF</> issues right now without it being seen with suspicion. Hence, <strong>FANG</>'s involvement. Hopefully, <strong>VLF</> leadership takes action against the dirty segments in their ranks. I bet the next mission the <strong>VLF</> assigns you will be quite revealing; maybe you'll be asked to root them out yourself.",
+			"text": "OBSERVER: A própria <strong>FANG</> viu as filmagens e, de fato, elas mostram soldados da <strong>VLF</>. No vídeo, soldados conduzem uma fila de moradores pelos fundos do Mercado e ao longo da trilha onde você instalou as câmeras. As pessoas são então colocadas em um caminhão e levadas embora. A análise da <strong>FANG</> concluiu que é um caminhão da <strong>IGC</>. Parece que há soldados traidores em ação. A <strong>UICS</> não pode expor nenhum problema interno da <strong>VLF</> agora sem levantar suspeitas. Daí o envolvimento da <strong>FANG</>. Com sorte, a liderança da <strong>VLF</> toma providências contra a parte podre de suas fileiras. Aposto que a próxima missão que a <strong>VLF</> lhe der será bem reveladora. Talvez peçam que você, em pessoa, arranque esse mal pela raiz."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.03",
+			"source": "Also, <strong>FANG</> needs you to get to a terminal while you are in <strong>BUNKER</> and download the <strong>VLF</>’s data for the final satellite operation. Its just a little bit of information, but <strong>FANG</> wants me to tell you about the purpose of the downloads:",
+			"text": "Além disso, a <strong>FANG</> precisa que você chegue a um terminal enquanto estiver em <strong>BUNKER</> e baixe os dados da <strong>VLF</> para a operação final do satélite. É só um pouquinho de informação, mas a <strong>FANG</> quer que eu explique o propósito dos downloads:"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.04",
+			"source": "Each faction has access to historical weather data in areas that the satellite will not be able to cover. Obtaining this information will help ensure we have full coverage of the region.",
+			"text": "Cada facção tem acesso ao histórico de dados meteorológicos em áreas que o satélite não vai conseguir cobrir. Obter essas informações vai ajudar a garantir cobertura total da região."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Briefing.Text.05",
+			"source": "For now, deliver the USB to the command room in <strong>BUNKER</>. Records show the room may not look like much, but <strong>UICS</> is sure the bosses will see it there. Oh, and don’t forget to download the weather data to your GCPS. Good luck and get out",
+			"text": "Por enquanto, entregue o pen drive na sala de comando em <strong>BUNKER</>. Os registros indicam que a sala pode não parecer grande coisa, mas a <strong>UICS</> tem certeza de que os chefes vão vê-lo lá. Ah, e não se esqueça de baixar os dados meteorológicos para o seu GCPS. Boa sorte e saia de lá"
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Debriefing.Text.00",
+			"source": "Now that you’ve delivered the footage, we’ll need to wait and see how the <strong>VLF</> responds. What the hell are the <strong>VLF</> doing working with <strong>IGC</> at all in the first place? And well done, only one more faction to get that weather data from.",
+			"text": "Agora que você entregou as filmagens, é esperar para ver como a <strong>VLF</> reage. Para começo de conversa, por que diabos a <strong>VLF</> está trabalhando com a <strong>IGC</>? E muito bem, só falta pegar os dados meteorológicos de mais uma facção."
+		},
+		{
+			"ns": "StoryMissionBriefing",
+			"key": "0017.Debriefing.Text.01",
+			"source": "As always, let me know if you have any of the following: Headaches, dizziness, balance issues, high temp, shortness of breath, or nausea.",
+			"text": "Como sempre, me avise se sentir algum destes sintomas: dor de cabeça, tontura, problemas de equilíbrio, febre, falta de ar ou náusea."
+		}
+	]
+}

@@ -1,0 +1,1204 @@
+{
+	"texts": [
+		{
+			"ns": "",
+			"key": "D663D6234D3A7894E7A7A281E6D1D775",
+			"source": "Metal",
+			"text": "Metal"
+		},
+		{
+			"ns": "",
+			"key": "D66D731C4837949B6F1FD7A21809DB5E",
+			"source": "Destroy the generator near the H.A.S.",
+			"text": "Destrua o gerador perto do H.A.S."
+		},
+		{
+			"ns": "",
+			"key": "D6843DAE4573EF4779B65EB79A0A7616",
+			"source": "Extraction Failed",
+			"text": "Falha na extração"
+		},
+		{
+			"ns": "",
+			"key": "D68C69DE4B8225DF70CA86B6F629A4F2",
+			"source": "Left",
+			"text": "Esquerda"
+		},
+		{
+			"ns": "",
+			"key": "D68D1441431D286D512B13B786415089",
+			"source": "Document Title: \"INTERCEPT 0711 - Resort Net\"\r\nDate: 2024-12-02\r\nClassification: Top Secret - Signals\r\n\r\nDecryption with Defense key A complete. Preview of recovered traffic:\r\n-----------------------------------------------------\r\n\"[02:14] RESORT-1: Shipment lands at the airstrip Thursday. IGC take their cut, we take the rest.\r\n[02:15] HUT-3: Then we store it in the locked warehouses on the quay. The old VCUP keys still work.\r\n[02:17] RESORT-1: Good. Port watch changes at 05:00. Don't cross the processing plant, there's no cover. Go through the village.\r\n[02:18] HUT-3: And the comms building?\r\n[02:18] RESORT-1: Last. Once it goes dark, the ports are deaf.\"\r\n-----------------------------------------------------\r\nAnalysis: a VLF cell from the resort is using the nature huts as a forward post and moving goods through the IGC airstrip into the locked VCUP/IGC warehouses next to our own. The end goal is the Comms Building.\r\n\r\nFull intercept secured for Port Command.",
+			"text": "Título do documento: \"INTERCEPTAÇÃO 0711 - Rede do Resort\"\r\nData: 2024-12-02\r\nClassificação: Ultrassecreto - Comunicações\r\n\r\nDescriptografia com a chave de defesa A concluída. Prévia do tráfego recuperado:\r\n-----------------------------------------------------\r\n\"[02:14] RESORT-1: A carga chega à pista de pouso na quinta. A IGC fica com a parte dela, nós com o resto.\r\n[02:15] HUT-3: Aí guardamos nos armazéns trancados do cais. As chaves antigas do VCUP ainda funcionam.\r\n[02:17] RESORT-1: Ótimo. A guarda do porto troca às 05:00. Não atravesse a usina de processamento, não tem cobertura. Vá pela vila.\r\n[02:18] HUT-3: E o prédio de comunicações?\r\n[02:18] RESORT-1: Por último. Quando ele apagar, os portos ficam surdos.\"\r\n-----------------------------------------------------\r\nAnálise: uma célula da VLF no resort está usando as cabanas na natureza como posto avançado e transportando mercadorias pela pista de pouso da IGC até os armazéns trancados do VCUP/IGC ao lado dos nossos. O objetivo final é o Prédio de comunicações.\r\n\r\nInterceptação completa protegida para o Comando do Porto."
+		},
+		{
+			"ns": "",
+			"key": "D68FF5554DF1ABF02EB1A2B9B294B4E2",
+			"source": "Install Jammers",
+			"text": "Instale os bloqueadores de sinal"
+		},
+		{
+			"ns": "",
+			"key": "D69EC1D74D0741CE6EF000ABAFDCAFB7",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "D6B84F0C45C127E1E1ACAEA939495981",
+			"source": "Hello? Yup, done. Head on out.",
+			"text": "Alô? Isso, feito. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "D6B9F21F455DF98B05989385D57851AC",
+			"source": "Gun parts",
+			"text": "Peças de arma"
+		},
+		{
+			"ns": "",
+			"key": "D6C451964EA1566815B2FA8B3004A524",
+			"source": "The DMR is a tool of strategy — not aggression. Take down several threats from mid to long range. Prioritize visibility and firing posture. Let them react to nothing.",
+			"text": "O fuzil de precisão é uma ferramenta de estratégia, não de agressão. Derrube várias ameaças a média e longa distância. Priorize a visibilidade e a postura de tiro. Que eles não tenham a que reagir."
+		},
+		{
+			"ns": "",
+			"key": "D6CE309E4D9CF12DF53D40812BF631AC",
+			"source": "KPYK RPK Stock",
+			"text": "Coronha KPYK RPK"
+		},
+		{
+			"ns": "",
+			"key": "D6D4BFBF4151AA0726E90F8ACCC16C61",
+			"source": "A lightweight and capacious backpack from ANA Tactical. Specially designed for use in dynamic conditions and on rough terrain.",
+			"text": "Mochila leve e espaçosa da ANA Tactical. Desenvolvida especialmente para uso em condições dinâmicas e terreno acidentado."
+		},
+		{
+			"ns": "",
+			"key": "D6E39D524BBCE247C83741B19D34E97A",
+			"source": "16 Inch handguard for the MCX Virtus.",
+			"text": "Guarda-mão de 16 polegadas para o MCX Virtus."
+		},
+		{
+			"ns": "",
+			"key": "D6E8680944F5EC48B7614FBB2D243888",
+			"source": "ON",
+			"text": "ATIVADO"
+		},
+		{
+			"ns": "",
+			"key": "D6F1C61645CCA58ACBD2368E37636EC4",
+			"source": "SHACK C",
+			"text": "BARRACO C"
+		},
+		{
+			"ns": "",
+			"key": "D6F3BCC54012D2FEB3BBE1B11C47D589",
+			"source": "Hello? The factions have confirmed through FANG, you are all good. Once you extract, you'll receive your reward.",
+			"text": "Alô? As facções confirmaram pela FANG, está tudo certo com você. Quando extrair, vai receber sua recompensa."
+		},
+		{
+			"ns": "",
+			"key": "D6F5D11A4F77C5DF768AB89065520C56",
+			"source": "Place the intel in the marked container on the map.",
+			"text": "Coloque as informações no recipiente marcado no mapa."
+		},
+		{
+			"ns": "",
+			"key": "D7068291402D00973407F0B5F2668ACC",
+			"source": "16.25\" Barrel for the Ruger LC Carbine, chambered in 5.7x28mm.",
+			"text": "Cano de 16.25 polegadas para a Ruger LC Carbine, em calibre 5.7x28mm."
+		},
+		{
+			"ns": "",
+			"key": "D707ACC045D622B90C459792AD6BED32",
+			"source": "HANGER B",
+			"text": "HANGAR B"
+		},
+		{
+			"ns": "",
+			"key": "D710DFCC466A90739FF157864847BCDE",
+			"source": "Tool Storage shed\r\n",
+			"text": "Galpão de ferramentas\r\n"
+		},
+		{
+			"ns": "",
+			"key": "D71136754D22FEBFD260AAA47801FF0A",
+			"source": "m/s",
+			"text": "m/s"
+		},
+		{
+			"ns": "",
+			"key": "D71E83B248A0DF8DEF2001ACF7054FD3",
+			"source": "Open window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "D73F619144282C4A4BEA0E928B6F04BD",
+			"source": "Place Cameras",
+			"text": "Coloque as câmeras"
+		},
+		{
+			"ns": "",
+			"key": "D74376B246F6726D2CB430BAED618F4A",
+			"source": "Elimiation",
+			"text": "Eliminação"
+		},
+		{
+			"ns": "",
+			"key": "D751197743F576181DB4CA8493A788B0",
+			"source": "SCAR Rear Sight",
+			"text": "Alça de mira SCAR"
+		},
+		{
+			"ns": "",
+			"key": "D76269FC4F07CC7E6A6B1E89C76AE5A6",
+			"source": "Voice Chat Output",
+			"text": "Saída do chat de voz"
+		},
+		{
+			"ns": "",
+			"key": "D76286B44CF1DEF28D1BFB83BFF96582",
+			"source": "AK-12 Buffer Tube",
+			"text": "Tubo buffer AK-12"
+		},
+		{
+			"ns": "",
+			"key": "D763B6994BD36159E12C11842966B266",
+			"source": "Tall iron sights for M9 pistol.",
+			"text": "Miras mecânicas altas para a pistola M9."
+		},
+		{
+			"ns": "",
+			"key": "D764FFD04209B44C6943C0B0C74CBE66",
+			"source": "Current Team",
+			"text": "Equipe atual"
+		},
+		{
+			"ns": "",
+			"key": "D7749B38424F70538E323F927D4B4829",
+			"source": "...hello? Well done! You're good here. Head on out.",
+			"text": "...alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "D77BCCEB47F881F062C7F4A14310CF3C",
+			"source": "While <strong>FANG</> might see you as expendable, I really do see your potential. Going a little beyond what I am meant to share this early, I’ll tell you this: At great cost, <strong>FANG</> has established a satellite monitoring the region. In order to keep this project secret, however, the satellite needs to be dark whenever it is not over Vietnamese airspace and offline to any connection outside the heart of Vietnam. What does this mean for you? It means your first goal is to establish a connection to the satellite via a special antenna at your safehouse. In order to build the antenna, <strong>FANG</> will smuggle the parts in through ordinary faction shipments. Getting this satellite connection online means you will be able to find what <strong>FANG</> is looking for and save untold lives.",
+			"text": "A <strong>FANG</> pode até achar que você é descartável, mas eu realmente vejo o seu potencial. Indo um pouco além do que eu deveria contar tão cedo, digo o seguinte: a um custo enorme, a <strong>FANG</> colocou em operação um satélite que monitora a região. Para manter esse projeto em segredo, porém, o satélite precisa ficar apagado sempre que não estiver sobre o espaço aéreo vietnamita e desconectado de qualquer ponto fora do coração do Vietnã. O que isso significa para você? Significa que seu primeiro objetivo é estabelecer uma conexão com o satélite por meio de uma antena especial no seu esconderijo. Para que a antena seja construída, a <strong>FANG</> vai contrabandear as peças em remessas comuns das facções. Com essa conexão ativa, você poderá encontrar o que a <strong>FANG</> procura e salvar incontáveis vidas."
+		},
+		{
+			"ns": "",
+			"key": "D77D3C6F4B9A35E5B3D7EFB08B017FAC",
+			"source": "Restroom\r\n(No Entry)",
+			"text": "Banheiro\r\n(Sem acesso)"
+		},
+		{
+			"ns": "",
+			"key": "D7836FED4D62CBD943108BBB04C48E7D",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "D790EF0E449DE133F99164802C188124",
+			"source": "Try to keep as much thick jungle as possible \r\nwhile placing the roads to make this area feel \r\ndifferent from the rest",
+			"text": "Tentar manter o máximo possível de selva densa \r\nao posicionar as estradas, para esta área \r\nparecer diferente do resto"
+		},
+		{
+			"ns": "",
+			"key": "D792EA5240418DE37E5B62AE3632A431",
+			"source": "AK 5.45x39mm Drum 95rnd",
+			"text": "AK 5.45x39mm tambor 95 tiros"
+		},
+		{
+			"ns": "",
+			"key": "D79C1DB143C746CD78CC28936680307E",
+			"source": "Hand In Items",
+			"text": "Entregue os itens"
+		},
+		{
+			"ns": "",
+			"key": "D7AE91F248ADD56B7B12FE8B992A3935",
+			"source": "Yup! You've accepted an operation, check GCPS for next steps",
+			"text": "Isso! Você aceitou uma operação, veja os próximos passos no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "D7BBC73E417B9152A82A5BAD29BA0C1F",
+			"source": "JUNGLE PERIMETER\r\n",
+			"text": "PERÍMETRO DA SELVA\r\n"
+		},
+		{
+			"ns": "",
+			"key": "D7D3435142268558271B31964997F7FF",
+			"source": "7.62x51mm designated marksman rifle. Manufactured by IWI.",
+			"text": "Fuzil de precisão 7.62x51mm. Fabricado pela IWI."
+		},
+		{
+			"ns": "",
+			"key": "D7F9F27F466A879A4CDDF398DB028D59",
+			"source": "M14 Sight",
+			"text": "Mira M14"
+		},
+		{
+			"ns": "",
+			"key": "D7FDD738401B8C266CB640AAD8352F1B",
+			"source": "Spraycan",
+			"text": "Lata de spray"
+		},
+		{
+			"ns": "",
+			"key": "D805B3D646FA5937A2CE7D886734233E",
+			"source": "Remove from favorites",
+			"text": "Remover dos favoritos"
+		},
+		{
+			"ns": "",
+			"key": "D812619842624411B0D2ACBAA87BAB81",
+			"source": "OFF",
+			"text": "DESATIVADO"
+		},
+		{
+			"ns": "",
+			"key": "D82C0A594203A25A97DCFC85578AEB2D",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "D82F0C5640DD43498C317A8C7BA4352B",
+			"source": "<----",
+			"text": "<----"
+		},
+		{
+			"ns": "",
+			"key": "D834862749C7462DD008C788EE788903",
+			"source": "Cornflakes",
+			"text": "Flocos de milho"
+		},
+		{
+			"ns": "",
+			"key": "D8479A57442B53DEB4E05387CB9783F5",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "D848B0F042ACCAF07513D6A8A91E04B3",
+			"source": "VSS Cover",
+			"text": "Tampa VSS"
+		},
+		{
+			"ns": "",
+			"key": "D84A6C8D4A8C128266C210A8BF3C4EFF",
+			"source": "A multiplier that works on top of the base AI count on the map and the default AI coop multiplier. ",
+			"text": "Um multiplicador aplicado sobre a quantidade base de IAs no mapa e o multiplicador padrão de IA do modo cooperativo. "
+		},
+		{
+			"ns": "",
+			"key": "D85660F14538E1F8FD137388E1566FE3",
+			"source": "SHACK B",
+			"text": "BARRACO B"
+		},
+		{
+			"ns": "",
+			"key": "D856C45141B397AC629597BE7CAE99D9",
+			"source": "16 Inch barrel for the P90.",
+			"text": "Cano de 16 polegadas para a P90."
+		},
+		{
+			"ns": "",
+			"key": "D85DC7754751388C50FF4D8A6B2ABC3A",
+			"source": "<----",
+			"text": "<----"
+		},
+		{
+			"ns": "",
+			"key": "D85E98CF4618672B804DBDAB87B73156",
+			"source": "20rnd",
+			"text": "20 tiros"
+		},
+		{
+			"ns": "",
+			"key": "D886FA69426F0B42F6679BBEEF1DDB58",
+			"source": "Disembark Station",
+			"text": "Estação de desembarque"
+		},
+		{
+			"ns": "",
+			"key": "D88AFF95434277C0C7BA449CF8FFEB86",
+			"source": "7.62x39mm 7N23",
+			"text": "7.62x39mm 7N23"
+		},
+		{
+			"ns": "",
+			"key": "D89BCCC24CCCB1E1E8724BA703E7EAB3",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "D8A0FD454D6488D95D4688A72D4852D9",
+			"source": "Preset Code Copied To Clipboard.",
+			"text": "Código da predefinição copiado."
+		},
+		{
+			"ns": "",
+			"key": "D8A27A4B40BE62D64F1087A9D3F3E71E",
+			"source": "Troy",
+			"text": "Troy"
+		},
+		{
+			"ns": "",
+			"key": "D8AFB88E4A6C83300F910AA6E6C9B9DB",
+			"source": "Resolution",
+			"text": "Resolução"
+		},
+		{
+			"ns": "",
+			"key": "D8B64F84470CB9B9928D1AA8FBA08CD5",
+			"source": "KPYK AK Handguard",
+			"text": "Guarda-mão KPYK AK"
+		},
+		{
+			"ns": "",
+			"key": "D8B8582F40241FF249E8819A670527DB",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "D8BB26D147542500F076D4A6F8F40EEE",
+			"source": "Greetings from here! The warehouse in question is a significant depot for UICS's arms and gear—a prime target for disruption. We task you with setting an explosive with a remote detonator for this operation. Rest easy; you'll be far from the blast zone by the time it detonates.",
+			"text": "Saudações daqui! O armazém em questão é um grande depósito de armas e equipamentos da UICS, um alvo perfeito para sabotagem. Sua tarefa nesta operação é instalar um explosivo com detonador remoto. Pode ficar tranquilo: você vai estar bem longe da zona de explosão quando ele detonar."
+		},
+		{
+			"ns": "",
+			"key": "D8F0072A4D87AD9CD9CE229BB893A77E",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "D8F6B92548686467997458B373A1E65B",
+			"source": "12ga muzzle",
+			"text": "Dispositivo de boca 12ga"
+		},
+		{
+			"ns": "",
+			"key": "D90055EB47EA96DB36FD9FA66B9F8115",
+			"source": "TGP-A 5.45x39mm Suppressor",
+			"text": "Supressor TGP-A 5.45x39mm"
+		},
+		{
+			"ns": "",
+			"key": "D906A761405344F7955246B511F2D56D",
+			"source": "RequestLogin",
+			"text": "RequestLogin"
+		},
+		{
+			"ns": "",
+			"key": "D9111787438E2BBC5C9B4F8A2C301FDE",
+			"source": "IHPS",
+			"text": "IHPS"
+		},
+		{
+			"ns": "",
+			"key": "D912A1ED4F213284DB4B479A4C594BC4",
+			"source": "20rnd 7.62x39mm",
+			"text": "20 tiros 7.62x39mm"
+		},
+		{
+			"ns": "",
+			"key": "D9178DFD42527C7821FF6DAF8AF713EB",
+			"source": "Heal Over Time",
+			"text": "Cura ao longo do tempo"
+		},
+		{
+			"ns": "",
+			"key": "D9182FD349F5712692E99391CCBF94DB",
+			"source": "Yup! You've accepted an operation, check GCPS for next steps",
+			"text": "Isso! Você aceitou uma operação, veja os próximos passos no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "D922F03F4DD5B9FD40E995818C2FB9B2",
+			"source": "Milk",
+			"text": "Leite"
+		},
+		{
+			"ns": "",
+			"key": "D9258818471821D4261033AA824B4A49",
+			"source": "M-9 Bayonet Knife",
+			"text": "Faca baioneta M-9"
+		},
+		{
+			"ns": "",
+			"key": "D929991E4B58596004580297F7CFAA1A",
+			"source": "BASEMENT \r\nSTORAGE\r\n(No Entry)",
+			"text": "DEPÓSITO \r\nDO PORÃO\r\n(Sem acesso)"
+		},
+		{
+			"ns": "",
+			"key": "D92B04FB499E8543759BCC93917121D7",
+			"source": "Clear Area",
+			"text": "Limpe a área"
+		},
+		{
+			"ns": "",
+			"key": "D92B87BB4DEEFBDC37E32D9CC628BC8C",
+			"source": "UICS Satellite",
+			"text": "Satélite da UICS"
+		},
+		{
+			"ns": "",
+			"key": "D958C4BE44D8322F8687ED814C9EC39E",
+			"source": "Surprised to find homes here? It's unclear if they are UICS expansion points or locals.",
+			"text": "Não esperava encontrar casas aqui? Não está claro se são pontos de expansão da UICS ou de moradores."
+		},
+		{
+			"ns": "",
+			"key": "D9745B75477B1949AA5FA8BDAE6DD7CD",
+			"source": "TIER III",
+			"text": "NÍVEL III"
+		},
+		{
+			"ns": "",
+			"key": "D9818BBC409144642FF353A3B9D5C431",
+			"source": "<--------->",
+			"text": "<--------->"
+		},
+		{
+			"ns": "",
+			"key": "D990B289419C9F651C13B8BC8A1095B0",
+			"source": "Grip",
+			"text": "Empunhadura"
+		},
+		{
+			"ns": "",
+			"key": "D9AA36B74FE18224584AEEA8062564D1",
+			"source": "pop",
+			"text": "pop"
+		},
+		{
+			"ns": "",
+			"key": "D9CD555C4B1E2CF3FFA95BA9817D58D1",
+			"source": "M14 Troy SASS Chassis",
+			"text": "Chassi M14 Troy SASS"
+		},
+		{
+			"ns": "",
+			"key": "D9DC46064CF4548809FDA581C21FE28C",
+			"source": "Sneak",
+			"text": "Andar furtivo"
+		},
+		{
+			"ns": "",
+			"key": "D9E5C2774EC9E3069F6DD4974328B1B2",
+			"source": "Yup! The operation has been added to your GCPS",
+			"text": "Isso! A operação foi adicionada ao seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "D9E9E6E44DB34E67C32B458D2B9826B8",
+			"source": "T - Toggle Camera Mode",
+			"text": "T - Alternar modo de câmera"
+		},
+		{
+			"ns": "",
+			"key": "D9EA2A6242FFC0C8F10F1E89956BD4CD",
+			"source": "tab",
+			"text": "tab"
+		},
+		{
+			"ns": "",
+			"key": "D9ECEB784C20C6768EE91D98CE5530AC",
+			"source": "DLSS",
+			"text": "DLSS"
+		},
+		{
+			"ns": "",
+			"key": "D9EEDECD40D4EFB1056BF79D8333AE32",
+			"source": "M2",
+			"text": "M2"
+		},
+		{
+			"ns": "",
+			"key": "D9F4CF8A456FC2AA542A0F8947BAAD2F",
+			"source": "Open window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "DA09BF2F4DE8E0FADB2C67B8FAAECF95",
+			"source": "Toggle Crouch",
+			"text": "Alternar agachamento"
+		},
+		{
+			"ns": "",
+			"key": "DA0D234A46BBE8D91E021E9DBCC6B57A",
+			"source": "Find & Retrieve the first Antenna Piece.",
+			"text": "Encontre e recupere a primeira peça da antena."
+		},
+		{
+			"ns": "",
+			"key": "DA14F20A438406E0EC7550BB836D1C56",
+			"source": "Used for repairing gear at the repair station.",
+			"text": "Usado para reparar equipamento na estação de reparo."
+		},
+		{
+			"ns": "",
+			"key": "DA171BD24EF6CC05E58C38978B606AF5",
+			"source": "Fortis SHIFT",
+			"text": "Fortis SHIFT"
+		},
+		{
+			"ns": "",
+			"key": "DA1C34C04AA0752AFB056AB539C086FA",
+			"source": "MCX Rattler 5x5 Inch Barrel",
+			"text": "Cano MCX Rattler 5x5 pol."
+		},
+		{
+			"ns": "",
+			"key": "DA2B40DC42EC455052521491E4543BEF",
+			"source": "Manually set the ranges used to optimize AI that are far from any human player.",
+			"text": "Define manualmente as distâncias usadas para otimizar IAs longe de qualquer jogador humano."
+		},
+		{
+			"ns": "",
+			"key": "DA326E484029D23F496396A3E0C9007C",
+			"source": "5.56x45mm FMJ",
+			"text": "5.56x45mm FMJ"
+		},
+		{
+			"ns": "",
+			"key": "DA3FD35F4B8A0BE0CC87CD8B19081982",
+			"source": "OFFICES",
+			"text": "ESCRITÓRIOS"
+		},
+		{
+			"ns": "",
+			"key": "DA59F61242E0D133887EBDB7E3FEDA95",
+			"source": "<--------->",
+			"text": "<--------->"
+		},
+		{
+			"ns": "",
+			"key": "DA5D4A5D428CE80C497FC38C273A179B",
+			"source": "12ga Buckshot",
+			"text": "Chumbo grosso 12ga"
+		},
+		{
+			"ns": "",
+			"key": "DA63FA444658B2C7C60DB9994D292B64",
+			"source": "Agent, despite our control over the bunker, internal vigilance is imperative. We suspect covert dissent within our ranks. Your mission is to discreetly install three surveillance bugs in the command room to monitor communications and movements. Ensure the placement is undetectable to maintain trust and verify compliance among our personnel.",
+			"text": "Agente, apesar do nosso controle sobre o bunker, a vigilância interna é indispensável. Suspeitamos de dissidência velada em nossas fileiras. Sua missão é instalar discretamente três escutas na sala de comando para monitorar comunicações e movimentações. Garanta que a instalação seja indetectável, para manter a confiança e verificar a lealdade do nosso pessoal."
+		},
+		{
+			"ns": "",
+			"key": "DA652AE847FD11B9F129C8A83E693CE6",
+			"source": "Press <Red>F</> to <Red>interact</> with the repair station.",
+			"text": "Pressione <Red>F</> para <Red>interagir</> com a estação de reparo."
+		},
+		{
+			"ns": "",
+			"key": "DA7B09DF45E65E68F29AD3B40DB5F365",
+			"source": "IGC says they have handled the airdrop themselves, whatever that means. Put it out of your head and focus on your other tasks.",
+			"text": "A IGC diz que cuidou do airdrop por conta própria, seja lá o que isso signifique. Tire isso da cabeça e se concentre nas suas outras tarefas."
+		},
+		{
+			"ns": "",
+			"key": "DA7E077346E01029D8AA7497E2823A1F",
+			"source": "M14 16 Inch",
+			"text": "M14 16 pol."
+		},
+		{
+			"ns": "",
+			"key": "DA7F34944A152F31001666A4FF70BF02",
+			"source": "Hello? Yup, done. Head on out.",
+			"text": "Alô? Isso, feito. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "DA906876406843E856EB3FAD666C41EB",
+			"source": "Start",
+			"text": "Iniciar"
+		},
+		{
+			"ns": "",
+			"key": "DA9A112C49E7D7A194CB00930ECC1CC6",
+			"source": "60",
+			"text": "60"
+		},
+		{
+			"ns": "",
+			"key": "DA9B67E64E90BC2904391DBB7DD1E9A5",
+			"source": "Hello? The factions have confirmed through FANG, you are all good. Once you extract, you'll receive your reward.",
+			"text": "Alô? As facções confirmaram pela FANG, está tudo certo com você. Quando extrair, vai receber sua recompensa."
+		},
+		{
+			"ns": "",
+			"key": "DAA0963A41DBCC412BCC1E85F19C98D6",
+			"source": "The Daniel Defense Pistol Grip is a pistol grip for all AR-15 compatible weapon systems.",
+			"text": "Empunhadura Daniel Defense para todos os sistemas de armas compatíveis com AR-15."
+		},
+		{
+			"ns": "",
+			"key": "DAABC0E04B54C677DED262A57185DC2F",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "DAB4B66A471BD0A851434BAAD20F8498",
+			"source": "Yup! All relevent operational information on your GCPS",
+			"text": "Isso! Todas as informações operacionais relevantes estão no seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "DAB714C6495E00FDC443B9B4D0779E9B",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "DAB899114DD0E7FE40923BBCBA55D41A",
+			"source": "Jammer to interfere with enemy communication.",
+			"text": "Bloqueador de sinal para interferir nas comunicações inimigas."
+		},
+		{
+			"ns": "",
+			"key": "DAC039414945CEF464A252A26AA3FF8B",
+			"source": "s",
+			"text": "s"
+		},
+		{
+			"ns": "",
+			"key": "DAC0F0C7447723061EF11EA056AD325F",
+			"source": "10 Inch barrel for the SCAR-L.",
+			"text": "Cano de 10 polegadas para o SCAR-L."
+		},
+		{
+			"ns": "",
+			"key": "DAC31B534F8C5D9A2A2BAE9BA3D0A39D",
+			"source": " 30 round AUG mag, for 5.56x45mm ammunition.",
+			"text": " Carregador de 30 tiros do AUG, para munição 5.56x45mm."
+		},
+		{
+			"ns": "",
+			"key": "DAC4C0DD43920A3E0B231FA4B64C8E4A",
+			"source": "RequestLogin",
+			"text": "RequestLogin"
+		},
+		{
+			"ns": "",
+			"key": "DAC8138E45AFA2D63D012B8E489FD792",
+			"source": "Jmac Customs RRD-4C 5.45x39mm",
+			"text": "Jmac Customs RRD-4C 5.45x39mm"
+		},
+		{
+			"ns": "",
+			"key": "DADB2E6147EEB314DC0446A80539EEBE",
+			"source": "Mosquito Net",
+			"text": "Mosquiteiro"
+		},
+		{
+			"ns": "",
+			"key": "DAED20674179BFECEDAE73A23D065062",
+			"source": "Misc unprocessed \r\n\r\nlumber (logs)",
+			"text": "Madeira bruta \r\n\r\ndiversa (toras)"
+		},
+		{
+			"ns": "",
+			"key": "DAF07521446858414FC36C8D9EC18C00",
+			"source": "Hello? Yup, done. Head on out.",
+			"text": "Alô? Isso, feito. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "DAF244E34BC28FB4482D54AA167AB14C",
+			"source": "Mission Progress",
+			"text": "Progresso da missão"
+		},
+		{
+			"ns": "",
+			"key": "DAF8469F4F4DE47E178B32A462D8B8EE",
+			"source": ".338 Lapua Magnum, bullpup bolt action sniper rifle. Manufactured by Desert Tech.",
+			"text": "Fuzil de sniper bullpup de ação por ferrolho em calibre .338 Lapua Magnum. Fabricado pela Desert Tech."
+		},
+		{
+			"ns": "",
+			"key": "DAF8CFB84DFAD670C479989E46AF3B48",
+			"source": "Gunsmith",
+			"text": "Armeiro"
+		},
+		{
+			"ns": "",
+			"key": "DAFDB2D34FF4AE1C856886BB5FAD4685",
+			"source": "Quadrail handguard for AR-10 style rifles.",
+			"text": "Guarda-mão de trilho quádruplo para fuzis estilo AR-10."
+		},
+		{
+			"ns": "",
+			"key": "DB025F0D463B4121281BF29D39226085",
+			"source": "Push To Talk",
+			"text": "Apertar para falar"
+		},
+		{
+			"ns": "",
+			"key": "DB037BE147A3545FDBF1089559021060",
+			"source": "Retrieve evidence from {x}.",
+			"text": "Recupere as provas em {x}."
+		},
+		{
+			"ns": "",
+			"key": "DB08685F4BCD80AD4BD24DA01B81A34D",
+			"source": "MPX Lancer M-LOK 16 Inch Handguard",
+			"text": "Guarda-mão MPX Lancer M-LOK 16 pol."
+		},
+		{
+			"ns": "",
+			"key": "DB0A87C24E1729B6C993E2B5CAD9F445",
+			"source": "Potential Tower spot",
+			"text": "Possível local para torre"
+		},
+		{
+			"ns": "",
+			"key": "DB13AD934743CBEDB3FF37B26DA6C4C5",
+			"source": "Splint Limb",
+			"text": "Imobilizar membro"
+		},
+		{
+			"ns": "",
+			"key": "DB2793F14C339E46C0E9D383B552091E",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "DB3780E441285AA2AC704AB5468F7DD5",
+			"source": "16 Inch",
+			"text": "16 pol."
+		},
+		{
+			"ns": "",
+			"key": "DB3886C94FBB59FC4B109A864780D614",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "DB47B57C44A3D6B05981C4A628B35810",
+			"source": "Weapons",
+			"text": "Armas"
+		},
+		{
+			"ns": "",
+			"key": "DB4DA1FE46A2DBBED3C406A46F672DB0",
+			"source": "5.45x39mm 7N22",
+			"text": "5.45x39mm 7N22"
+		},
+		{
+			"ns": "",
+			"key": "DB5541DD4D33AAA37059B7B8D9EC5667",
+			"source": "A 20rnd mag for the FN FAL.",
+			"text": "Carregador de 20 tiros para o FN FAL."
+		},
+		{
+			"ns": "",
+			"key": "DB562AAF47047B58E1E0AAAF0F5BD8C1",
+			"source": "<----",
+			"text": "<----"
+		},
+		{
+			"ns": "",
+			"key": "DB805CD84DDD23FF54BEDC9EAA256D1E",
+			"source": "Area empty? Good good.",
+			"text": "Área vazia? Ótimo, ótimo."
+		},
+		{
+			"ns": "",
+			"key": "DB8109DA493E6AD3B7934A95A6DEE628",
+			"source": "Five Seven Rear Sight",
+			"text": "Alça de mira Five Seven"
+		},
+		{
+			"ns": "",
+			"key": "DB8C26C640E30F95C07AFD8FFA35DE6D",
+			"source": "Missions Completed",
+			"text": "Missões concluídas"
+		},
+		{
+			"ns": "",
+			"key": "DB9BF64243FD1539A26B219ADB01A42F",
+			"source": "Use hanging box \r\nas cover",
+			"text": "Usar a caixa suspensa \r\ncomo cobertura"
+		},
+		{
+			"ns": "",
+			"key": "DBA4D6F747EB1B31ABE4AA9299F158D3",
+			"source": "Structure",
+			"text": "Estrutura"
+		},
+		{
+			"ns": "",
+			"key": "DBB157A44BBAF4F6BB2D9AAAA967D12B",
+			"source": "Storage Partition",
+			"text": "Divisória do depósito"
+		},
+		{
+			"ns": "",
+			"key": "DBC012A6431369956CB45A94EE13829C",
+			"source": "You did what?!! Holy lord, what a massacre. I don’t know how you managed but you better count your damn lucky stars and leave RIGHT NOW.",
+			"text": "Você fez o quê?!! Meu Deus do céu, que massacre. Não sei como você conseguiu, mas agradeça à porra da sua sorte e saia daí AGORA MESMO."
+		},
+		{
+			"ns": "",
+			"key": "DBC11194484EB5CB7B895D951D8ADC5E",
+			"source": "The IGC's thanks was less than sweet, but you did a good job, and those vehicles were stopped. Now reorient yourself to the task at hand.",
+			"text": "O agradecimento da IGC não foi dos mais gentis, mas você fez um bom trabalho, e aqueles veículos foram detidos. Agora volte a se concentrar na sua tarefa."
+		},
+		{
+			"ns": "",
+			"key": "DBC701864E994D528F3E71B526120E21",
+			"source": "Untrack",
+			"text": "Parar de rastrear"
+		},
+		{
+			"ns": "",
+			"key": "DBCBECE44AF1B8ED7E3AFFBD84787E9B",
+			"source": "Message",
+			"text": "Mensagem"
+		},
+		{
+			"ns": "",
+			"key": "DBD3DBCC49A01CEB13BD8DB1BB7C97C9",
+			"source": "<strong>Replaces</> the diesel generator with an generator that is powered by <strong>gasoline</>.",
+			"text": "<strong>Substitui</> o gerador a diesel por um gerador movido a <strong>gasolina</>."
+		},
+		{
+			"ns": "",
+			"key": "DBD9A9204C0E3D170313078A3AA77763",
+			"source": "Stop Bleeding",
+			"text": "Estancar sangramento"
+		},
+		{
+			"ns": "",
+			"key": "DBDB0542438C6D3AB19878A7BA397740",
+			"source": "Secret loot nook",
+			"text": "Cantinho com itens escondidos"
+		},
+		{
+			"ns": "",
+			"key": "DBEEDDCE40AA5A0DE6E56E92B0977BE0",
+			"source": "A 13 Inch barrel for the FN FAL.",
+			"text": "Cano de 13 polegadas para o FN FAL."
+		},
+		{
+			"ns": "",
+			"key": "DBF5000846E06D0FF2D873BBA298EDDA",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "DBF7F62945771CC76C4B61AACD35F19E",
+			"source": "Open Window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "DBF89015406D9AD5F2069AB32656FC93",
+			"source": "read",
+			"text": "read"
+		},
+		{
+			"ns": "",
+			"key": "DBF8979C4D50560A038D9F8BD3826F44",
+			"source": "Standard SCAR Rear Iron Sight.",
+			"text": "Alça de mira padrão do SCAR."
+		},
+		{
+			"ns": "",
+			"key": "DBFB94794B55B46F0E99D7B1EAFFF369",
+			"source": "Tomahawk",
+			"text": "Tomahawk"
+		},
+		{
+			"ns": "",
+			"key": "DC04EEB244887F511CAECF8B81EB9B9F",
+			"source": "Eliminate the {count} spies wearing a suit.",
+			"text": "Elimine os {count} espiões de terno."
+		},
+		{
+			"ns": "",
+			"key": "DC076E52414DF2CC403D6DA8B0620900",
+			"source": "UICS learned of an enemy airdrop and wants you to intercept it. Should be good gear to take for yourself too if you have the time.",
+			"text": "A UICS soube de um airdrop inimigo e quer que você o intercepte. Deve ter bom equipamento para você levar também, se tiver tempo."
+		},
+		{
+			"ns": "",
+			"key": "DC07804043C7B9A0FEAB4A82880CBA78",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "DC0AD2554A2DB150F96F98A94DA99055",
+			"source": "7.62x51mm high caliber designated marksman rifle.",
+			"text": "Fuzil de precisão de alto calibre 7.62x51mm."
+		},
+		{
+			"ns": "",
+			"key": "DC0F08374CD4244319960AB5848BFB1D",
+			"source": "IT MAINTENANCE",
+			"text": "MANUTENÇÃO DE TI"
+		},
+		{
+			"ns": "",
+			"key": "DC1356964A7E23FCA4A0CA85E9E20BB5",
+			"source": "AR-10 CMMG",
+			"text": "AR-10 CMMG"
+		},
+		{
+			"ns": "",
+			"key": "DC17CDD44BBA75FBDAEC25ACB28512F0",
+			"source": "Hello? Yup, done. Head on out.",
+			"text": "Alô? Isso, feito. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "DC2A8B0047D46AC6E6478BB593230989",
+			"source": "Open Window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "DC389E384D880D552424F6917EAF4EDD",
+			"source": "KRISS Vector .45ACP 9 Inch Barrel",
+			"text": "Cano KRISS Vector .45ACP 9 pol."
+		},
+		{
+			"ns": "",
+			"key": "DC3E666F451272E6389A94948E7223FC",
+			"source": "PK",
+			"text": "PK"
+		},
+		{
+			"ns": "",
+			"key": "DC550EE244C9B5BC717834BB296B7145",
+			"source": "Locate Terminal",
+			"text": "Localize o terminal"
+		},
+		{
+			"ns": "",
+			"key": "DC574054473F39A7FBE880B3F66CAD0A",
+			"source": "Double Press <Red>F</> to Swap Weapon.",
+			"text": "Pressione <Red>F</> duas vezes para trocar de arma."
+		},
+		{
+			"ns": "",
+			"key": "DC5A6B214891310B56A2EBA1FF34C622",
+			"source": "AK-74",
+			"text": "AK-74"
+		},
+		{
+			"ns": "",
+			"key": "DC62BD1F4552F49672A5708D19809DDC",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "DC64EDE44745C4F9E30457B09BD898FA",
+			"source": "SNIPER RIFLES",
+			"text": "FUZIS DE SNIPER"
+		},
+		{
+			"ns": "",
+			"key": "DC75AF764105940249A744ADB2EBC8CF",
+			"source": "Firemodes",
+			"text": "Modos de tiro"
+		},
+		{
+			"ns": "",
+			"key": "DC7C3BCC4BD5A81A28BA4FB6446F1533",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "DC7D75034CEF85D93E77CD9918F2B293",
+			"source": "Yup! The operation has been added to your GCPS",
+			"text": "Isso! A operação foi adicionada ao seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "DC8C9C934F63043AFE093A82ED8F4F36",
+			"source": "Shower",
+			"text": "Chuveiro"
+		},
+		{
+			"ns": "",
+			"key": "DC93BAED401EE01286234EA612733F03",
+			"source": "Mining foot tunnels\r\n(One way drop route)",
+			"text": "Túneis de mineração a pé\r\n(Rota de descida só de ida)"
+		},
+		{
+			"ns": "",
+			"key": "DCA026824FAB825C0ACB6D8971AAD2A3",
+			"source": "Yup! All relevent operational information on your GCPS",
+			"text": "Isso! Todas as informações operacionais relevantes estão no seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "DCB112C942979285686FCABC1F66D957",
+			"source": "Mission accomplished. The targets have been efficiently neutralized. It was a regrettable, yet necessary action.",
+			"text": "Missão cumprida. Os alvos foram neutralizados com eficiência. Foi uma ação lamentável, porém necessária."
+		},
+		{
+			"ns": "",
+			"key": "DCB168F9425DE1375EB104ADEA6AA224",
+			"source": "AK Zenitco B-11 Handguard",
+			"text": "Guarda-mão AK Zenitco B-11"
+		},
+		{
+			"ns": "",
+			"key": "DCB693DC4A0DF7ED04AC26884A6A5AF4",
+			"source": "Setting to toggle nameplates on your team mates.",
+			"text": "Ativa ou desativa as placas de nome dos aliados."
+		},
+		{
+			"ns": "",
+			"key": "DCBD0B2045FDC50BA1A99F882C23B0B9",
+			"source": "AR-15 Geissele MK8 M-LOK 7 Inch Handguard",
+			"text": "Guarda-mão AR-15 Geissele MK8 M-LOK 7 pol."
+		},
+		{
+			"ns": "",
+			"key": "DCC15FE04092B3071EFEDBBF7BC88016",
+			"source": "Area clear, targets eliminated. Well done",
+			"text": "Área limpa, alvos eliminados. Muito bem"
+		},
+		{
+			"ns": "",
+			"key": "DCCCEAD444F3CA1723619F9520550009",
+			"source": "Unloading Area",
+			"text": "Área de descarga"
+		},
+		{
+			"ns": "",
+			"key": "DCCF66A64135039D5ED0129F946D0DE4",
+			"source": "{x} kg",
+			"text": "{x} kg"
+		},
+		{
+			"ns": "",
+			"key": "DCD9BA004D009F2228C5ADBBBE0462A0",
+			"source": "The success rate of the last {x} contracts.",
+			"text": "A taxa de sucesso dos últimos {x} contratos."
+		},
+		{
+			"ns": "",
+			"key": "DCE798A24336BC89747DE9875ADD75C9",
+			"source": "Bedroom 4",
+			"text": "Quarto 4"
+		},
+		{
+			"ns": "",
+			"key": "DCFA1A744A6130DBA496F9916BCCBEC3",
+			"source": "Create Party",
+			"text": "Criar grupo"
+		},
+		{
+			"ns": "",
+			"key": "DCFC6ADB44BB37435DF748B5C1A991DB",
+			"source": "Operation noted on GCPS, get going, dont die, you get it.",
+			"text": "Operação anotada no GCPS, vá logo, não morra, você sabe como é."
+		},
+		{
+			"ns": "",
+			"key": "DD01109C4746924720CCCD8B7F530E1C",
+			"source": "Hold..",
+			"text": "Segure.."
+		},
+		{
+			"ns": "",
+			"key": "DD0D999E4A737C8A1D7A3CBDFB426E85",
+			"source": "AUG A3 M1",
+			"text": "AUG A3 M1"
+		},
+		{
+			"ns": "",
+			"key": "DD10F815420991A18C1F3297AEC794AB",
+			"source": "Raise mountains here and \r\nhave train/river go through?",
+			"text": "Elevar as montanhas aqui e \r\npassar o trem/rio no meio?"
+		},
+		{
+			"ns": "",
+			"key": "DD29B88C4C7A456D0A43DBB0C4E2AD81",
+			"source": "M2 Field Handguard",
+			"text": "Guarda-mão M2 Field"
+		},
+		{
+			"ns": "",
+			"key": "DD429004454EECDFDE17FA97828B1B7D",
+			"source": "Increase or decrease how long bots wait before they can fire their first shots when aiming.. Linear Multiplier, so a value of 2.0 will double the time they wait.",
+			"text": "Aumenta ou diminui quanto tempo os bots esperam para dar os primeiros tiros ao mirar. Multiplicador linear: um valor de 2.0 dobra o tempo de espera."
+		},
+		{
+			"ns": "",
+			"key": "DD48562740C49FC9ED953CB9E3BB42D8",
+			"source": "QBZ-97 Carry Handle",
+			"text": "Alça de transporte QBZ-97"
+		},
+		{
+			"ns": "",
+			"key": "DD6154CF448ED266C068C0AF15D73733",
+			"source": "Classic M4A1 Front Sight With Gas Block. Allows only to install handguards that are shorter than 8 Inches.",
+			"text": "Massa de mira clássica do M4A1 com bloco de gás. Só permite instalar guarda-mãos com menos de 8 polegadas."
+		},
+		{
+			"ns": "",
+			"key": "DD77AEDB4D8CB09EB14F479FE7B4A398",
+			"source": "Export your current gear as a code",
+			"text": "Exportar seu equipamento atual como código"
+		},
+		{
+			"ns": "",
+			"key": "DD898D1C490183484ED8719A1A2A546F",
+			"source": "Standard slide for the M9 pistol.",
+			"text": "Ferrolho padrão da pistola M9."
+		},
+		{
+			"ns": "",
+			"key": "DD9155A442A5867CB506079DAF4D2409",
+			"source": "KRISS Vector Rail",
+			"text": "Trilho KRISS Vector"
+		},
+		{
+			"ns": "",
+			"key": "DD92C4D04934B32C671706A8F191046A",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "DD9B6DCC4175A2B3196FF5810E25FCB2",
+			"source": "Vudu",
+			"text": "Vudu"
+		},
+		{
+			"ns": "",
+			"key": "DDA8D0D348CB840C6EE8EB86C3576316",
+			"source": "Weapon Crate",
+			"text": "Caixa de armas"
+		},
+		{
+			"ns": "",
+			"key": "DDACDDAD4E002F8F3CEE48B31D8793A0",
+			"source": "Your 60 seconds are up, air support needs you to restart the marking, hurry before the convoy leaves the region",
+			"text": "Seus 60 segundos acabaram, o apoio aéreo precisa que você recomece a marcação. Rápido, antes que o comboio saia da região"
+		}
+	]
+}

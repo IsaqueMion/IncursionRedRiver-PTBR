@@ -1,0 +1,1204 @@
+{
+	"texts": [
+		{
+			"ns": "",
+			"key": "1BB536E441C57D33D8B4AFA688972F81",
+			"source": "All",
+			"text": "Tudo"
+		},
+		{
+			"ns": "",
+			"key": "1BBC2C3F4F35901C98E3C8BC976924A4",
+			"source": "Go to the VLF base inside the cave and place the bombs.",
+			"text": "Vá até a base da VLF dentro da caverna e coloque as bombas."
+		},
+		{
+			"ns": "",
+			"key": "1BBD086F4895CD3F9230D5AD3F4F346E",
+			"source": "Min AI Movement  Ticks Per Second",
+			"text": "Mín. de ticks por segundo do movimento da IA"
+		},
+		{
+			"ns": "",
+			"key": "1BC0130046A52E822503CEA74170C7FF",
+			"source": "Stop Bleeding",
+			"text": "Estancar sangramento"
+		},
+		{
+			"ns": "",
+			"key": "1BC188914B9715FEDF247DB87DA099CC",
+			"source": "<---",
+			"text": "<---"
+		},
+		{
+			"ns": "",
+			"key": "1BC3CAC64E730932F3B0E69CB3B9BC4F",
+			"source": "Find Warehouse.",
+			"text": "Encontre o Armazém."
+		},
+		{
+			"ns": "",
+			"key": "1BC3E31A4FFE47D6CE81A48648B55E5E",
+			"source": "Yup! All relevent operational information on your GCPS",
+			"text": "Isso! Todas as informações operacionais relevantes estão no seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1BC603EA4510C49D1C640E9F0AAE6BD1",
+			"source": "I’m glad the mistake didn’t cause too much trouble. Nicely done, now head back to base. Try not to get spotted.",
+			"text": "Ainda bem que o erro não causou muitos problemas. Bom trabalho, agora volte para a base. Tente não chamar atenção."
+		},
+		{
+			"ns": "",
+			"key": "1BC897DD4E678A592371E78103764A21",
+			"source": "FANG Assignment <strong>EXT_140_RR</>: <italic>Extract on any map without having a backpack equipped.</>",
+			"text": "Designação da FANG <strong>EXT_140_RR</>: <italic>Extraia em qualquer mapa sem ter uma mochila equipada.</>"
+		},
+		{
+			"ns": "",
+			"key": "1BD36EB847894C7B7206309E5FDC685F",
+			"source": "Stops bleeding.",
+			"text": "Estanca sangramento."
+		},
+		{
+			"ns": "",
+			"key": "1BEC2AE247F68FC35DF333B4A19F48B6",
+			"source": "Export Preset",
+			"text": "Exportar predefinição"
+		},
+		{
+			"ns": "",
+			"key": "1BEC82214C6C8E30A5EBAAAE92851D0C",
+			"source": "Daniel Defense Picatinny Foregrip",
+			"text": "Empunhadura frontal Daniel Defense Picatinny"
+		},
+		{
+			"ns": "",
+			"key": "1BFFBCC94E4D24A6AB5BA182132B1458",
+			"source": "Muzzle Velocity",
+			"text": "Velocidade de boca"
+		},
+		{
+			"ns": "",
+			"key": "1C077CA0433F2129B9D8488DA6239F46",
+			"source": "M9A3 Tall Sights",
+			"text": "Miras M9A3 altas"
+		},
+		{
+			"ns": "",
+			"key": "1C1666F34ABE7043E04C3CB32AD0C112",
+			"source": "Buffertube",
+			"text": "Tubo buffer"
+		},
+		{
+			"ns": "",
+			"key": "1C1C60FA4224FDE523D4B9985ED1AE51",
+			"source": "FANG has heard reports of locals going missing, most stay hidden or have left the area now.",
+			"text": "A FANG recebeu relatos de moradores desaparecidos. A maioria continua escondida ou já deixou a área."
+		},
+		{
+			"ns": "",
+			"key": "1C2AE5554238C5EB4CA082A291279EC2",
+			"source": "Press <Red>F</> to <Red>Kick</> the door",
+			"text": "Pressione <Red>F</> para <Red>chutar</> a porta"
+		},
+		{
+			"ns": "",
+			"key": "1C2CE52F4A97A650EB6311BBACE0AF2E",
+			"source": "Ruger LC Carbine Stock",
+			"text": "Coronha Ruger LC Carbine"
+		},
+		{
+			"ns": "",
+			"key": "1C302A984F750412010C9EBC64ABF5E3",
+			"source": "Yup! The operation has been added to your GCPS",
+			"text": "Isso! A operação foi adicionada ao seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1C3076564D7B09BB630B6D97968155F6",
+			"source": "10rnd 7.62x54mmR SVD",
+			"text": "10 tiros 7.62x54mmR SVD"
+		},
+		{
+			"ns": "",
+			"key": "1C34815E4359815E0F251A8A60E3550F",
+			"source": "Install Jammers",
+			"text": "Instale os bloqueadores de sinal"
+		},
+		{
+			"ns": "",
+			"key": "1C3DE6044B7685D6EE794090D4C8C0BA",
+			"source": "Description",
+			"text": "Descrição"
+		},
+		{
+			"ns": "",
+			"key": "1C5815FB42229F6C9D2EFBADD0411953",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "1C5A122347079C0643F666872064CEA5",
+			"source": "AK Izhmash Polymer Stock is a modern and durable upgrade designed for AK-pattern rifles. ",
+			"text": "A coronha de polímero AK Izhmash é uma melhoria moderna e durável para fuzis do padrão AK. "
+		},
+		{
+			"ns": "",
+			"key": "1C5D8202453AE6443A2C80BE0063AABA",
+			"source": "Open Window ",
+			"text": "Janela aberta "
+		},
+		{
+			"ns": "",
+			"key": "1C5E35C2484D769E82C04CA2D7AF1B99",
+			"source": "Yup! The operation has been added to your GCPS",
+			"text": "Isso! A operação foi adicionada ao seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1C6B45DD4A6C82608A84CDB3572364E8",
+			"source": "Place Intel",
+			"text": "Coloque as informações"
+		},
+		{
+			"ns": "",
+			"key": "1C6C1F8C45EAF08C6A391D915B2DC85D",
+			"source": "LBT carrier kitted out for breachers, with room for charges and tools on the front.",
+			"text": "Colete porta-placas LBT equipado para especialistas em arrombamento, com espaço na frente para cargas explosivas e ferramentas."
+		},
+		{
+			"ns": "",
+			"key": "1C715F7444FA4228E4B183ACB8F6FDE0",
+			"source": "Complete Operations",
+			"text": "Conclua operações"
+		},
+		{
+			"ns": "",
+			"key": "1C794C904E9E3B78B22160B8B33366CD",
+			"source": "Open Window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "1C8AABDF419E47C7B71544A9E5BDF81B",
+			"source": "VLF spies have confirmed that the enemy recieved the airdrop. The VLF understands you were busy, keep going, good luck",
+			"text": "Espiões da VLF confirmaram que o inimigo recebeu o airdrop. A VLF entende que você estava com as mãos cheias. Siga em frente, boa sorte"
+		},
+		{
+			"ns": "",
+			"key": "1C97CDA44691000F0C822EA15535A550",
+			"source": "Stop Convoy",
+			"text": "Pare o comboio"
+		},
+		{
+			"ns": "",
+			"key": "1C97E85649EED6DBCE6A29B58A91AF4F",
+			"source": "Yup! The operation has been added to your GCPS",
+			"text": "Isso! A operação foi adicionada ao seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1CA02C214D59FA62008E82A1790922F1",
+			"source": "4.5 Inch",
+			"text": "4.5 pol."
+		},
+		{
+			"ns": "",
+			"key": "1CAEAF2E4ABA9E1ED0A21BB90E4F1753",
+			"source": "AKS-74U Alfa Arms Goliaf Handguard",
+			"text": "Guarda-mão AKS-74U Alfa Arms Goliaf"
+		},
+		{
+			"ns": "",
+			"key": "1CAFF8784B17BC7EBCF861A3A55C33B7",
+			"source": "Hello? Well done! You're good here. Head on out.",
+			"text": "Alô? Muito bem! Tudo certo por aí. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "1CBA85C34A96D17EA6A1C5A1C05F81BD",
+			"source": "Backdoor",
+			"text": "Porta dos fundos"
+		},
+		{
+			"ns": "",
+			"key": "1CBF76524AED610F8B6C71827D2B9C5B",
+			"source": "Anti-Aliasing Method",
+			"text": "Método de antisserrilhamento"
+		},
+		{
+			"ns": "",
+			"key": "1CC0DC0F4083F225D4879F9351BD3ABD",
+			"source": "File",
+			"text": "Arquivo"
+		},
+		{
+			"ns": "",
+			"key": "1CC6B9CD411BF0D7DE02E382F1648AFE",
+			"source": "Data Crate",
+			"text": "Caixa de dados"
+		},
+		{
+			"ns": "",
+			"key": "1CC8EF71470D85E864FF9FAF5DB95DE9",
+			"source": "Press <Red>F</> to <Red>add</>weapon to inventory.",
+			"text": "Pressione <Red>F</> para <Red>adicionar</> a arma ao inventário."
+		},
+		{
+			"ns": "",
+			"key": "1CDDA74348DB798D422717914C55B384",
+			"source": "Work area. \r\nTools and benches etc",
+			"text": "Área de trabalho. \r\nFerramentas, bancadas etc."
+		},
+		{
+			"ns": "",
+			"key": "1CE12F7046474A199765A3AB8FF414AC",
+			"source": "Alpha {build}",
+			"text": "Alpha {build}"
+		},
+		{
+			"ns": "",
+			"key": "1CFD755149A435798961A3A34A630231",
+			"source": "PRESETS",
+			"text": "PREDEFINIÇÕES"
+		},
+		{
+			"ns": "",
+			"key": "1D07B8AC448A2364FEC1629712709796",
+			"source": "Addtional dust cover rail for the SKS to attach any kind of sight.",
+			"text": "Trilho adicional na tampa da culatra do SKS para instalar qualquer tipo de mira."
+		},
+		{
+			"ns": "",
+			"key": "1D1C58D34648A445AB094A86B46E9A5C",
+			"source": "<----",
+			"text": "<----"
+		},
+		{
+			"ns": "",
+			"key": "1D1EA0E642D80366170469855DC9FFA7",
+			"source": "Operation noted on GCPS, get going, dont die, you get it.",
+			"text": "Operação anotada no GCPS, vá logo, não morra, você sabe como é."
+		},
+		{
+			"ns": "",
+			"key": "1D32F28F4261C18AA3FBF98F3CB54028",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "1D3670504548543C9BBC76AF73D90776",
+			"source": "Enemy",
+			"text": "Inimigo"
+		},
+		{
+			"ns": "",
+			"key": "1D3BDBD743A2BFF2E92CCDA7E71339C7",
+			"source": "Shower",
+			"text": "Chuveiro"
+		},
+		{
+			"ns": "",
+			"key": "1D474A434DECD99FCF92ECA0ADE2E7FF",
+			"source": "M1050 LRF Binoculars",
+			"text": "Binóculo M1050 LRF"
+		},
+		{
+			"ns": "",
+			"key": "1D4BDF4B4006A2F515EB2CA757DFC8FB",
+			"source": "Old Flashlight",
+			"text": "Lanterna velha"
+		},
+		{
+			"ns": "",
+			"key": "1D4D6F6649E1987C3E9A1FBC8E4656C8",
+			"source": "Food has been marked",
+			"text": "A comida foi marcada"
+		},
+		{
+			"ns": "",
+			"key": "1D5E2E594CB3E5126BC49D8556CB6634",
+			"source": "On",
+			"text": "Ativado"
+		},
+		{
+			"ns": "",
+			"key": "1D6E8AAA494B3E1AF5665991506A056A",
+			"source": "Broken railing",
+			"text": "Corrimão quebrado"
+		},
+		{
+			"ns": "",
+			"key": "1D70820A43AD54097A53DAB8F3A39CFB",
+			"source": "It's a challenging task to find food in war conditions. Retrieve canned goods and sell them to the vendor for distribution to our troops.",
+			"text": "Encontrar comida em condições de guerra é um desafio. Recupere alimentos enlatados e venda-os ao comerciante para distribuição às nossas tropas."
+		},
+		{
+			"ns": "",
+			"key": "1D821BFA43000A771BAEFCBD85AC7DAB",
+			"source": "Shoe shelf",
+			"text": "Sapateira"
+		},
+		{
+			"ns": "",
+			"key": "1D8F094B4F360B63E208D4B3B1B41623",
+			"source": "AR-15 Strike Industries Viper Mod 1 Buttstock",
+			"text": "Coronha AR-15 Strike Industries Viper Mod 1"
+		},
+		{
+			"ns": "",
+			"key": "1D93C2AC4EE86D6775F8BCB992AE1202",
+			"source": "Yup! All relevent operational information on your GCPS",
+			"text": "Isso! Todas as informações operacionais relevantes estão no seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1D9A43284E29BB19B2D0F1A32492903D",
+			"source": "DISCLAIMER: When Leaving the Hideout you will also disconnect from your Party.",
+			"text": "AVISO: ao sair do esconderijo, você também se desconectará do seu grupo."
+		},
+		{
+			"ns": "",
+			"key": "1DA73569403A0DA79D841B990EE6E8A1",
+			"source": "Whistletip",
+			"text": "Whistletip"
+		},
+		{
+			"ns": "",
+			"key": "1DAB7A68411B87FDA7E632902A0B7DC8",
+			"source": "Five Seven Pistol Slide",
+			"text": "Ferrolho de pistola Five Seven"
+		},
+		{
+			"ns": "",
+			"key": "1DB118D7432769AED3169587A722CDA5",
+			"source": "Honey Badger 12 inch Barrel",
+			"text": "Cano Honey Badger 12 pol."
+		},
+		{
+			"ns": "",
+			"key": "1DBD515C4CB6BE4769F0C2A4C0B14D0C",
+			"source": "LMGS",
+			"text": "LMGS"
+		},
+		{
+			"ns": "",
+			"key": "1DD5581E40F3D3905A4F97AAD877BF4F",
+			"source": "21 round 9x19mm magazine for the SIG Sauer P320.",
+			"text": "Carregador 9x19mm de 21 tiros para a SIG Sauer P320."
+		},
+		{
+			"ns": "",
+			"key": "1DD80F634620C62A3B5640BEE1C546E0",
+			"source": "Open window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "1DDA56484996EC9FA30CCCB3035C38B3",
+			"source": "Custom stock for the MCX family.",
+			"text": "Coronha personalizada para a família MCX."
+		},
+		{
+			"ns": "",
+			"key": "1DDFA2004569B1DF06711091C0132708",
+			"source": "Increase or decrease how long bots wait in between firing single shots or firing bursts. Linear Multiplier, so a value of 2.0 will double the time they wait.",
+			"text": "Aumenta ou diminui quanto tempo os bots esperam entre tiros únicos ou rajadas. Multiplicador linear: um valor de 2.0 dobra o tempo de espera."
+		},
+		{
+			"ns": "",
+			"key": "1DE253CC41056009F4BE86A44E610655",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "1DE5B27F4895AAD4622FBA9E8BFBF1EB",
+			"source": "When bots are further than this distance to a human player, Their movement will be completely disabled  to  improve their performance cost on your CPU. ",
+			"text": "Quando os bots estão além desta distância de um jogador humano, seu movimento é totalmente desativado  para  reduzir o custo de desempenho na sua CPU. "
+		},
+		{
+			"ns": "",
+			"key": "1DED565C4242359B4B1E7D86245ACF33",
+			"source": "# UICS Secure Terminal Access Credentials\r\n\r\n## Authorized Users List\r\n\r\n- **Guest**\r\n  - Username: Guest\r\n  - Password: accessUICS\r\n  - Note: Restricted view-only access. Permitted to read non-sensitive operational bulletins and public directives.\r\n\r\n- **Admin**\r\n  - Username: Admin\r\n  - Password: UICS_Test+\r\n  - Note: Full administrative control. Grants access to secure command functions, encrypted channels, and terminal override capabilities.",
+			"text": "# Credenciais de acesso ao terminal seguro da UICS\r\n\r\n## Lista de usuários autorizados\r\n\r\n- **Guest**\r\n  - Usuário: Guest\r\n  - Senha: accessUICS\r\n  - Observação: Acesso restrito, somente visualização. Permite ler boletins operacionais não sigilosos e diretrizes públicas.\r\n\r\n- **Admin**\r\n  - Usuário: Admin\r\n  - Senha: UICS_Test+\r\n  - Observação: Controle administrativo total. Concede acesso a funções de comando protegidas, canais criptografados e recursos de substituição de controle do terminal."
+		},
+		{
+			"ns": "",
+			"key": "1DF7F2CD45B1465B86E86C80D5398462",
+			"source": "Setting to adjust visual fidelity. Changes maximal pixels per mesh for nanite. Lower settings can lead to pixelated foliage.",
+			"text": "Ajusta a fidelidade visual. Muda o máximo de pixels por malha do Nanite. Valores mais baixos podem deixar a vegetação pixelada."
+		},
+		{
+			"ns": "",
+			"key": "1E0C93CD4717D23526896D8912FDC4F3",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1E0DD98F46B93ED1DEC3DD85A99ACBA8",
+			"source": "The survivor's triad awaits you. Extract three times unscathed, and you'll prove your mettle.",
+			"text": "A tríade do sobrevivente espera por você. Extraia três vezes sem se ferir e prove sua fibra."
+		},
+		{
+			"ns": "",
+			"key": "1E1201714FC2914497C83CAF7A2B5B33",
+			"source": "Classic radio device from the past, representing a piece of nostalgic technology. While it's functionality may be limited compared to modern radios, it serves as a collectible item or a glimpse into the history of broadcasting.",
+			"text": "Rádio clássico de outros tempos, uma peça de tecnologia nostálgica. Embora suas funções sejam limitadas em comparação com os rádios modernos, serve como item de colecionador ou como um vislumbre da história da radiodifusão."
+		},
+		{
+			"ns": "",
+			"key": "1E1A28E54D1C36F750C7788F21DA2778",
+			"source": "60",
+			"text": "60"
+		},
+		{
+			"ns": "",
+			"key": "1E1BAE1A4173AEFB1D6A8EB2070F3F05",
+			"source": "Hello? Yup, done. Head on out.",
+			"text": "Alô? Isso, feito. Pode sair."
+		},
+		{
+			"ns": "",
+			"key": "1E1D7A5342CC59B3D62A529CE62B4E2E",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "1E246B00435E34F9C2137EAAA366B6F9",
+			"source": "Alternate approach angle \r\non Hang Out area\r\n<---------------",
+			"text": "Ângulo de aproximação alternativo \r\npara a área de convivência\r\n<---------------"
+		},
+		{
+			"ns": "",
+			"key": "1E49DDE74D1BC62BFE016799F1121938",
+			"source": "<>",
+			"text": "<>"
+		},
+		{
+			"ns": "",
+			"key": "1E4F55034DADCC81A0696785B6BDD68A",
+			"source": "Categories",
+			"text": "Categorias"
+		},
+		{
+			"ns": "",
+			"key": "1E50DA39457B98D7F642A4B795EA56B8",
+			"source": "5.7x28mm SS197LF bullet.",
+			"text": "Munição 5.7x28mm SS197LF."
+		},
+		{
+			"ns": "",
+			"key": "1E574B0E46134B4F803A08BCF39B3ACF",
+			"source": "Hold <Red>F</> to <Red>mark</> the resource.",
+			"text": "Segure <Red>F</> para <Red>marcar</> o recurso."
+		},
+		{
+			"ns": "",
+			"key": "1E6228254640AC5EA5323A8E2660ED39",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "1E76AAE147DDCD5E705F8FB4B004D79E",
+			"source": "Revive",
+			"text": "Reanimar"
+		},
+		{
+			"ns": "",
+			"key": "1E7E17E54153DEC813CCA3B596CA7058",
+			"source": "Welcome to Quarry, Operator, get your bearings. The region has a marble quarry, military base, and factory. Stay on task and good luck.",
+			"text": "Boas-vindas a Quarry, Operador. Situe-se. A região tem uma pedreira de mármore, uma base militar e uma fábrica. Foco na tarefa e boa sorte."
+		},
+		{
+			"ns": "",
+			"key": "1E85C27949487733993A8EA9BC1A9439",
+			"source": "Define the volume of other players using in game voice chat.",
+			"text": "Define o volume dos outros jogadores no chat de voz do jogo."
+		},
+		{
+			"ns": "",
+			"key": "1E901F9F4089140289E3D589C68A7AD2",
+			"source": "SOCOM338-TI",
+			"text": "SOCOM338-TI"
+		},
+		{
+			"ns": "",
+			"key": "1E9E0FB549F25FD8A654E9972D5D0BB5",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1EA5647A4E7267E19B7590B66A605F53",
+			"source": "MRDS Mount for M9A3 pistol.",
+			"text": "Suporte MRDS para a pistola M9A3."
+		},
+		{
+			"ns": "",
+			"key": "1EC36E7A48DCCB50339BFF973C16448C",
+			"source": "Repair Station",
+			"text": "Estação de reparo"
+		},
+		{
+			"ns": "",
+			"key": "1EC47A834FAF7995FB75F893773ED6C7",
+			"source": "Tear Gas",
+			"text": "Gás lacrimogêneo"
+		},
+		{
+			"ns": "",
+			"key": "1EC9C1F14C5205994B190AA5EDCDD832",
+			"source": "Export version of AK-74M rifle chambered in 5.56x45mm featuring a shortened barrel.",
+			"text": "Versão de exportação do fuzil AK-74M em calibre 5.56x45mm, com cano encurtado."
+		},
+		{
+			"ns": "",
+			"key": "1ECB41854DC42D04D5173D8ABB1C8045",
+			"source": "Double Press <Red>F</> to Swap Weapon.",
+			"text": "Pressione <Red>F</> duas vezes para trocar de arma."
+		},
+		{
+			"ns": "",
+			"key": "1ED613D04878BC2B8BE0408A1C2EB423",
+			"source": "PLACEHOLDER",
+			"text": "TEXTO PROVISÓRIO"
+		},
+		{
+			"ns": "",
+			"key": "1EDC84A643B50B6809619A9C57C7BEB0",
+			"source": "Survive",
+			"text": "Sobreviver"
+		},
+		{
+			"ns": "",
+			"key": "1EED8D034AC83040FC2FCD862440021B",
+			"source": "Sense Delay First Contact",
+			"text": "Atraso dos sentidos no primeiro contato"
+		},
+		{
+			"ns": "",
+			"key": "1EF6CE274D37FDA3B90C6D881A5C103F",
+			"source": "Distilled wisdom in a bottle, or at least that's what you'll tell yourself after a glass.",
+			"text": "Sabedoria destilada em garrafa, ou pelo menos é o que você vai se dizer depois de um copo."
+		},
+		{
+			"ns": "",
+			"key": "1F05207D4F349C1F38EC4DAC250FBAA1",
+			"source": "Golden stick to hold a candle.",
+			"text": "Haste dourada para segurar uma vela."
+		},
+		{
+			"ns": "",
+			"key": "1F05C41F430A76D24AF0868776AA17A0",
+			"source": "20 round 7.62x51mm magazine for the M14.",
+			"text": "Carregador 7.62x51mm de 20 tiros para o M14."
+		},
+		{
+			"ns": "",
+			"key": "1F16513E4BDFCA3793F5C9A7245E9859",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1F1C270E4068256889CD29BF0D051783",
+			"source": "A Fan. Good for cooling down during a hot day.",
+			"text": "Um ventilador. Bom para se refrescar em um dia quente."
+		},
+		{
+			"ns": "",
+			"key": "1F1D3D124CEB088DB39DB68B47F80A94",
+			"source": "Upscaling Quality",
+			"text": "Qualidade do upscaling"
+		},
+		{
+			"ns": "",
+			"key": "1F264CE445BD45B86B762CB76829C8F4",
+			"source": "Kill {count} UICS soldiers at factory.",
+			"text": "Elimine {count} soldados da UICS na fábrica."
+		},
+		{
+			"ns": "",
+			"key": "1F38B23A486F2F5647F525BDED614AF4",
+			"source": "Yup! You've accepted an operation, check GCPS for next steps",
+			"text": "Isso! Você aceitou uma operação, veja os próximos passos no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1F465AC040D2B37A78B91685C16347AE",
+			"source": "Grenades",
+			"text": "Granadas"
+		},
+		{
+			"ns": "",
+			"key": "1F4D806A4BB818E14916F59B475D45C4",
+			"source": "Control Settings",
+			"text": "Configurações de controle"
+		},
+		{
+			"ns": "",
+			"key": "1F5D685A4DD5B62673252698682060B6",
+			"source": "AR-10 X-Products X-25 7.62x51mm 50Rnd",
+			"text": "AR-10 X-Products X-25 7.62x51mm 50 tiros"
+		},
+		{
+			"ns": "",
+			"key": "1F6A46D6488090E58F9A929CB338B15D",
+			"source": "Define how much player voices are influenced by distance to yourself.",
+			"text": "Define quanto a distância até você influencia a voz dos jogadores."
+		},
+		{
+			"ns": "",
+			"key": "1F6D75A143ED8CE9C85CDDAC195CC9D0",
+			"source": "120",
+			"text": "120"
+		},
+		{
+			"ns": "",
+			"key": "1F725C5644073822226E3481E9AA5E9C",
+			"source": "Gear",
+			"text": "Equipamento"
+		},
+		{
+			"ns": "",
+			"key": "1F77F58E46DABB5F37D082A7211EF52C",
+			"source": "<----",
+			"text": "<----"
+		},
+		{
+			"ns": "",
+			"key": "1F7BDF214AC6719C44DF0C92519F5279",
+			"source": "NCSTAR MPR45 45 Degrees Offset Rail",
+			"text": "Trilho NCSTAR MPR45 deslocado em 45 graus"
+		},
+		{
+			"ns": "",
+			"key": "1F8A37B64E667F7F7DA63BA76EA5E627",
+			"source": "Advanced iron sight for the FN FAL.",
+			"text": "Mira mecânica avançada para o FN FAL."
+		},
+		{
+			"ns": "",
+			"key": "1F8B3716409CE732E3BB6197E4D5EF5F",
+			"source": "The AVS Delta Backpack is a robust and adaptable backpack designed for military and tactical applications. Crafted for durability, it offers ample storage space and modular attachment points for gear and equipment. This backpack is favored by military and law enforcement personnel for its versatility and capacity to carry essential items during missions and operations. It provides the adaptability and functionality required for personnel in the field.",
+			"text": "A AVS Delta é uma mochila robusta e adaptável para uso militar e tático. Feita para durar, oferece amplo espaço de armazenamento e pontos de fixação modulares para equipamentos. É uma das preferidas de militares e policiais pela versatilidade e pela capacidade de levar itens essenciais em missões e operações. Proporciona a adaptabilidade e a funcionalidade de que o pessoal em campo precisa."
+		},
+		{
+			"ns": "",
+			"key": "1F8DD72747E18F362CB210B55ECA447F",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "1F98BE874B4DEF19246B02B7BE3FDD76",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "1F9B1FD44FA322ECAF96DDABD65F035A",
+			"source": "URX",
+			"text": "URX"
+		},
+		{
+			"ns": "",
+			"key": "1FA1E8764FC42A5F9463E69A7A33E868",
+			"source": "Operation noted on GCPS, get going, dont die, you get it.",
+			"text": "Operação anotada no GCPS, vá logo, não morra, você sabe como é."
+		},
+		{
+			"ns": "",
+			"key": "1FB6DD0541018CFFB242A782F8A39C73",
+			"source": "A generator. Useful if there is a blackout.",
+			"text": "Um gerador. Útil se faltar luz."
+		},
+		{
+			"ns": "",
+			"key": "1FBC986E4890FD6A0E840CBBE36ECA70",
+			"source": "Drop",
+			"text": "Largar"
+		},
+		{
+			"ns": "",
+			"key": "1FC4D9A44D0A4EEF6FA8CF8F4FEFA08D",
+			"source": "SF",
+			"text": "SF"
+		},
+		{
+			"ns": "",
+			"key": "1FEAAD0646C10C7DC3C36CA63A6E0657",
+			"source": "Place Intel",
+			"text": "Coloque as informações"
+		},
+		{
+			"ns": "",
+			"key": "1FF49FAA4CB96A3FFA6377B046C7EC72",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "1FF50C3844C3E8045DA0D685D2261DAC",
+			"source": "SVDS Quad Rail Handguard",
+			"text": "Guarda-mão SVDS de trilho quádruplo"
+		},
+		{
+			"ns": "",
+			"key": "1FFDC278437E59A4378C46BC79D1EB09",
+			"source": "No",
+			"text": "Não"
+		},
+		{
+			"ns": "",
+			"key": "2004288C420641C6BAF89C84E6C9E291",
+			"source": "SKS OSS HX-QD 762 Suppressor",
+			"text": "Supressor SKS OSS HX-QD 762"
+		},
+		{
+			"ns": "",
+			"key": "2016A80D42C53A7EB6A39F8EFA85A3E6",
+			"source": "AK 5.45x39mm Bakelite 30rnd",
+			"text": "AK 5.45x39mm baquelite 30 tiros"
+		},
+		{
+			"ns": "",
+			"key": "201FE0954C6B161D83069DBD9A1DAADF",
+			"source": "Survive and extract {count} successfully from a raid.",
+			"text": "Sobreviva e extraia com sucesso de {count} incursões."
+		},
+		{
+			"ns": "",
+			"key": "2023C1144A86EE1D8A9C0E9F3505759A",
+			"source": "18 Inch barrel for the SCAR-L.",
+			"text": "Cano de 18 polegadas para o SCAR-L."
+		},
+		{
+			"ns": "",
+			"key": "20298EC64C60C0FEB92F19A51BAB3853",
+			"source": "9x19mm AP6.3 bullet",
+			"text": "Munição 9x19mm AP6.3"
+		},
+		{
+			"ns": "",
+			"key": "202A269D45456F58DBBCAE8E4028EA6F",
+			"source": "Key for large safes on delta.",
+			"text": "Chave dos cofres grandes de Delta."
+		},
+		{
+			"ns": "",
+			"key": "203020C04D236821A67673B1AD8DBF97",
+			"source": "Hold <Red>F</> to loot the container",
+			"text": "Segure <Red>F</> para saquear o recipiente"
+		},
+		{
+			"ns": "",
+			"key": "2030ED5541579E78896ACCBB721648D3",
+			"source": "10x5 inch barrel for the MPX.",
+			"text": "Cano de 10x5 polegadas para a MPX."
+		},
+		{
+			"ns": "",
+			"key": "203E5AB843C615FB1D657CBA22F65C7A",
+			"source": "EOTECH EXPS3 Holographic Sight",
+			"text": "Mira holográfica EOTECH EXPS3"
+		},
+		{
+			"ns": "",
+			"key": "204188DB4C5C45699700E6BB56353B03",
+			"source": "Used for repairing gear at the repair station.",
+			"text": "Usado para reparar equipamento na estação de reparo."
+		},
+		{
+			"ns": "",
+			"key": "204456CB4EF458E2FDB3A181ACCA0A5A",
+			"source": "Standard dust cover for the VSS Vintorez.",
+			"text": "Tampa da culatra padrão do VSS Vintorez."
+		},
+		{
+			"ns": "",
+			"key": "204801774175A81211BE8A8965704A22",
+			"source": "Upgrade",
+			"text": "Melhorar"
+		},
+		{
+			"ns": "",
+			"key": "204B40ED4695EBD8FBD80190EBB3AFC3",
+			"source": "Explore and get familiar with Delta!",
+			"text": "Explore e conheça Delta!"
+		},
+		{
+			"ns": "",
+			"key": "205C076A4EA711BDD9961AAE3D7557E4",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "206028584A09E44BEF4042AE6CEDE9E9",
+			"source": "Gear",
+			"text": "Equipamento"
+		},
+		{
+			"ns": "",
+			"key": "2064C1314F7A0C7B79CBE18DA05D3B66",
+			"source": "M4A1",
+			"text": "M4A1"
+		},
+		{
+			"ns": "",
+			"key": "20651D204187D2C42979E3B0BECC9DD0",
+			"source": "Track",
+			"text": "Rastrear"
+		},
+		{
+			"ns": "",
+			"key": "2065CFA94BA615F7EDE1588CCF40BEEC",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "208402C342CE046AA9157CB9BFEC3958",
+			"source": "MODIFY",
+			"text": "MODIFICAR"
+		},
+		{
+			"ns": "",
+			"key": "2096F5794DE8F6A1896B87B5532F6D7E",
+			"source": "ON",
+			"text": "ATIVADO"
+		},
+		{
+			"ns": "",
+			"key": "20AFB5D0497F9265703FD7BEB00726F2",
+			"source": "MAIN STORY",
+			"text": "HISTÓRIA PRINCIPAL"
+		},
+		{
+			"ns": "",
+			"key": "20AFEED0446E735067367796406EB96D",
+			"source": "Colt A2",
+			"text": "Colt A2"
+		},
+		{
+			"ns": "",
+			"key": "20B8230C4AE70CB951273EBAA3AFE44A",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "20CDD2BC448A036A7C2582B10B6498FA",
+			"source": "30rnd 9x19mm MP5",
+			"text": "30 tiros 9x19mm MP5"
+		},
+		{
+			"ns": "",
+			"key": "20D1C52C46611680C4C6ED8AB426E885",
+			"source": "M14 Chassis",
+			"text": "Chassi M14"
+		},
+		{
+			"ns": "",
+			"key": "20E20C674DE18225974A069DF9D10B37",
+			"source": "7.62x51mm M62 bullet.",
+			"text": "Munição 7.62x51mm M62."
+		},
+		{
+			"ns": "",
+			"key": "20E7BBF4485494E7110B7683AB59D84E",
+			"source": "MRAD",
+			"text": "MRAD"
+		},
+		{
+			"ns": "",
+			"key": "211498294E9E5A496B9F04B8961754A7",
+			"source": "Nails",
+			"text": "Pregos"
+		},
+		{
+			"ns": "",
+			"key": "211530D944784BCFBC026FBD466A700B",
+			"source": "Setting to adjust foliage quality and densitiy.",
+			"text": "Ajusta a qualidade e a densidade da vegetação."
+		},
+		{
+			"ns": "",
+			"key": "21222D534513EEC2CF70ACAE43C91DF4",
+			"source": "Old Earth Globe. Guess the world is indeed a sphere not a plane..?",
+			"text": "Globo terrestre antigo. Pelo visto o mundo é mesmo uma esfera, e não um plano..?"
+		},
+		{
+			"ns": "",
+			"key": "2132A2B14C1AA5CD820002B1EF1AC209",
+			"source": "Fun boardgame for family and friends.",
+			"text": "Jogo de tabuleiro divertido para a família e os amigos."
+		},
+		{
+			"ns": "",
+			"key": "21410BC84430B881CE5968BBFD6119A3",
+			"source": "X",
+			"text": "X"
+		},
+		{
+			"ns": "",
+			"key": "2169278A4F0FC349158367BD19CB0A30",
+			"source": "Allows manual control of how smooth bots appear at range at the cost of performance.",
+			"text": "Permite controlar manualmente a fluidez dos bots à distância, ao custo de desempenho."
+		},
+		{
+			"ns": "",
+			"key": "2169392542B1B48EF20A9CA64AC72390",
+			"source": "AK SAG MK3 Krink Dust Cover",
+			"text": "Tampa da culatra AK SAG MK3 Krink"
+		},
+		{
+			"ns": "",
+			"key": "2173FAEF430873ADCB23CAAE82CE1FCD",
+			"source": "Muzzle brake for AR-10 style rifles.",
+			"text": "Freio de boca para fuzis estilo AR-10."
+		},
+		{
+			"ns": "",
+			"key": "21771B37472875684AD16C82715C22AC",
+			"source": "download",
+			"text": "download"
+		},
+		{
+			"ns": "",
+			"key": "2177300C4EACCD99F63F7EB03309EABB",
+			"source": "PRESS ANY KEY TO START",
+			"text": "PRESSIONE QUALQUER TECLA PARA INICIAR"
+		},
+		{
+			"ns": "",
+			"key": "217FB1D84DC84A85FC080DAB6EFE3A82",
+			"source": "MK-47 10-Inch 7.62x39mm Barrel",
+			"text": "Cano MK-47 10 pol. 7.62x39mm"
+		},
+		{
+			"ns": "",
+			"key": "2182D3174E4E01909737CC9AD2BA843D",
+			"source": "OFF",
+			"text": "DESATIVADO"
+		},
+		{
+			"ns": "",
+			"key": "218610E24700ECD5365C3E87383804B8",
+			"source": "Killed by",
+			"text": "Morte por"
+		},
+		{
+			"ns": "",
+			"key": "21AD046B4E4FDA2E0DF42C90129176D5",
+			"source": "Compact and reliable optic.",
+			"text": "Óptica compacta e confiável."
+		},
+		{
+			"ns": "",
+			"key": "21BFEC9C402BC96005D0EE9D44A0F789",
+			"source": "Misprinted Condensed Milk",
+			"text": "Leite condensado com rótulo errado"
+		},
+		{
+			"ns": "",
+			"key": "21C8179542E6C3CE50C7CFBF19BA2909",
+			"source": "It functions like a normal lighter, but the engraving makes it just a bit fancier.",
+			"text": "Funciona como um isqueiro comum, mas a gravação o deixa um pouquinho mais chique."
+		},
+		{
+			"ns": "",
+			"key": "21C988704C177B1C690373BA02E199E7",
+			"source": "press <Red>F</> to <Red>close</> the door.",
+			"text": "Pressione <Red>F</> para <Red>fechar</> a porta."
+		},
+		{
+			"ns": "",
+			"key": "21D02FAB4A909B095F54C3A77F96AC40",
+			"source": "BK-3",
+			"text": "BK-3"
+		},
+		{
+			"ns": "",
+			"key": "21D1C8FA47466C20FEEEE197FAFDD39E",
+			"source": "Laser Range Finder",
+			"text": "Telêmetro a laser"
+		},
+		{
+			"ns": "",
+			"key": "220BF79D4F68D590497D90A36B88CD58",
+			"source": "Marker",
+			"text": "Marcador"
+		},
+		{
+			"ns": "",
+			"key": "22170ADF45B10CF3EFE3D59AE3067CFE",
+			"source": "Misc boxes",
+			"text": "Caixas diversas"
+		},
+		{
+			"ns": "",
+			"key": "22195C244BF0320BCF22D199DD11FB31",
+			"source": "5.56x45mm assault rifle designed by SIG Sauer.",
+			"text": "Fuzil de assalto 5.56x45mm projetado pela SIG Sauer."
+		},
+		{
+			"ns": "",
+			"key": "221A3F9D4ADC6DDDD35FF2924F37A5CC",
+			"source": "Double Bed",
+			"text": "Cama de casal"
+		},
+		{
+			"ns": "",
+			"key": "221AB33A4C221D1DFFF6B68A68A214B1",
+			"source": "Hello? The factions have confirmed through FANG, you are all good. Once you extract, you'll receive your reward.",
+			"text": "Alô? As facções confirmaram pela FANG, está tudo certo com você. Quando extrair, vai receber sua recompensa."
+		},
+		{
+			"ns": "",
+			"key": "221AD64841D94FA36F777A89F447E619",
+			"source": "pop",
+			"text": "pop"
+		},
+		{
+			"ns": "",
+			"key": "221E91504205A29583DACDA40D9BD6BA",
+			"source": "<---",
+			"text": "<---"
+		},
+		{
+			"ns": "",
+			"key": "2232BEF04F1BDD15A062D38314BD8BCA",
+			"source": "SECOND",
+			"text": "SEGUNDO"
+		},
+		{
+			"ns": "",
+			"key": "22380A14472513EF2311D1A6E8F1C31E",
+			"source": "Key for the large safes on Delta.",
+			"text": "Chave dos cofres grandes de Delta."
+		},
+		{
+			"ns": "",
+			"key": "223A70734B8C6CBE9E057D9FF599D116",
+			"source": "Yup! New operation added to your tasks.",
+			"text": "Isso! Nova operação adicionada às suas tarefas."
+		},
+		{
+			"ns": "",
+			"key": "2243A68F4E2920240CF70AA375317685",
+			"source": "Open Window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "224F47EB460CB2E64111E0BCA56268D8",
+			"source": "Yup! All relevent operational information on your GCPS",
+			"text": "Isso! Todas as informações operacionais relevantes estão no seu GCPS"
+		},
+		{
+			"ns": "",
+			"key": "2252685E44D5F7E86007C2A2B17E8DC4",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "226F3FE44371D5B1C1A641892F3C0B43",
+			"source": "Cherry Bomb",
+			"text": "Cherry Bomb"
+		},
+		{
+			"ns": "",
+			"key": "227D93CB40DF3FF239EACFB6C23201F7",
+			"source": "Hello? The factions have confirmed through FANG, you are all good. Once you extract, you'll receive your reward.",
+			"text": "Alô? As facções confirmaram pela FANG, está tudo certo com você. Quando extrair, vai receber sua recompensa."
+		},
+		{
+			"ns": "",
+			"key": "228238414A301D3FEB343D9D8B760CD1",
+			"source": "30rnd 5.45x39mm",
+			"text": "30 tiros 5.45x39mm"
+		},
+		{
+			"ns": "",
+			"key": "228299FE4098CEE05DB4B5B5B9B22C9B",
+			"source": "Operation accepted, info on GCPS",
+			"text": "Operação aceita, informações no GCPS"
+		},
+		{
+			"ns": "",
+			"key": "229B54F44FE50543FF23FB8351B288F0",
+			"source": "<------->",
+			"text": "<------->"
+		},
+		{
+			"ns": "",
+			"key": "22A28A7941178B41CE9C78B2DD8631CB",
+			"source": "--- ft MSL",
+			"text": "--- ft MSL"
+		},
+		{
+			"ns": "",
+			"key": "22B0259B4CBEF47D77DB37B72C1E4A2D",
+			"source": "Chemical Bottle",
+			"text": "Frasco de produto químico"
+		},
+		{
+			"ns": "",
+			"key": "22BD7AEE4CA18848E6E47980CADCBEF2",
+			"source": "Place the intel in the marked container on the map.",
+			"text": "Coloque as informações no recipiente marcado no mapa."
+		},
+		{
+			"ns": "",
+			"key": "22CD7E42427B8F538182859B7DA3D422",
+			"source": "Yup! Operation added, don't stretch yourself too thin",
+			"text": "Isso! Operação adicionada, só não tente abraçar o mundo"
+		},
+		{
+			"ns": "",
+			"key": "22D5CE0240204639D218F6A1D4AFD9E9",
+			"source": "Zenitco PT-1 Stock",
+			"text": "Coronha Zenitco PT-1"
+		},
+		{
+			"ns": "",
+			"key": "22D85D3A4EF25D1F8704E6AA2541B491",
+			"source": "Open window",
+			"text": "Janela aberta"
+		},
+		{
+			"ns": "",
+			"key": "22DAE9604CA419570D6215B064DABBB3",
+			"source": "Upgrade Intel Center",
+			"text": "Melhore o centro de inteligência"
+		},
+		{
+			"ns": "",
+			"key": "23111630412B81B40EAB3F961E63A996",
+			"source": "A multiplier that works on top of the base AI count on the map and the default AI coop multiplier. ",
+			"text": "Um multiplicador aplicado sobre a quantidade base de IAs no mapa e o multiplicador padrão de IA do modo cooperativo. "
+		},
+		{
+			"ns": "",
+			"key": "231898834A85D2C872E6249F6B9E8DFA",
+			"source": "Mission Information Text",
+			"text": "Texto de informações da missão"
+		},
+		{
+			"ns": "",
+			"key": "231DAB9E43B06259C8E4CC8BE5D9016B",
+			"source": "NEAR",
+			"text": "PERTO"
+		}
+	]
+}
