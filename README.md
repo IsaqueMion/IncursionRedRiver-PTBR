@@ -4,7 +4,7 @@ Tradução não oficial de menus, interface, missões, mensagens, itens e termin
 
 | | |
 |---|---|
-| **Versão da tradução** | 1.0.2 (beta) |
+| **Versão da tradução** | 1.0.3 (beta) |
 | **Versão do jogo** | 1.4.1.1 |
 | **Cobertura** | os 8.049 textos que o jogo disponibiliza para tradução |
 
@@ -12,7 +12,7 @@ As vozes continuam em inglês.
 
 ## [Baixar a última versão](https://github.com/IsaqueMion/IncursionRedRiver-PTBR/releases/latest)
 
-Em **Assets**, clique em `IncursionRedRiver-ptBR-1.0.2.zip`.
+Em **Assets**, clique em `IncursionRedRiver-ptBR-1.0.3.zip`.
 
 ## Como instalar
 
@@ -37,6 +37,7 @@ Se a pasta `Translations` não existir, abra o jogo uma vez até o menu, feche e
 
 - A tradução está em beta: a revisão humana completa ainda não foi feita, e só parte das telas foi conferida no jogo.
 - A descrição da dificuldade Regular continua em inglês.
+- A lista de categorias à esquerda do Mercado continua em inglês: o jogo não a disponibiliza para tradução.
 - Alguns botões e rótulos podem não caber no espaço.
 - Depois de uma atualização do jogo, textos novos ou alterados aparecem em inglês até a tradução ser atualizada.
 

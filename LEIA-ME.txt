@@ -1,5 +1,5 @@
 INCURSION RED RIVER - TRADUÇÃO PT-BR
-Versão da tradução: 1.0.2   |   Feita para o jogo na versão 1.4.1.1 (8049 textos)
+Versão da tradução: 1.0.3   |   Feita para o jogo na versão 1.4.1.1 (8049 textos)
 Por IsaqueMion: https://github.com/IsaqueMion/IncursionRedRiver-PTBR
 Tradução não oficial. Usa só o sistema de traduções do próprio jogo.
 
