@@ -928,7 +928,7 @@
 			"ns": "",
 			"key": "E9E570CB4B02F464AB39DBB7858AAC9B",
 			"source": "DRAINING",
-			"text": "DRENANDO"
+			"text": "EM QUEDA"
 		},
 		{
 			"ns": "",
@@ -1042,7 +1042,7 @@
 			"ns": "",
 			"key": "EA5FA62A42CCBF3C99911284C06D993E",
 			"source": "Requires {unit} Level {level} .",
-			"text": "Requer {unit} nível {level} ."
+			"text": "Requer {unit} nível {level}."
 		},
 		{
 			"ns": "",

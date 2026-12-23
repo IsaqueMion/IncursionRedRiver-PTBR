@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 1.0.4 (beta) - 2026-12-23
+
+- Configurações: a aba cortada agora é "Controles", e a opção das barras de vigor e saúde ficou mais clara.
+- Missões: "Ativo" agora é "Ativa", e "Sangue IV" agora é "Bolsa de sangue".
+- Os nomes dos coletes agora começam por "Porta-placas", para o modelo não ser cortado.
+- Melhorias: removido o espaço antes do ponto nos requisitos de nível.
+
 ## 1.0.3 (beta) - 2026-12-22
 
 - Mercado: "Coronha" agora é "Estoque" na coluna de quantidade, "Limpe o Mercado" agora é "Mercado oficial" e o botão cortado agora é "ADICIONAR".

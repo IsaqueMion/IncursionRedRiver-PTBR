@@ -460,7 +460,7 @@
 			"ns": "",
 			"key": "101FFE4D4917F98DA8AB82B86B431300",
 			"source": "Requires Player Level {level} .",
-			"text": "Requer nível de jogador {level} ."
+			"text": "Requer nível de jogador {level}."
 		},
 		{
 			"ns": "",
@@ -970,7 +970,7 @@
 			"ns": "",
 			"key": "137BDC964B444D6843F897B9FC178B87",
 			"source": "MSV Plate Carrier",
-			"text": "Colete porta-placas MSV"
+			"text": "Porta-placas MSV"
 		},
 		{
 			"ns": "",
